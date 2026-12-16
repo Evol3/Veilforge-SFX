@@ -1,0 +1,650 @@
+{
+  "generated_by": "tools/make_manifest.py",
+  "naming": "Sprite-matched sounds use the same <category>/<effect-id> path as Veilforge-Attacks (kebab-case). Library sounds with no sprite yet use kebab-case category/effect names.",
+  "playback": "Sprite-synced sounds start at sprite frame 0; their transients sit on sync.hits / sync.peak.",
+  "counts": {
+    "sprites": 18,
+    "sprites_with_sound": 18,
+    "sounds_total": 51,
+    "library_sounds_without_sprite": 30
+  },
+  "sprites": [
+    {
+      "sprite": "abilities/buff-power-up",
+      "skill_name": "Valor Ascend",
+      "chant": null,
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7
+      },
+      "sfx_hint": "rising whoosh with a heroic sparkle sting",
+      "sound": "abilities/buff-power-up/sound.ogg",
+      "master": "abilities/buff-power-up/sound.wav",
+      "sound_duration_s": 1.291,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "abilities/charge-up",
+      "skill_name": "Limit Surge",
+      "chant": "My soul, burn brighter!",
+      "frames": 8,
+      "fps": 14,
+      "duration_ms": 571,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 5,
+        "end": 7,
+        "hits": [
+          6
+        ]
+      },
+      "sfx_hint": "rising pitch power-up hum, burst on hit frame",
+      "sound": "abilities/charge-up/sound.ogg",
+      "master": "abilities/charge-up/sound.wav",
+      "sound_duration_s": 1.195,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "abilities/debuff-curse",
+      "skill_name": "Hexbind Brand",
+      "chant": "Be bound by the chains of ruin.",
+      "frames": 8,
+      "fps": 10,
+      "duration_ms": 800,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7
+      },
+      "sfx_hint": "low ominous chime, chain rattle, sinking drone",
+      "sound": "abilities/debuff-curse/sound.ogg",
+      "master": "abilities/debuff-curse/sound.wav",
+      "sound_duration_s": 1.524,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "auras/battle-aura-gold",
+      "skill_name": "Sovereign Flame Aura",
+      "chant": "Awaken, blood of the hero!",
+      "frames": 8,
+      "fps": 10,
+      "duration_ms": 800,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 4,
+        "end": 7
+      },
+      "sfx_hint": "loop: low roaring flame rumble with a soft swell on the pulse frame",
+      "sound": "auras/battle-aura-gold/sound.ogg",
+      "master": "auras/battle-aura-gold/sound.wav",
+      "sound_duration_s": 1.6,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "beams/radiant-beam",
+      "skill_name": "Solaris Ray",
+      "chant": "Gather, light of a thousand suns!",
+      "frames": 8,
+      "fps": 14,
+      "duration_ms": 571,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 2,
+        "end": 7,
+        "hits": [
+          2,
+          3,
+          4
+        ]
+      },
+      "sfx_hint": "charge whine, sustained bright beam hum (hits 2-4), fizzle out",
+      "sound": "beams/radiant-beam/sound.ogg",
+      "master": "beams/radiant-beam/sound.wav",
+      "sound_duration_s": 1.192,
+      "status": "sprite-synced",
+      "extra_sounds": [
+        "beams/radiant-beam/sustain-loop/sound.ogg"
+      ]
+    },
+    {
+      "sprite": "impacts/critical-hit-flash",
+      "skill_name": "Fatal Bloom",
+      "chant": null,
+      "frames": 8,
+      "fps": 18,
+      "duration_ms": 444,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 2,
+        "end": 7,
+        "hits": [
+          2
+        ]
+      },
+      "sfx_hint": "sharp high slash-ring + glass shatter, dramatic",
+      "sound": "impacts/critical-hit-flash/sound.ogg",
+      "master": "impacts/critical-hit-flash/sound.wav",
+      "sound_duration_s": 1.168,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "impacts/heavy-impact-burst",
+      "skill_name": "Thunderous Ruin",
+      "chant": null,
+      "frames": 8,
+      "fps": 16,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 2,
+        "end": 7,
+        "hits": [
+          1
+        ]
+      },
+      "sfx_hint": "heavy thud + boom, rumble and dust tail",
+      "sound": "impacts/heavy-impact-burst/sound.ogg",
+      "master": "impacts/heavy-impact-burst/sound.wav",
+      "sound_duration_s": 1.124,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "impacts/hit-spark",
+      "skill_name": "Spark Kiss",
+      "chant": null,
+      "frames": 8,
+      "fps": 24,
+      "duration_ms": 333,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 2,
+        "end": 7,
+        "hits": [
+          1
+        ]
+      },
+      "sfx_hint": "short crisp tick/snap",
+      "sound": "impacts/hit-spark/sound.ogg",
+      "master": "impacts/hit-spark/sound.wav",
+      "sound_duration_s": 0.372,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "magic/fire-burst",
+      "skill_name": "Crimson Nova",
+      "chant": "Blaze of the crimson sun, burn all to ash!",
+      "frames": 8,
+      "fps": 14,
+      "duration_ms": 571,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 2,
+        "end": 7,
+        "hits": [
+          1
+        ]
+      },
+      "sfx_hint": "whoomp ignition into a roaring fireball, crackling embers",
+      "sound": "magic/fire-burst/sound.ogg",
+      "master": "magic/fire-burst/sound.wav",
+      "sound_duration_s": 1.295,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "magic/holy-pillar",
+      "skill_name": "Seraph Judgement",
+      "chant": "Light of the heavens, pass judgement!",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          2
+        ]
+      },
+      "sfx_hint": "choral swell into a bright bell-like blast, shimmering tail",
+      "sound": "magic/holy-pillar/sound.ogg",
+      "master": "magic/holy-pillar/sound.wav",
+      "sound_duration_s": 1.591,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "magic/ice-shard-burst",
+      "skill_name": "Glacial Spire",
+      "chant": "Frozen fangs of the north, pierce!",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          2
+        ]
+      },
+      "sfx_hint": "crystal growth crunch, icy shatter on frames 4-5",
+      "sound": "magic/ice-shard-burst/sound.ogg",
+      "master": "magic/ice-shard-burst/sound.wav",
+      "sound_duration_s": 1.291,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "magic/lightning-strike",
+      "skill_name": "Heaven Splitter",
+      "chant": "Thunder of the seventh sky, fall!",
+      "frames": 8,
+      "fps": 16,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 2,
+        "end": 7,
+        "hits": [
+          2,
+          4
+        ]
+      },
+      "sfx_hint": "crack of thunder on peak, second crackle on hit 2, buzzing arcs",
+      "sound": "magic/lightning-strike/sound.ogg",
+      "master": "magic/lightning-strike/sound.wav",
+      "sound_duration_s": 1.034,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "magic/nature-thorn-bloom",
+      "skill_name": "Thornbloom Waltz",
+      "chant": "Bloom, briar of the old forest!",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          2
+        ]
+      },
+      "sfx_hint": "creaking vines, leafy rustle, soft bloom chime",
+      "sound": "magic/nature-thorn-bloom/sound.ogg",
+      "master": "magic/nature-thorn-bloom/sound.wav",
+      "sound_duration_s": 1.168,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "magic/void-rift",
+      "skill_name": "Abyssal Maw",
+      "chant": "Open, gate of the endless night!",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          2,
+          3
+        ]
+      },
+      "sfx_hint": "reverse-suck whoosh, low distorted drone, collapse thump",
+      "sound": "magic/void-rift/sound.ogg",
+      "master": "magic/void-rift/sound.wav",
+      "sound_duration_s": 1.491,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "projectiles/spirit-arrow",
+      "skill_name": "Azure Wing Arrow",
+      "chant": null,
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "end": 7
+      },
+      "sfx_hint": "loop: light airy whistle while flying",
+      "sound": "projectiles/spirit-arrow/sound.ogg",
+      "master": "projectiles/spirit-arrow/sound.wav",
+      "sound_duration_s": 0.667,
+      "status": "sprite-synced",
+      "extra_sounds": [
+        "projectiles/arrow-release/sound.ogg",
+        "projectiles/arrow-hit/sound.ogg"
+      ]
+    },
+    {
+      "sprite": "slashes/double-x-slash",
+      "skill_name": "Twin Fang Cross",
+      "chant": null,
+      "frames": 8,
+      "fps": 20,
+      "duration_ms": 400,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          1,
+          2
+        ]
+      },
+      "sfx_hint": "two sharp swishes (hits 1 and 2), sparkle tinkle tail",
+      "sound": "slashes/double-x-slash/sound.ogg",
+      "master": "slashes/double-x-slash/sound.wav",
+      "sound_duration_s": 0.823,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "slashes/heavy-crescent-slash",
+      "skill_name": "Crescent Rend",
+      "chant": "Moon, bare your fang!",
+      "frames": 8,
+      "fps": 16,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 2,
+        "end": 7,
+        "hits": [
+          2
+        ]
+      },
+      "sfx_hint": "deep whoosh building to a heavy energy slice, crystalline shatter tail",
+      "sound": "slashes/heavy-crescent-slash/sound.ogg",
+      "master": "slashes/heavy-crescent-slash/sound.wav",
+      "sound_duration_s": 0.971,
+      "status": "sprite-synced"
+    },
+    {
+      "sprite": "slashes/sword-slash-arc",
+      "skill_name": "Moonedge Cut",
+      "chant": null,
+      "frames": 8,
+      "fps": 20,
+      "duration_ms": 400,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 2,
+        "end": 7,
+        "hits": [
+          2
+        ]
+      },
+      "sfx_hint": "quick airy blade swish, bright metallic ring on peak",
+      "sound": "slashes/sword-slash-arc/sound.ogg",
+      "master": "slashes/sword-slash-arc/sound.wav",
+      "sound_duration_s": 0.429,
+      "status": "sprite-synced"
+    }
+  ],
+  "library": [
+    {
+      "sound": "auras/aura-flame/sound.ogg",
+      "category": "aura",
+      "type": "loop",
+      "duration_s": 3.0,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "auras/aura-holy/sound.ogg",
+      "category": "aura",
+      "type": "loop",
+      "duration_s": 4.0,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "auras/aura-void/sound.ogg",
+      "category": "aura",
+      "type": "loop",
+      "duration_s": 4.0,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "beams/beam-charge/sound.ogg",
+      "category": "beam",
+      "type": "one-shot",
+      "duration_s": 1.415,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "beams/beam-end/sound.ogg",
+      "category": "beam",
+      "type": "one-shot",
+      "duration_s": 0.924,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "beams/beam-sustain/sound.ogg",
+      "category": "beam",
+      "type": "loop",
+      "duration_s": 2.0,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/fire-cast/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 0.906,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/fire-hit/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 1.224,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/ice-cast/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 0.976,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/ice-hit/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 1.024,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/light-cast/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 1.174,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/light-hit/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 1.224,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/lightning-cast/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 0.703,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/lightning-hit/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 0.85,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/nature-cast/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 1.003,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/nature-hit/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 0.798,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/void-cast/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 1.107,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/void-hit/sound.ogg",
+      "category": "elemental",
+      "type": "one-shot",
+      "duration_s": 1.224,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "projectiles/arrow-whoosh/sound.ogg",
+      "category": "projectile",
+      "type": "one-shot",
+      "duration_s": 0.449,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ui/reveal-blaze/sound.ogg",
+      "category": "ui",
+      "type": "one-shot",
+      "duration_s": 1.524,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ui/reveal-eclipse/sound.ogg",
+      "category": "ui",
+      "type": "one-shot",
+      "duration_s": 3.424,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ui/reveal-nova/sound.ogg",
+      "category": "ui",
+      "type": "one-shot",
+      "duration_s": 2.204,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ui/reveal-spark/sound.ogg",
+      "category": "ui",
+      "type": "one-shot",
+      "duration_s": 0.958,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ui/summon-portal/sound.ogg",
+      "category": "ui",
+      "type": "one-shot",
+      "duration_s": 2.583,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ults/crescent-ultimate/aftermath/sound.ogg",
+      "category": "ultimate",
+      "type": "one-shot",
+      "duration_s": 2.624,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ults/crescent-ultimate/chant-bed/sound.ogg",
+      "category": "ultimate",
+      "type": "one-shot",
+      "duration_s": 2.618,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ults/crescent-ultimate/charge/sound.ogg",
+      "category": "ultimate",
+      "type": "one-shot",
+      "duration_s": 2.41,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ults/crescent-ultimate/cutin-sting/sound.ogg",
+      "category": "ultimate",
+      "type": "one-shot",
+      "duration_s": 1.535,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ults/crescent-ultimate/full-mix/sound.ogg",
+      "category": "ultimate",
+      "type": "one-shot",
+      "duration_s": 8.157,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ults/crescent-ultimate/release/sound.ogg",
+      "category": "ultimate",
+      "type": "one-shot",
+      "duration_s": 2.207,
+      "sprite": null,
+      "status": "library (no sprite yet)"
+    }
+  ]
+}
