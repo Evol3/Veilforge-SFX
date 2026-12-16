@@ -1,0 +1,8000 @@
+{
+ "reviewed_commit": "c4a9841",
+ "count": 51,
+ "rows": [
+  {
+   "key": "abilities/buff-power-up",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.224,
+   "type": "one-shot",
+   "category": "ability",
+   "meta_lufs": -14.0,
+   "meta_tp": -3.1,
+   "lufs_I": -14.0,
+   "lufs_M_max": -9.32,
+   "true_peak_dbtp": -3.06,
+   "rms_dbfs": -20.97,
+   "crest_db": 17.88,
+   "dc": 0.00037,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.25,
+   "env_peak_s": 0.254,
+   "active_dur_s": 0.868,
+   "bands_pct": {
+    "sub": 0.2,
+    "low": 47.6,
+    "lowmid_mud": 14.9,
+    "mid": 27.8,
+    "presence": 8.7,
+    "air": 0.7,
+    "centroid_hz": 716,
+    "rolloff85_hz": 1476
+   },
+   "stereo_corr": 0.466,
+   "mono_fold_loss_db": -1.35,
+   "phone_energy_retained_pct": 44.2,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.01,
+   "onsets_s": [
+    0.024,
+    0.056,
+    0.117,
+    0.155,
+    0.261,
+    0.792
+   ],
+   "env_peaks": [
+    [
+     0.132,
+     -2.0,
+     6.1
+    ],
+    [
+     0.254,
+     -0.0,
+     12.5
+    ],
+    [
+     0.362,
+     -1.7,
+     6.9
+    ],
+    [
+     0.426,
+     -4.2,
+     7.7
+    ],
+    [
+     0.464,
+     -6.8,
+     5.6
+    ],
+    [
+     0.506,
+     -11.3,
+     4.8
+    ],
+    [
+     0.582,
+     -13.0,
+     9.5
+    ],
+    [
+     0.64,
+     -19.9,
+     7.3
+    ],
+    [
+     0.696,
+     -23.7,
+     5.5
+    ],
+    [
+     0.806,
+     -27.2,
+     10.1
+    ],
+    [
+     1.08,
+     -51.1,
+     4.5
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.143,
+   "ogg_dur_s": 1.224,
+   "ogg_true_peak_dbtp": -2.79,
+   "ogg_lufs_I": -14.12,
+   "max_jump_over_rms": 2.24,
+   "start_peak": 0.0001,
+   "end_rms_db": -93.4,
+   "sprite": {
+    "path": "abilities/buff-power-up",
+    "fps": 12,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 3,
+     "end": 7
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.25
+     ]
+    },
+    "sprite_dur_s": 0.667,
+    "sfx_hint": "rising whoosh with a heroic sparkle sting",
+    "element": "fire",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.25,
+      "nearest_event_s": 0.254,
+      "delta_ms": 4.0
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "abilities/charge-up",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.195,
+   "type": "one-shot",
+   "category": "ability",
+   "meta_lufs": -14.0,
+   "meta_tp": -1.5,
+   "lufs_I": -14.0,
+   "lufs_M_max": -8.93,
+   "true_peak_dbtp": -1.53,
+   "rms_dbfs": -20.46,
+   "crest_db": 18.86,
+   "dc": 1e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.076,
+   "attack_to_peak_s": 0.354,
+   "env_peak_s": 0.43,
+   "active_dur_s": 1.09,
+   "bands_pct": {
+    "sub": 0.5,
+    "low": 65.6,
+    "lowmid_mud": 4.4,
+    "mid": 4.9,
+    "presence": 13.2,
+    "air": 11.3,
+    "centroid_hz": 1401,
+    "rolloff85_hz": 4148
+   },
+   "stereo_corr": 0.507,
+   "mono_fold_loss_db": -1.23,
+   "phone_energy_retained_pct": 27.7,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.62,
+   "onsets_s": [
+    0.048,
+    0.419,
+    1.037
+   ],
+   "env_peaks": [
+    [
+     0.33,
+     -0.7,
+     4.1
+    ],
+    [
+     0.43,
+     -0.0,
+     44.9
+    ],
+    [
+     0.488,
+     -0.1,
+     7.4
+    ],
+    [
+     0.588,
+     -2.8,
+     11.6
+    ],
+    [
+     0.616,
+     -7.9,
+     5.4
+    ],
+    [
+     0.648,
+     -6.6,
+     10.3
+    ],
+    [
+     0.704,
+     -13.1,
+     10.7
+    ],
+    [
+     0.744,
+     -14.2,
+     6.2
+    ],
+    [
+     0.802,
+     -20.2,
+     7.6
+    ],
+    [
+     0.842,
+     -19.0,
+     10.6
+    ],
+    [
+     0.874,
+     -22.5,
+     8.5
+    ],
+    [
+     0.914,
+     -31.4,
+     4.5
+    ],
+    [
+     0.95,
+     -30.9,
+     5.3
+    ],
+    [
+     0.99,
+     -35.1,
+     4.2
+    ],
+    [
+     1.028,
+     -36.3,
+     4.8
+    ],
+    [
+     1.082,
+     -36.1,
+     5.9
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.244,
+   "ogg_dur_s": 1.195,
+   "ogg_true_peak_dbtp": -1.92,
+   "ogg_lufs_I": -14.21,
+   "max_jump_over_rms": 5.05,
+   "start_peak": 0.0,
+   "end_rms_db": -82.3,
+   "sprite": {
+    "path": "abilities/charge-up",
+    "fps": 14,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 5,
+     "end": 7,
+     "hits": [
+      6
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.3571
+     ],
+     "hits": [
+      0.4286
+     ]
+    },
+    "sprite_dur_s": 0.571,
+    "sfx_hint": "rising pitch power-up hum, burst on hit frame",
+    "element": "light",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.048,
+      "delta_ms": 48.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.3571,
+      "nearest_event_s": 0.33,
+      "delta_ms": -27.1
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.4286,
+      "nearest_event_s": 0.43,
+      "delta_ms": 1.4
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "abilities/debuff-curse",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.524,
+   "type": "one-shot",
+   "category": "ability",
+   "meta_lufs": -14.0,
+   "meta_tp": -1.3,
+   "lufs_I": -14.0,
+   "lufs_M_max": -5.97,
+   "true_peak_dbtp": -1.27,
+   "rms_dbfs": -18.32,
+   "crest_db": 17.04,
+   "dc": 7e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.05,
+   "attack_to_peak_s": 0.424,
+   "env_peak_s": 0.474,
+   "active_dur_s": 1.48,
+   "bands_pct": {
+    "sub": 16.2,
+    "low": 77.4,
+    "lowmid_mud": 3.8,
+    "mid": 2.0,
+    "presence": 0.5,
+    "air": 0.0,
+    "centroid_hz": 132,
+    "rolloff85_hz": 128
+   },
+   "stereo_corr": 0.466,
+   "mono_fold_loss_db": -1.35,
+   "phone_energy_retained_pct": 4.1,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -9.71,
+   "onsets_s": [
+    0.024,
+    0.125,
+    0.171,
+    0.256,
+    0.315,
+    0.451,
+    0.661,
+    0.781,
+    0.84,
+    0.904,
+    0.939,
+    1.115,
+    1.147,
+    1.461
+   ],
+   "env_peaks": [
+    [
+     0.06,
+     -17.3,
+     10.7
+    ],
+    [
+     0.106,
+     -18.4,
+     5.6
+    ],
+    [
+     0.172,
+     -14.3,
+     9.2
+    ],
+    [
+     0.206,
+     -14.9,
+     5.4
+    ],
+    [
+     0.254,
+     -11.9,
+     4.4
+    ],
+    [
+     0.284,
+     -10.4,
+     4.2
+    ],
+    [
+     0.318,
+     -2.7,
+     9.9
+    ],
+    [
+     0.382,
+     -3.3,
+     4.5
+    ],
+    [
+     0.432,
+     -2.6,
+     7.5
+    ],
+    [
+     0.474,
+     -0.0,
+     47.5
+    ],
+    [
+     0.506,
+     -4.6,
+     9.5
+    ],
+    [
+     0.598,
+     -4.0,
+     18.2
+    ],
+    [
+     0.674,
+     -5.6,
+     13.0
+    ],
+    [
+     0.714,
+     -13.3,
+     9.1
+    ],
+    [
+     0.754,
+     -15.0,
+     11.1
+    ],
+    [
+     0.824,
+     -10.5,
+     17.5
+    ],
+    [
+     0.914,
+     -21.0,
+     4.7
+    ],
+    [
+     0.948,
+     -23.2,
+     5.5
+    ],
+    [
+     1.014,
+     -21.2,
+     13.1
+    ],
+    [
+     1.066,
+     -23.3,
+     5.5
+    ],
+    [
+     1.092,
+     -23.2,
+     9.3
+    ],
+    [
+     1.138,
+     -24.5,
+     7.4
+    ],
+    [
+     1.18,
+     -25.5,
+     6.3
+    ],
+    [
+     1.236,
+     -26.0,
+     8.7
+    ],
+    [
+     1.296,
+     -25.9,
+     16.9
+    ],
+    [
+     1.344,
+     -31.4,
+     5.0
+    ],
+    [
+     1.388,
+     -30.3,
+     8.0
+    ],
+    [
+     1.444,
+     -33.3,
+     10.6
+    ],
+    [
+     1.486,
+     -36.3,
+     7.7
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.009,
+   "ogg_dur_s": 1.524,
+   "ogg_true_peak_dbtp": -1.43,
+   "ogg_lufs_I": -13.99,
+   "max_jump_over_rms": 0.53,
+   "start_peak": 0.0,
+   "end_rms_db": -69.4,
+   "sprite": {
+    "path": "abilities/debuff-curse",
+    "fps": 10,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 3,
+     "end": 7
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.3
+     ]
+    },
+    "sprite_dur_s": 0.8,
+    "sfx_hint": "low ominous chime, chain rattle, sinking drone",
+    "element": "void",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.3,
+      "nearest_event_s": 0.315,
+      "delta_ms": 15.0
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "auras/aura-flame",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 3.0,
+   "type": "loop",
+   "category": "aura",
+   "meta_lufs": -16.0,
+   "meta_tp": -5.7,
+   "lufs_I": -16.0,
+   "lufs_M_max": -11.13,
+   "true_peak_dbtp": -5.68,
+   "rms_dbfs": -17.98,
+   "crest_db": 12.29,
+   "dc": -0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 2.128,
+   "env_peak_s": 2.132,
+   "active_dur_s": 2.992,
+   "bands_pct": {
+    "sub": 9.3,
+    "low": 39.7,
+    "lowmid_mud": 22.0,
+    "mid": 26.8,
+    "presence": 2.1,
+    "air": 0.0,
+    "centroid_hz": 414,
+    "rolloff85_hz": 750
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": 0.0,
+   "phone_energy_retained_pct": 41.9,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.9,
+   "onsets_s": [
+    0.024,
+    0.077,
+    0.147,
+    0.256,
+    0.312,
+    0.493,
+    0.557,
+    0.6,
+    0.635,
+    0.672,
+    0.704,
+    0.789,
+    0.829,
+    0.867,
+    0.901,
+    0.941,
+    1.011,
+    1.091,
+    1.125,
+    1.197,
+    1.253,
+    1.309,
+    1.341,
+    1.435,
+    1.477,
+    1.531,
+    1.573,
+    1.624,
+    1.784,
+    1.829,
+    1.888,
+    1.939,
+    1.979,
+    2.08,
+    2.173,
+    2.221,
+    2.293,
+    2.333,
+    2.371,
+    2.432,
+    2.496,
+    2.528,
+    2.56,
+    2.6,
+    2.632,
+    2.688,
+    2.741,
+    2.784,
+    2.824,
+    2.891,
+    2.976
+   ],
+   "env_peaks": [
+    [
+     0.13,
+     -1.1,
+     6.5
+    ],
+    [
+     0.198,
+     -0.0,
+     8.2
+    ],
+    [
+     0.238,
+     -1.4,
+     7.4
+    ],
+    [
+     0.364,
+     -1.6,
+     5.8
+    ],
+    [
+     0.45,
+     -1.7,
+     5.6
+    ],
+    [
+     0.534,
+     -2.8,
+     5.0
+    ],
+    [
+     0.636,
+     -2.6,
+     5.7
+    ],
+    [
+     0.724,
+     -3.6,
+     6.4
+    ],
+    [
+     0.76,
+     -6.3,
+     4.4
+    ],
+    [
+     0.81,
+     -4.3,
+     6.7
+    ],
+    [
+     0.864,
+     -4.3,
+     6.2
+    ],
+    [
+     0.942,
+     -3.1,
+     5.2
+    ],
+    [
+     0.986,
+     -2.9,
+     6.1
+    ],
+    [
+     1.112,
+     -1.4,
+     4.7
+    ],
+    [
+     1.178,
+     -1.0,
+     7.4
+    ],
+    [
+     1.24,
+     -3.1,
+     4.3
+    ],
+    [
+     1.264,
+     -0.6,
+     7.1
+    ],
+    [
+     1.334,
+     -0.1,
+     10.9
+    ],
+    [
+     1.374,
+     -1.7,
+     5.6
+    ],
+    [
+     1.422,
+     -2.0,
+     5.4
+    ],
+    [
+     1.528,
+     -2.9,
+     6.5
+    ],
+    [
+     1.582,
+     -1.0,
+     8.7
+    ],
+    [
+     1.606,
+     -4.0,
+     4.7
+    ],
+    [
+     1.654,
+     -3.4,
+     5.7
+    ],
+    [
+     1.79,
+     -2.7,
+     6.7
+    ],
+    [
+     1.844,
+     -0.8,
+     9.1
+    ],
+    [
+     1.924,
+     -1.2,
+     7.3
+    ],
+    [
+     1.99,
+     -1.3,
+     6.2
+    ],
+    [
+     2.018,
+     -2.4,
+     5.0
+    ],
+    [
+     2.082,
+     -0.8,
+     6.7
+    ],
+    [
+     2.132,
+     -0.0,
+     10.2
+    ],
+    [
+     2.156,
+     -2.0,
+     4.4
+    ],
+    [
+     2.184,
+     -1.8,
+     4.9
+    ],
+    [
+     2.262,
+     -1.2,
+     4.3
+    ],
+    [
+     2.296,
+     -1.4,
+     4.0
+    ],
+    [
+     2.322,
+     -0.4,
+     6.7
+    ],
+    [
+     2.408,
+     -2.5,
+     4.5
+    ],
+    [
+     2.436,
+     -2.3,
+     4.8
+    ],
+    [
+     2.524,
+     -3.2,
+     4.4
+    ],
+    [
+     2.584,
+     -2.5,
+     5.3
+    ],
+    [
+     2.73,
+     -3.8,
+     5.9
+    ],
+    [
+     2.844,
+     -3.5,
+     6.0
+    ],
+    [
+     2.868,
+     -4.7,
+     4.3
+    ],
+    [
+     2.906,
+     -4.8,
+     4.0
+    ],
+    [
+     2.954,
+     -2.1,
+     5.3
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.046,
+   "loop_seam": {
+    "sample_jump_vs_p99_diff": 0.15,
+    "head_tail_rms_diff_db": 0.57,
+    "seam_spectral_flux_vs_median": 2.55
+   },
+   "ogg_dur_s": 3.0,
+   "ogg_true_peak_dbtp": -5.86,
+   "ogg_lufs_I": -16.03,
+   "max_jump_over_rms": 0.38,
+   "start_peak": 0.0077,
+   "end_rms_db": -17.3,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "auras/aura-holy",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 4.0,
+   "type": "loop",
+   "category": "aura",
+   "meta_lufs": -16.0,
+   "meta_tp": -7.4,
+   "lufs_I": -16.0,
+   "lufs_M_max": -12.01,
+   "true_peak_dbtp": -7.39,
+   "rms_dbfs": -22.27,
+   "crest_db": 14.86,
+   "dc": 0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 3.818,
+   "env_peak_s": 3.822,
+   "active_dur_s": 3.992,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 2.0,
+    "lowmid_mud": 81.9,
+    "mid": 8.5,
+    "presence": 0.3,
+    "air": 7.3,
+    "centroid_hz": 936,
+    "rolloff85_hz": 515
+   },
+   "stereo_corr": -0.156,
+   "mono_fold_loss_db": -3.75,
+   "phone_energy_retained_pct": 39.2,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -1.85,
+   "onsets_s": [
+    0.024,
+    0.056,
+    0.096,
+    0.131,
+    0.171,
+    0.211,
+    0.245,
+    0.285,
+    0.325,
+    0.363,
+    0.4,
+    0.432,
+    0.467,
+    0.515,
+    0.547,
+    0.6,
+    0.643,
+    0.677,
+    0.723,
+    0.76,
+    0.792,
+    0.845,
+    0.899,
+    0.936,
+    0.968,
+    1.013,
+    1.061,
+    1.096,
+    1.136,
+    1.176,
+    1.219,
+    1.251,
+    1.291,
+    1.352,
+    1.395,
+    1.427,
+    1.467,
+    1.528,
+    1.589,
+    1.643,
+    1.683,
+    1.717,
+    1.757,
+    1.811,
+    1.848,
+    1.88,
+    1.933,
+    1.971,
+    2.016,
+    2.056,
+    2.101,
+    2.147,
+    2.192,
+    2.245,
+    2.277,
+    2.323,
+    2.368,
+    2.4,
+    2.437,
+    2.469,
+    2.515,
+    2.568,
+    2.613,
+    2.645,
+    2.691,
+    2.752,
+    2.789,
+    2.821,
+    2.853,
+    2.896,
+    2.928,
+    2.965,
+    2.997,
+    3.029,
+    3.075,
+    3.112,
+    3.144,
+    3.187,
+    3.219,
+    3.251,
+    3.304,
+    3.349,
+    3.381,
+    3.427,
+    3.464,
+    3.496,
+    3.541,
+    3.584,
+    3.656,
+    3.717,
+    3.757,
+    3.792,
+    3.832,
+    3.872,
+    3.907,
+    3.955,
+    3.995
+   ],
+   "env_peaks": [
+    [
+     0.014,
+     -0.1,
+     5.8
+    ],
+    [
+     0.044,
+     -0.4,
+     5.2
+    ],
+    [
+     0.146,
+     -0.2,
+     5.6
+    ],
+    [
+     0.176,
+     -0.1,
+     7.0
+    ],
+    [
+     0.206,
+     -0.5,
+     5.1
+    ],
+    [
+     0.322,
+     -0.5,
+     5.0
+    ],
+    [
+     0.352,
+     -0.3,
+     6.0
+    ],
+    [
+     0.382,
+     -0.7,
+     5.4
+    ],
+    [
+     0.514,
+     -0.9,
+     5.4
+    ],
+    [
+     0.544,
+     -0.8,
+     6.3
+    ],
+    [
+     0.574,
+     -1.2,
+     4.6
+    ],
+    [
+     0.69,
+     -1.6,
+     4.4
+    ],
+    [
+     0.72,
+     -1.3,
+     5.7
+    ],
+    [
+     0.75,
+     -1.8,
+     5.3
+    ],
+    [
+     0.882,
+     -2.1,
+     4.6
+    ],
+    [
+     0.912,
+     -2.2,
+     5.7
+    ],
+    [
+     0.942,
+     -2.5,
+     4.6
+    ],
+    [
+     1.088,
+     -2.8,
+     4.8
+    ],
+    [
+     1.118,
+     -3.0,
+     4.5
+    ],
+    [
+     1.266,
+     -3.3,
+     5.2
+    ],
+    [
+     1.296,
+     -3.5,
+     4.7
+    ],
+    [
+     1.442,
+     -3.5,
+     5.5
+    ],
+    [
+     1.472,
+     -3.5,
+     5.7
+    ],
+    [
+     1.618,
+     -3.4,
+     5.4
+    ],
+    [
+     1.648,
+     -3.2,
+     6.7
+    ],
+    [
+     1.678,
+     -3.6,
+     5.0
+    ],
+    [
+     1.778,
+     -3.6,
+     4.8
+    ],
+    [
+     1.808,
+     -3.0,
+     7.2
+    ],
+    [
+     1.84,
+     -2.8,
+     6.3
+    ],
+    [
+     1.87,
+     -3.1,
+     5.2
+    ],
+    [
+     1.968,
+     -2.9,
+     6.2
+    ],
+    [
+     2.0,
+     -2.4,
+     8.1
+    ],
+    [
+     2.03,
+     -2.3,
+     7.4
+    ],
+    [
+     2.144,
+     -2.4,
+     5.5
+    ],
+    [
+     2.176,
+     -2.0,
+     7.1
+    ],
+    [
+     2.206,
+     -1.7,
+     7.5
+    ],
+    [
+     2.32,
+     -1.9,
+     5.1
+    ],
+    [
+     2.35,
+     -1.7,
+     6.4
+    ],
+    [
+     2.382,
+     -1.3,
+     7.0
+    ],
+    [
+     2.412,
+     -1.7,
+     4.4
+    ],
+    [
+     2.528,
+     -1.4,
+     5.9
+    ],
+    [
+     2.558,
+     -1.0,
+     6.7
+    ],
+    [
+     2.588,
+     -1.4,
+     4.7
+    ],
+    [
+     2.69,
+     -1.3,
+     4.6
+    ],
+    [
+     2.72,
+     -1.0,
+     6.3
+    ],
+    [
+     2.75,
+     -0.9,
+     6.2
+    ],
+    [
+     2.78,
+     -1.3,
+     4.1
+    ],
+    [
+     2.882,
+     -1.0,
+     5.9
+    ],
+    [
+     2.912,
+     -0.7,
+     7.0
+    ],
+    [
+     2.942,
+     -1.1,
+     5.0
+    ],
+    [
+     3.058,
+     -0.9,
+     5.7
+    ],
+    [
+     3.088,
+     -0.5,
+     8.2
+    ],
+    [
+     3.118,
+     -0.8,
+     6.0
+    ],
+    [
+     3.234,
+     -0.8,
+     6.0
+    ],
+    [
+     3.264,
+     -0.4,
+     9.0
+    ],
+    [
+     3.294,
+     -0.5,
+     6.8
+    ],
+    [
+     3.41,
+     -0.7,
+     5.5
+    ],
+    [
+     3.44,
+     -0.2,
+     9.0
+    ],
+    [
+     3.47,
+     -0.3,
+     6.8
+    ],
+    [
+     3.502,
+     -1.0,
+     4.0
+    ],
+    [
+     3.586,
+     -0.7,
+     4.5
+    ],
+    [
+     3.616,
+     -0.1,
+     8.4
+    ],
+    [
+     3.646,
+     -0.1,
+     8.3
+    ],
+    [
+     3.678,
+     -0.7,
+     4.1
+    ],
+    [
+     3.792,
+     -0.1,
+     7.1
+    ],
+    [
+     3.822,
+     -0.0,
+     8.0
+    ],
+    [
+     3.868,
+     -0.5,
+     4.2
+    ],
+    [
+     3.97,
+     -0.2,
+     5.8
+    ]
+   ],
+   "ring_tonal_persistence": 0.076,
+   "share_1k5_9k": 0.045,
+   "loop_seam": {
+    "sample_jump_vs_p99_diff": 0.33,
+    "head_tail_rms_diff_db": -0.23,
+    "seam_spectral_flux_vs_median": 1.08
+   },
+   "ogg_dur_s": 4.0,
+   "ogg_true_peak_dbtp": -7.54,
+   "ogg_lufs_I": -15.98,
+   "max_jump_over_rms": 1.57,
+   "start_peak": 0.2505,
+   "end_rms_db": -21.3,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "auras/aura-void",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 4.0,
+   "type": "loop",
+   "category": "aura",
+   "meta_lufs": -16.0,
+   "meta_tp": -3.4,
+   "lufs_I": -16.0,
+   "lufs_M_max": -9.53,
+   "true_peak_dbtp": -3.41,
+   "rms_dbfs": -16.85,
+   "crest_db": 13.41,
+   "dc": -0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 2.618,
+   "env_peak_s": 2.622,
+   "active_dur_s": 3.992,
+   "bands_pct": {
+    "sub": 48.7,
+    "low": 21.0,
+    "lowmid_mud": 8.4,
+    "mid": 14.0,
+    "presence": 6.5,
+    "air": 1.3,
+    "centroid_hz": 492,
+    "rolloff85_hz": 1007
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": 0.0,
+   "phone_energy_retained_pct": 26.7,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.68,
+   "onsets_s": [
+    0.024,
+    0.088,
+    0.123,
+    0.205,
+    0.245,
+    0.32,
+    0.416,
+    0.453,
+    0.523,
+    0.597,
+    0.629,
+    0.669,
+    0.744,
+    0.779,
+    0.853,
+    0.92,
+    0.989,
+    1.027,
+    1.072,
+    1.104,
+    1.152,
+    1.203,
+    1.235,
+    1.291,
+    1.325,
+    1.448,
+    1.488,
+    1.523,
+    1.565,
+    1.608,
+    1.672,
+    1.728,
+    1.8,
+    1.832,
+    1.864,
+    1.901,
+    1.947,
+    1.979,
+    2.016,
+    2.048,
+    2.085,
+    2.123,
+    2.163,
+    2.197,
+    2.253,
+    2.293,
+    2.328,
+    2.376,
+    2.413,
+    2.472,
+    2.507,
+    2.549,
+    2.603,
+    2.64,
+    2.685,
+    2.741,
+    2.792,
+    2.837,
+    2.904,
+    2.952,
+    3.0,
+    3.032,
+    3.109,
+    3.144,
+    3.181,
+    3.251,
+    3.291,
+    3.323,
+    3.392,
+    3.429,
+    3.469,
+    3.504,
+    3.587,
+    3.651,
+    3.709,
+    3.763,
+    3.797,
+    3.859,
+    3.891,
+    3.96,
+    3.992
+   ],
+   "env_peaks": [
+    [
+     0.042,
+     -1.6,
+     4.3
+    ],
+    [
+     0.11,
+     -2.2,
+     4.8
+    ],
+    [
+     0.15,
+     -0.2,
+     7.0
+    ],
+    [
+     0.258,
+     -2.1,
+     4.7
+    ],
+    [
+     0.298,
+     -1.9,
+     6.3
+    ],
+    [
+     0.362,
+     -2.4,
+     7.5
+    ],
+    [
+     0.404,
+     -2.6,
+     6.8
+    ],
+    [
+     0.448,
+     -4.0,
+     4.4
+    ],
+    [
+     0.474,
+     -1.6,
+     8.6
+    ],
+    [
+     0.514,
+     -2.3,
+     8.6
+    ],
+    [
+     0.558,
+     -3.7,
+     7.3
+    ],
+    [
+     0.584,
+     -3.0,
+     8.7
+    ],
+    [
+     0.622,
+     -1.0,
+     12.5
+    ],
+    [
+     0.668,
+     -4.7,
+     9.1
+    ],
+    [
+     0.732,
+     -2.6,
+     11.5
+    ],
+    [
+     0.77,
+     -3.3,
+     9.6
+    ],
+    [
+     0.836,
+     -3.4,
+     7.4
+    ],
+    [
+     0.878,
+     -3.7,
+     5.2
+    ],
+    [
+     0.946,
+     -2.3,
+     7.9
+    ],
+    [
+     0.988,
+     -2.7,
+     6.5
+    ],
+    [
+     1.03,
+     -3.4,
+     5.1
+    ],
+    [
+     1.054,
+     -2.3,
+     6.8
+    ],
+    [
+     1.096,
+     -1.9,
+     7.5
+    ],
+    [
+     1.14,
+     -3.6,
+     4.6
+    ],
+    [
+     1.206,
+     -2.7,
+     6.0
+    ],
+    [
+     1.35,
+     -2.3,
+     5.4
+    ],
+    [
+     1.418,
+     -2.4,
+     5.0
+    ],
+    [
+     1.526,
+     -1.9,
+     12.7
+    ],
+    [
+     1.568,
+     -2.4,
+     5.5
+    ],
+    [
+     1.678,
+     -2.9,
+     6.6
+    ],
+    [
+     1.716,
+     -4.1,
+     4.9
+    ],
+    [
+     1.78,
+     -3.6,
+     4.3
+    ],
+    [
+     1.826,
+     -3.4,
+     6.8
+    ],
+    [
+     1.89,
+     -3.1,
+     7.3
+    ],
+    [
+     1.932,
+     -3.7,
+     8.7
+    ],
+    [
+     1.974,
+     -4.7,
+     4.6
+    ],
+    [
+     2.0,
+     -2.4,
+     10.6
+    ],
+    [
+     2.04,
+     -2.7,
+     9.5
+    ],
+    [
+     2.084,
+     -4.3,
+     7.0
+    ],
+    [
+     2.11,
+     -3.7,
+     7.8
+    ],
+    [
+     2.15,
+     -1.3,
+     11.8
+    ],
+    [
+     2.216,
+     -4.7,
+     7.8
+    ],
+    [
+     2.258,
+     -3.6,
+     6.5
+    ],
+    [
+     2.298,
+     -2.9,
+     8.7
+    ],
+    [
+     2.362,
+     -2.4,
+     7.5
+    ],
+    [
+     2.406,
+     -2.9,
+     5.3
+    ],
+    [
+     2.472,
+     -1.1,
+     7.1
+    ],
+    [
+     2.514,
+     -1.0,
+     6.4
+    ],
+    [
+     2.584,
+     -1.9,
+     4.5
+    ],
+    [
+     2.622,
+     -0.0,
+     14.8
+    ],
+    [
+     2.694,
+     -2.2,
+     4.1
+    ],
+    [
+     2.732,
+     -1.1,
+     5.4
+    ],
+    [
+     2.768,
+     -1.8,
+     4.7
+    ],
+    [
+     2.836,
+     -2.2,
+     4.6
+    ],
+    [
+     2.884,
+     -2.6,
+     5.0
+    ],
+    [
+     2.944,
+     -1.9,
+     6.3
+    ],
+    [
+     2.988,
+     -2.8,
+     6.5
+    ],
+    [
+     3.03,
+     -3.6,
+     5.5
+    ],
+    [
+     3.054,
+     -3.1,
+     6.5
+    ],
+    [
+     3.094,
+     -2.2,
+     9.8
+    ],
+    [
+     3.14,
+     -4.5,
+     8.3
+    ],
+    [
+     3.166,
+     -5.0,
+     4.4
+    ],
+    [
+     3.204,
+     -3.6,
+     9.2
+    ],
+    [
+     3.244,
+     -4.9,
+     5.9
+    ],
+    [
+     3.308,
+     -4.2,
+     5.4
+    ],
+    [
+     3.352,
+     -4.4,
+     4.9
+    ],
+    [
+     3.418,
+     -3.1,
+     10.0
+    ],
+    [
+     3.46,
+     -3.6,
+     7.2
+    ],
+    [
+     3.502,
+     -4.6,
+     6.7
+    ],
+    [
+     3.528,
+     -3.5,
+     8.0
+    ],
+    [
+     3.568,
+     -3.0,
+     11.6
+    ],
+    [
+     3.612,
+     -4.9,
+     4.8
+    ],
+    [
+     3.638,
+     -4.8,
+     7.0
+    ],
+    [
+     3.678,
+     -3.1,
+     9.5
+    ],
+    [
+     3.78,
+     -3.6,
+     5.1
+    ],
+    [
+     3.89,
+     -2.4,
+     5.2
+    ],
+    [
+     3.944,
+     -2.0,
+     5.8
+    ],
+    [
+     3.976,
+     -2.7,
+     5.0
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.112,
+   "loop_seam": {
+    "sample_jump_vs_p99_diff": 0.53,
+    "head_tail_rms_diff_db": 1.18,
+    "seam_spectral_flux_vs_median": 1.02
+   },
+   "ogg_dur_s": 4.0,
+   "ogg_true_peak_dbtp": -3.55,
+   "ogg_lufs_I": -16.2,
+   "max_jump_over_rms": 1.02,
+   "start_peak": 0.1755,
+   "end_rms_db": -18.0,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "auras/battle-aura-gold",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.6,
+   "type": "loop",
+   "category": "aura",
+   "meta_lufs": -16.0,
+   "meta_tp": -4.8,
+   "lufs_I": -16.0,
+   "lufs_M_max": -11.49,
+   "true_peak_dbtp": -4.81,
+   "rms_dbfs": -18.22,
+   "crest_db": 13.41,
+   "dc": 0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 1.184,
+   "env_peak_s": 1.188,
+   "active_dur_s": 1.592,
+   "bands_pct": {
+    "sub": 9.8,
+    "low": 38.9,
+    "lowmid_mud": 22.2,
+    "mid": 26.9,
+    "presence": 2.2,
+    "air": 0.0,
+    "centroid_hz": 418,
+    "rolloff85_hz": 761
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": 0.0,
+   "phone_energy_retained_pct": 42.1,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.81,
+   "onsets_s": [
+    0.024,
+    0.096,
+    0.144,
+    0.192,
+    0.235,
+    0.304,
+    0.384,
+    0.419,
+    0.504,
+    0.541,
+    0.589,
+    0.701,
+    0.789,
+    0.851,
+    0.893,
+    0.944,
+    0.995,
+    1.043,
+    1.176,
+    1.232,
+    1.267,
+    1.341,
+    1.373,
+    1.416,
+    1.459,
+    1.493,
+    1.531,
+    1.565,
+    1.597
+   ],
+   "env_peaks": [
+    [
+     0.016,
+     -3.9,
+     4.9
+    ],
+    [
+     0.068,
+     -4.4,
+     4.4
+    ],
+    [
+     0.094,
+     -2.3,
+     6.6
+    ],
+    [
+     0.166,
+     -2.3,
+     5.9
+    ],
+    [
+     0.246,
+     -0.9,
+     7.3
+    ],
+    [
+     0.308,
+     -2.2,
+     5.4
+    ],
+    [
+     0.338,
+     -0.5,
+     8.8
+    ],
+    [
+     0.408,
+     -1.8,
+     4.5
+    ],
+    [
+     0.458,
+     -1.3,
+     6.3
+    ],
+    [
+     0.59,
+     -2.1,
+     4.6
+    ],
+    [
+     0.646,
+     -3.3,
+     4.4
+    ],
+    [
+     0.714,
+     -3.6,
+     5.3
+    ],
+    [
+     0.748,
+     -3.8,
+     5.2
+    ],
+    [
+     0.846,
+     -3.7,
+     7.8
+    ],
+    [
+     0.876,
+     -5.1,
+     5.0
+    ],
+    [
+     0.912,
+     -1.8,
+     8.2
+    ],
+    [
+     0.972,
+     -3.1,
+     5.2
+    ],
+    [
+     1.01,
+     -2.8,
+     4.8
+    ],
+    [
+     1.078,
+     -1.7,
+     5.7
+    ],
+    [
+     1.134,
+     -0.3,
+     4.8
+    ],
+    [
+     1.188,
+     -0.0,
+     10.7
+    ],
+    [
+     1.226,
+     -0.2,
+     5.6
+    ],
+    [
+     1.364,
+     -1.6,
+     5.8
+    ],
+    [
+     1.408,
+     -2.2,
+     5.6
+    ],
+    [
+     1.436,
+     -2.9,
+     4.3
+    ],
+    [
+     1.48,
+     -3.3,
+     5.5
+    ],
+    [
+     1.522,
+     -5.0,
+     4.9
+    ],
+    [
+     1.566,
+     -4.3,
+     5.9
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.048,
+   "loop_seam": {
+    "sample_jump_vs_p99_diff": 0.29,
+    "head_tail_rms_diff_db": 0.14,
+    "seam_spectral_flux_vs_median": 1.41
+   },
+   "ogg_dur_s": 1.6,
+   "ogg_true_peak_dbtp": -4.83,
+   "ogg_lufs_I": -16.03,
+   "max_jump_over_rms": 0.37,
+   "start_peak": 0.2085,
+   "end_rms_db": -18.2,
+   "sprite": {
+    "path": "auras/battle-aura-gold",
+    "fps": 10,
+    "frames": 8,
+    "sync_frames": {
+     "loop_start": 0,
+     "pulse": 4,
+     "end": 7
+    },
+    "sync_s": {
+     "pulse": [
+      0.4
+     ]
+    },
+    "sprite_dur_s": 0.8,
+    "sfx_hint": "loop: low roaring flame rumble with a soft swell on the pulse frame",
+    "element": "light",
+    "loop": true
+   },
+   "sync_match": {
+    "pulse": [
+     {
+      "target_s": 0.4,
+      "nearest_event_s": 0.408,
+      "delta_ms": 8.0
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "beams/beam-charge",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.415,
+   "type": "one-shot",
+   "category": "beam",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.4,
+   "lufs_I": -14.0,
+   "lufs_M_max": -8.07,
+   "true_peak_dbtp": -2.44,
+   "rms_dbfs": -18.64,
+   "crest_db": 16.15,
+   "dc": -7e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.184,
+   "attack_to_peak_s": 1.092,
+   "env_peak_s": 1.276,
+   "active_dur_s": 1.392,
+   "bands_pct": {
+    "sub": 1.4,
+    "low": 58.4,
+    "lowmid_mud": 2.9,
+    "mid": 8.4,
+    "presence": 17.2,
+    "air": 11.7,
+    "centroid_hz": 1593,
+    "rolloff85_hz": 4406
+   },
+   "stereo_corr": 0.709,
+   "mono_fold_loss_db": -0.69,
+   "phone_energy_retained_pct": 34.3,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -1.59,
+   "onsets_s": [
+    0.024,
+    0.077,
+    0.112,
+    0.171,
+    0.253,
+    0.285,
+    0.317,
+    0.355,
+    0.408,
+    0.44,
+    0.475,
+    0.525,
+    0.579,
+    0.656,
+    0.728,
+    0.776,
+    0.872,
+    0.907,
+    0.941,
+    0.976,
+    1.021,
+    1.085,
+    1.12,
+    1.163,
+    1.221,
+    1.267,
+    1.301,
+    1.333,
+    1.381
+   ],
+   "env_peaks": [
+    [
+     0.45,
+     -10.6,
+     4.4
+    ],
+    [
+     0.952,
+     -3.4,
+     4.4
+    ],
+    [
+     1.276,
+     -0.0,
+     39.2
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.293,
+   "ogg_dur_s": 1.415,
+   "ogg_true_peak_dbtp": -2.8,
+   "ogg_lufs_I": -14.22,
+   "max_jump_over_rms": 3.63,
+   "start_peak": 0.0,
+   "end_rms_db": -49.1,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "beams/beam-end",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.924,
+   "type": "one-shot",
+   "category": "beam",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.6,
+   "lufs_I": -14.0,
+   "lufs_M_max": -7.45,
+   "true_peak_dbtp": -2.57,
+   "rms_dbfs": -17.96,
+   "crest_db": 15.38,
+   "dc": -0.00012,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.026,
+   "env_peak_s": 0.03,
+   "active_dur_s": 0.78,
+   "bands_pct": {
+    "sub": 1.8,
+    "low": 57.9,
+    "lowmid_mud": 3.7,
+    "mid": 21.5,
+    "presence": 11.7,
+    "air": 3.4,
+    "centroid_hz": 910,
+    "rolloff85_hz": 2003
+   },
+   "stereo_corr": 0.556,
+   "mono_fold_loss_db": -1.09,
+   "phone_energy_retained_pct": 37.7,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.08,
+   "onsets_s": [
+    0.024,
+    0.128,
+    0.469,
+    0.891
+   ],
+   "env_peaks": [
+    [
+     0.188,
+     -4.3,
+     5.7
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.241,
+   "ogg_dur_s": 0.924,
+   "ogg_true_peak_dbtp": -2.27,
+   "ogg_lufs_I": -14.16,
+   "max_jump_over_rms": 3.14,
+   "start_peak": 0.0016,
+   "end_rms_db": -79.3,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "beams/beam-sustain",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 2.0,
+   "type": "loop",
+   "category": "beam",
+   "meta_lufs": -16.0,
+   "meta_tp": -6.1,
+   "lufs_I": -16.0,
+   "lufs_M_max": -11.23,
+   "true_peak_dbtp": -6.04,
+   "rms_dbfs": -17.33,
+   "crest_db": 11.28,
+   "dc": -0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.016,
+   "env_peak_s": 0.02,
+   "active_dur_s": 1.992,
+   "bands_pct": {
+    "sub": 64.3,
+    "low": 11.9,
+    "lowmid_mud": 4.2,
+    "mid": 7.2,
+    "presence": 5.0,
+    "air": 7.4,
+    "centroid_hz": 858,
+    "rolloff85_hz": 679
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": 0.0,
+   "phone_energy_retained_pct": 18.6,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -4.13,
+   "onsets_s": [
+    0.024,
+    0.069,
+    0.125,
+    0.171,
+    0.219,
+    0.253,
+    0.296,
+    0.368,
+    0.413,
+    0.448,
+    0.528,
+    0.576,
+    0.613,
+    0.645,
+    0.693,
+    0.733,
+    0.8,
+    0.845,
+    0.912,
+    0.96,
+    1.016,
+    1.069,
+    1.125,
+    1.165,
+    1.253,
+    1.299,
+    1.344,
+    1.392,
+    1.448,
+    1.485,
+    1.584,
+    1.619,
+    1.693,
+    1.733,
+    1.819,
+    1.869,
+    1.912,
+    1.96
+   ],
+   "env_peaks": [
+    [
+     1.02,
+     -0.3,
+     4.3
+    ]
+   ],
+   "ring_tonal_persistence": 0.005,
+   "share_1k5_9k": 0.115,
+   "loop_seam": {
+    "sample_jump_vs_p99_diff": 0.49,
+    "head_tail_rms_diff_db": 1.15,
+    "seam_spectral_flux_vs_median": 1.04
+   },
+   "ogg_dur_s": 2.0,
+   "ogg_true_peak_dbtp": -6.13,
+   "ogg_lufs_I": -16.11,
+   "max_jump_over_rms": 1.45,
+   "start_peak": 0.2468,
+   "end_rms_db": -16.4,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "beams/radiant-beam",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.192,
+   "type": "one-shot",
+   "category": "beam",
+   "meta_lufs": -14.0,
+   "meta_tp": -3.0,
+   "lufs_I": -14.0,
+   "lufs_M_max": -8.64,
+   "true_peak_dbtp": -3.03,
+   "rms_dbfs": -19.62,
+   "crest_db": 16.46,
+   "dc": 0.00016,
+   "clipped_samples": 0,
+   "audible_start_s": 0.064,
+   "attack_to_peak_s": 0.158,
+   "env_peak_s": 0.222,
+   "active_dur_s": 0.878,
+   "bands_pct": {
+    "sub": 42.6,
+    "low": 27.0,
+    "lowmid_mud": 1.8,
+    "mid": 8.9,
+    "presence": 11.6,
+    "air": 8.1,
+    "centroid_hz": 1139,
+    "rolloff85_hz": 2894
+   },
+   "stereo_corr": 0.736,
+   "mono_fold_loss_db": -0.62,
+   "phone_energy_retained_pct": 26.5,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -3.5,
+   "onsets_s": [
+    0.024,
+    0.144
+   ],
+   "env_peaks": [
+    [
+     0.15,
+     -0.3,
+     6.9
+    ],
+    [
+     0.222,
+     -0.0,
+     49.1
+    ],
+    [
+     0.286,
+     -1.6,
+     5.0
+    ],
+    [
+     0.31,
+     -1.0,
+     6.3
+    ],
+    [
+     0.35,
+     -2.2,
+     6.8
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.224,
+   "ogg_dur_s": 1.192,
+   "ogg_true_peak_dbtp": -3.15,
+   "ogg_lufs_I": -14.22,
+   "max_jump_over_rms": 3.3,
+   "start_peak": 0.0,
+   "end_rms_db": -89.3,
+   "sprite": {
+    "path": "beams/radiant-beam",
+    "fps": 14,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 2,
+     "end": 7,
+     "hits": [
+      2,
+      3,
+      4
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.1429
+     ],
+     "hits": [
+      0.1429,
+      0.2143,
+      0.2857
+     ]
+    },
+    "sprite_dur_s": 0.571,
+    "sfx_hint": "charge whine, sustained bright beam hum (hits 2-4), fizzle out",
+    "element": "light",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.1429,
+      "nearest_event_s": 0.144,
+      "delta_ms": 1.1
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.1429,
+      "nearest_event_s": 0.144,
+      "delta_ms": 1.1
+     },
+     {
+      "target_s": 0.2143,
+      "nearest_event_s": 0.222,
+      "delta_ms": 7.7
+     },
+     {
+      "target_s": 0.2857,
+      "nearest_event_s": 0.286,
+      "delta_ms": 0.3
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "beams/radiant-beam/sustain-loop",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 2.0,
+   "type": "loop",
+   "category": "beam",
+   "meta_lufs": -16.0,
+   "meta_tp": -6.1,
+   "lufs_I": -16.0,
+   "lufs_M_max": -11.23,
+   "true_peak_dbtp": -6.04,
+   "rms_dbfs": -17.33,
+   "crest_db": 11.28,
+   "dc": -0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.016,
+   "env_peak_s": 0.02,
+   "active_dur_s": 1.992,
+   "bands_pct": {
+    "sub": 64.3,
+    "low": 11.9,
+    "lowmid_mud": 4.2,
+    "mid": 7.2,
+    "presence": 5.0,
+    "air": 7.4,
+    "centroid_hz": 858,
+    "rolloff85_hz": 679
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": 0.0,
+   "phone_energy_retained_pct": 18.6,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -4.13,
+   "onsets_s": [
+    0.024,
+    0.069,
+    0.125,
+    0.171,
+    0.219,
+    0.253,
+    0.296,
+    0.368,
+    0.413,
+    0.448,
+    0.528,
+    0.576,
+    0.613,
+    0.645,
+    0.693,
+    0.733,
+    0.8,
+    0.845,
+    0.912,
+    0.96,
+    1.016,
+    1.069,
+    1.125,
+    1.165,
+    1.253,
+    1.299,
+    1.344,
+    1.392,
+    1.448,
+    1.485,
+    1.584,
+    1.619,
+    1.693,
+    1.733,
+    1.819,
+    1.869,
+    1.912,
+    1.96
+   ],
+   "env_peaks": [
+    [
+     1.02,
+     -0.3,
+     4.3
+    ]
+   ],
+   "ring_tonal_persistence": 0.005,
+   "share_1k5_9k": 0.115,
+   "loop_seam": {
+    "sample_jump_vs_p99_diff": 0.49,
+    "head_tail_rms_diff_db": 1.15,
+    "seam_spectral_flux_vs_median": 1.04
+   },
+   "ogg_dur_s": 2.0,
+   "ogg_true_peak_dbtp": -6.13,
+   "ogg_lufs_I": -16.11,
+   "max_jump_over_rms": 1.45,
+   "start_peak": 0.2468,
+   "end_rms_db": -16.4,
+   "sprite": {
+    "path": "beams/radiant-beam",
+    "fps": 14,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 2,
+     "end": 7,
+     "hits": [
+      2,
+      3,
+      4
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.1429
+     ],
+     "hits": [
+      0.1429,
+      0.2143,
+      0.2857
+     ]
+    },
+    "sprite_dur_s": 0.571,
+    "sfx_hint": "charge whine, sustained bright beam hum (hits 2-4), fizzle out",
+    "element": "light",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.1429,
+      "nearest_event_s": 0.125,
+      "delta_ms": -17.9
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.1429,
+      "nearest_event_s": 0.125,
+      "delta_ms": -17.9
+     },
+     {
+      "target_s": 0.2143,
+      "nearest_event_s": 0.219,
+      "delta_ms": 4.7
+     },
+     {
+      "target_s": 0.2857,
+      "nearest_event_s": 0.296,
+      "delta_ms": 10.3
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "impacts/critical-hit-flash",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.168,
+   "type": "one-shot",
+   "category": "impact",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.8,
+   "lufs_I": -14.0,
+   "lufs_M_max": -6.98,
+   "true_peak_dbtp": -2.78,
+   "rms_dbfs": -18.15,
+   "crest_db": 15.37,
+   "dc": 0.00014,
+   "clipped_samples": 0,
+   "audible_start_s": 0.108,
+   "attack_to_peak_s": 0.052,
+   "env_peak_s": 0.16,
+   "active_dur_s": 1.108,
+   "bands_pct": {
+    "sub": 5.0,
+    "low": 85.7,
+    "lowmid_mud": 5.1,
+    "mid": 1.5,
+    "presence": 1.6,
+    "air": 1.1,
+    "centroid_hz": 259,
+    "rolloff85_hz": 164
+   },
+   "stereo_corr": 0.533,
+   "mono_fold_loss_db": -1.15,
+   "phone_energy_retained_pct": 6.6,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -8.06,
+   "onsets_s": [
+    0.117
+   ],
+   "env_peaks": [
+    [
+     0.16,
+     -0.0,
+     49.1
+    ],
+    [
+     0.228,
+     -0.9,
+     8.7
+    ],
+    [
+     0.278,
+     -1.0,
+     10.4
+    ],
+    [
+     0.316,
+     -4.9,
+     9.7
+    ],
+    [
+     0.386,
+     -5.2,
+     11.5
+    ],
+    [
+     0.436,
+     -7.8,
+     6.1
+    ],
+    [
+     0.518,
+     -8.5,
+     14.9
+    ],
+    [
+     0.556,
+     -11.6,
+     4.8
+    ],
+    [
+     0.646,
+     -13.3,
+     7.7
+    ],
+    [
+     0.82,
+     -21.2,
+     10.4
+    ],
+    [
+     0.862,
+     -26.8,
+     6.1
+    ],
+    [
+     0.922,
+     -25.5,
+     10.4
+    ],
+    [
+     0.99,
+     -32.5,
+     5.1
+    ],
+    [
+     1.044,
+     -29.3,
+     12.6
+    ],
+    [
+     1.11,
+     -37.8,
+     7.1
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.03,
+   "ogg_dur_s": 1.168,
+   "ogg_true_peak_dbtp": -2.85,
+   "ogg_lufs_I": -14.0,
+   "max_jump_over_rms": 2.54,
+   "start_peak": 0.0,
+   "end_rms_db": -75.7,
+   "sprite": {
+    "path": "impacts/critical-hit-flash",
+    "fps": 18,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 2,
+     "end": 7,
+     "hits": [
+      2
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.1111
+     ],
+     "hits": [
+      0.1111
+     ]
+    },
+    "sprite_dur_s": 0.444,
+    "sfx_hint": "sharp high slash-ring + glass shatter, dramatic",
+    "element": "neutral",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.117,
+      "delta_ms": 117.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.1111,
+      "nearest_event_s": 0.117,
+      "delta_ms": 5.9
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.1111,
+      "nearest_event_s": 0.117,
+      "delta_ms": 5.9
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "impacts/heavy-impact-burst",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.124,
+   "type": "one-shot",
+   "category": "impact",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.5,
+   "lufs_I": -14.0,
+   "lufs_M_max": -6.54,
+   "true_peak_dbtp": -2.46,
+   "rms_dbfs": -17.82,
+   "crest_db": 15.34,
+   "dc": 0.00055,
+   "clipped_samples": 0,
+   "audible_start_s": 0.06,
+   "attack_to_peak_s": 0.008,
+   "env_peak_s": 0.068,
+   "active_dur_s": 1.06,
+   "bands_pct": {
+    "sub": 2.4,
+    "low": 87.9,
+    "lowmid_mud": 4.5,
+    "mid": 3.2,
+    "presence": 1.8,
+    "air": 0.1,
+    "centroid_hz": 209,
+    "rolloff85_hz": 140
+   },
+   "stereo_corr": 0.543,
+   "mono_fold_loss_db": -1.13,
+   "phone_energy_retained_pct": 7.5,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -8.91,
+   "onsets_s": [
+    0.024,
+    0.067,
+    0.976
+   ],
+   "env_peaks": [
+    [
+     0.068,
+     -0.0,
+     38.0
+    ],
+    [
+     0.13,
+     -0.5,
+     8.1
+    ],
+    [
+     0.212,
+     -6.9,
+     4.2
+    ],
+    [
+     0.254,
+     -3.0,
+     10.8
+    ],
+    [
+     0.302,
+     -3.2,
+     4.4
+    ],
+    [
+     0.4,
+     -14.7,
+     6.3
+    ],
+    [
+     0.494,
+     -13.4,
+     12.0
+    ],
+    [
+     0.54,
+     -15.3,
+     4.2
+    ],
+    [
+     0.65,
+     -20.5,
+     4.6
+    ],
+    [
+     0.786,
+     -21.5,
+     6.2
+    ],
+    [
+     0.904,
+     -32.8,
+     6.5
+    ],
+    [
+     0.954,
+     -35.3,
+     7.5
+    ],
+    [
+     1.0,
+     -38.2,
+     4.1
+    ],
+    [
+     1.032,
+     -35.4,
+     11.3
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.027,
+   "ogg_dur_s": 1.124,
+   "ogg_true_peak_dbtp": -2.35,
+   "ogg_lufs_I": -14.0,
+   "max_jump_over_rms": 1.32,
+   "start_peak": 0.0001,
+   "end_rms_db": -74.9,
+   "sprite": {
+    "path": "impacts/heavy-impact-burst",
+    "fps": 16,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 2,
+     "end": 7,
+     "hits": [
+      1
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.125
+     ],
+     "hits": [
+      0.0625
+     ]
+    },
+    "sprite_dur_s": 0.5,
+    "sfx_hint": "heavy thud + boom, rumble and dust tail",
+    "element": "neutral",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.125,
+      "nearest_event_s": 0.13,
+      "delta_ms": 5.0
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.0625,
+      "nearest_event_s": 0.067,
+      "delta_ms": 4.5
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "impacts/hit-spark",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.366,
+   "type": "one-shot",
+   "category": "impact",
+   "meta_lufs": -14.0,
+   "meta_tp": -1.9,
+   "lufs_I": null,
+   "lufs_M_max": -11.09,
+   "true_peak_dbtp": -1.86,
+   "rms_dbfs": -16.4,
+   "crest_db": 14.52,
+   "dc": 0.0006,
+   "clipped_samples": 0,
+   "audible_start_s": 0.04,
+   "attack_to_peak_s": 0.006,
+   "env_peak_s": 0.046,
+   "active_dur_s": 0.278,
+   "bands_pct": {
+    "sub": 0.1,
+    "low": 82.7,
+    "lowmid_mud": 2.8,
+    "mid": 3.1,
+    "presence": 6.0,
+    "air": 5.2,
+    "centroid_hz": 759,
+    "rolloff85_hz": 328
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": -0.0,
+   "phone_energy_retained_pct": 12.5,
+   "phone_loudness_basis": "momentary",
+   "phone_loudness_drop_lu": -9.04,
+   "onsets_s": [
+    0.024
+   ],
+   "env_peaks": [
+    [
+     0.046,
+     -0.0,
+     42.3
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.111,
+   "ogg_dur_s": 0.366,
+   "ogg_true_peak_dbtp": -1.57,
+   "ogg_lufs_I": null,
+   "max_jump_over_rms": 2.7,
+   "start_peak": 0.0001,
+   "end_rms_db": -77.0,
+   "sprite": {
+    "path": "impacts/hit-spark",
+    "fps": 24,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 2,
+     "end": 7,
+     "hits": [
+      1
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.0833
+     ],
+     "hits": [
+      0.0417
+     ]
+    },
+    "sprite_dur_s": 0.333,
+    "sfx_hint": "short crisp tick/snap",
+    "element": "neutral",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.0833,
+      "nearest_event_s": 0.046,
+      "delta_ms": -37.3
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.0417,
+      "nearest_event_s": 0.046,
+      "delta_ms": 4.3
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/fire-burst",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.295,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.7,
+   "lufs_I": -14.0,
+   "lufs_M_max": -6.19,
+   "true_peak_dbtp": -2.71,
+   "rms_dbfs": -17.55,
+   "crest_db": 14.81,
+   "dc": 0.00027,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.166,
+   "env_peak_s": 0.17,
+   "active_dur_s": 1.194,
+   "bands_pct": {
+    "sub": 5.7,
+    "low": 83.0,
+    "lowmid_mud": 4.1,
+    "mid": 4.4,
+    "presence": 2.4,
+    "air": 0.3,
+    "centroid_hz": 225,
+    "rolloff85_hz": 152
+   },
+   "stereo_corr": 0.651,
+   "mono_fold_loss_db": -0.83,
+   "phone_energy_retained_pct": 9.1,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -8.12,
+   "onsets_s": [
+    0.024,
+    0.088,
+    0.48,
+    0.579,
+    0.675,
+    0.712,
+    0.792,
+    0.829,
+    0.941,
+    1.048,
+    1.085
+   ],
+   "env_peaks": [
+    [
+     0.076,
+     -0.5,
+     11.6
+    ],
+    [
+     0.112,
+     -1.3,
+     5.9
+    ],
+    [
+     0.17,
+     -0.0,
+     21.7
+    ],
+    [
+     0.244,
+     -0.4,
+     11.0
+    ],
+    [
+     0.408,
+     -7.9,
+     8.9
+    ],
+    [
+     0.514,
+     -11.6,
+     11.7
+    ],
+    [
+     0.54,
+     -12.4,
+     6.0
+    ],
+    [
+     0.612,
+     -18.5,
+     4.1
+    ],
+    [
+     0.658,
+     -18.1,
+     9.1
+    ],
+    [
+     0.73,
+     -23.6,
+     6.5
+    ],
+    [
+     0.81,
+     -17.0,
+     14.7
+    ],
+    [
+     0.862,
+     -19.6,
+     5.2
+    ],
+    [
+     0.944,
+     -23.9,
+     6.7
+    ],
+    [
+     0.982,
+     -22.6,
+     9.7
+    ],
+    [
+     1.006,
+     -23.7,
+     5.0
+    ],
+    [
+     1.062,
+     -27.3,
+     4.7
+    ],
+    [
+     1.088,
+     -30.2,
+     6.2
+    ],
+    [
+     1.138,
+     -39.9,
+     4.3
+    ],
+    [
+     1.164,
+     -34.9,
+     9.5
+    ],
+    [
+     1.192,
+     -37.7,
+     6.8
+    ],
+    [
+     1.246,
+     -40.1,
+     12.3
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.035,
+   "ogg_dur_s": 1.295,
+   "ogg_true_peak_dbtp": -2.68,
+   "ogg_lufs_I": -14.01,
+   "max_jump_over_rms": 1.17,
+   "start_peak": 0.0002,
+   "end_rms_db": -72.6,
+   "sprite": {
+    "path": "magic/fire-burst",
+    "fps": 14,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 2,
+     "end": 7,
+     "hits": [
+      1
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.1429
+     ],
+     "hits": [
+      0.0714
+     ]
+    },
+    "sprite_dur_s": 0.571,
+    "sfx_hint": "whoomp ignition into a roaring fireball, crackling embers",
+    "element": "fire",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.1429,
+      "nearest_event_s": 0.17,
+      "delta_ms": 27.1
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.0714,
+      "nearest_event_s": 0.076,
+      "delta_ms": 4.6
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/fire-cast",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.906,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -4.3,
+   "lufs_I": -14.0,
+   "lufs_M_max": -9.78,
+   "true_peak_dbtp": -4.26,
+   "rms_dbfs": -17.84,
+   "crest_db": 13.57,
+   "dc": -0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.384,
+   "env_peak_s": 0.388,
+   "active_dur_s": 0.88,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 20.1,
+    "lowmid_mud": 17.9,
+    "mid": 58.1,
+    "presence": 3.9,
+    "air": 0.1,
+    "centroid_hz": 797,
+    "rolloff85_hz": 1359
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": -0.0,
+   "phone_energy_retained_pct": 72.3,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -1.28,
+   "onsets_s": [
+    0.024,
+    0.179,
+    0.232,
+    0.283,
+    0.328,
+    0.389,
+    0.459,
+    0.499,
+    0.533,
+    0.576,
+    0.661
+   ],
+   "env_peaks": [
+    [
+     0.186,
+     -10.9,
+     5.8
+    ],
+    [
+     0.388,
+     -0.0,
+     20.8
+    ],
+    [
+     0.428,
+     -0.1,
+     4.9
+    ],
+    [
+     0.452,
+     -0.6,
+     4.5
+    ],
+    [
+     0.608,
+     -1.9,
+     4.5
+    ],
+    [
+     0.73,
+     -0.9,
+     5.9
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.106,
+   "ogg_dur_s": 0.906,
+   "ogg_true_peak_dbtp": -4.16,
+   "ogg_lufs_I": -14.06,
+   "max_jump_over_rms": 0.89,
+   "start_peak": 0.0001,
+   "end_rms_db": -95.2,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/fire-hit",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.224,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.4,
+   "lufs_I": -14.0,
+   "lufs_M_max": -5.32,
+   "true_peak_dbtp": -2.43,
+   "rms_dbfs": -16.53,
+   "crest_db": 14.1,
+   "dc": -0.0003,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.008,
+   "env_peak_s": 0.012,
+   "active_dur_s": 1.154,
+   "bands_pct": {
+    "sub": 11.0,
+    "low": 76.0,
+    "lowmid_mud": 6.8,
+    "mid": 3.7,
+    "presence": 2.3,
+    "air": 0.2,
+    "centroid_hz": 221,
+    "rolloff85_hz": 199
+   },
+   "stereo_corr": 0.57,
+   "mono_fold_loss_db": -1.06,
+   "phone_energy_retained_pct": 9.5,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -7.17,
+   "onsets_s": [
+    0.024,
+    0.056,
+    0.091,
+    0.259,
+    0.365,
+    0.413,
+    0.533,
+    0.688,
+    0.731,
+    0.805,
+    0.864,
+    0.928,
+    0.963,
+    1.011,
+    1.043
+   ],
+   "env_peaks": [
+    [
+     0.012,
+     -0.0,
+     4.2
+    ],
+    [
+     0.05,
+     -0.7,
+     4.5
+    ],
+    [
+     0.094,
+     -2.7,
+     4.4
+    ],
+    [
+     0.158,
+     -1.6,
+     6.8
+    ],
+    [
+     0.226,
+     -1.2,
+     11.5
+    ],
+    [
+     0.328,
+     -6.0,
+     10.4
+    ],
+    [
+     0.36,
+     -8.6,
+     5.6
+    ],
+    [
+     0.436,
+     -9.0,
+     7.9
+    ],
+    [
+     0.498,
+     -12.8,
+     5.3
+    ],
+    [
+     0.61,
+     -12.8,
+     11.7
+    ],
+    [
+     0.668,
+     -17.3,
+     6.1
+    ],
+    [
+     0.744,
+     -18.5,
+     4.8
+    ],
+    [
+     0.776,
+     -18.7,
+     5.2
+    ],
+    [
+     0.822,
+     -22.8,
+     4.4
+    ],
+    [
+     0.858,
+     -22.2,
+     5.5
+    ],
+    [
+     0.904,
+     -25.5,
+     8.5
+    ],
+    [
+     0.928,
+     -25.9,
+     7.7
+    ],
+    [
+     0.97,
+     -27.8,
+     8.0
+    ],
+    [
+     1.036,
+     -25.2,
+     10.8
+    ],
+    [
+     1.088,
+     -35.2,
+     6.5
+    ],
+    [
+     1.124,
+     -35.4,
+     4.8
+    ],
+    [
+     1.188,
+     -42.5,
+     5.2
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.037,
+   "ogg_dur_s": 1.224,
+   "ogg_true_peak_dbtp": -2.32,
+   "ogg_lufs_I": -14.01,
+   "max_jump_over_rms": 1.17,
+   "start_peak": 0.0006,
+   "end_rms_db": -70.6,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/holy-pillar",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.591,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.6,
+   "lufs_I": -14.0,
+   "lufs_M_max": -8.03,
+   "true_peak_dbtp": -2.62,
+   "rms_dbfs": -22.7,
+   "crest_db": 20.05,
+   "dc": 8e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.12,
+   "attack_to_peak_s": 0.054,
+   "env_peak_s": 0.174,
+   "active_dur_s": 1.226,
+   "bands_pct": {
+    "sub": 0.3,
+    "low": 55.2,
+    "lowmid_mud": 0.9,
+    "mid": 14.2,
+    "presence": 15.7,
+    "air": 13.7,
+    "centroid_hz": 1879,
+    "rolloff85_hz": 4675
+   },
+   "stereo_corr": 0.024,
+   "mono_fold_loss_db": -2.91,
+   "phone_energy_retained_pct": 36.9,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -3.76,
+   "onsets_s": [
+    0.024,
+    0.171
+   ],
+   "env_peaks": [
+    [
+     0.174,
+     -0.0,
+     37.4
+    ],
+    [
+     0.354,
+     -3.3,
+     5.3
+    ],
+    [
+     0.408,
+     -5.3,
+     5.4
+    ],
+    [
+     0.502,
+     -6.2,
+     7.2
+    ],
+    [
+     0.56,
+     -11.4,
+     4.1
+    ],
+    [
+     0.622,
+     -13.6,
+     4.9
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.294,
+   "ogg_dur_s": 1.591,
+   "ogg_true_peak_dbtp": -2.74,
+   "ogg_lufs_I": -14.19,
+   "max_jump_over_rms": 7.86,
+   "start_peak": 0.0001,
+   "end_rms_db": -85.9,
+   "sprite": {
+    "path": "magic/holy-pillar",
+    "fps": 12,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 3,
+     "end": 7,
+     "hits": [
+      2
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.25
+     ],
+     "hits": [
+      0.1667
+     ]
+    },
+    "sprite_dur_s": 0.667,
+    "sfx_hint": "choral swell into a bright bell-like blast, shimmering tail",
+    "element": "light",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.25,
+      "nearest_event_s": 0.174,
+      "delta_ms": -76.0
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.1667,
+      "nearest_event_s": 0.171,
+      "delta_ms": 4.3
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/ice-cast",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.975,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -1.8,
+   "lufs_I": -14.0,
+   "lufs_M_max": -10.77,
+   "true_peak_dbtp": -1.83,
+   "rms_dbfs": -21.28,
+   "crest_db": 19.45,
+   "dc": -0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.486,
+   "env_peak_s": 0.49,
+   "active_dur_s": 0.958,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 0.0,
+    "lowmid_mud": 2.1,
+    "mid": 54.1,
+    "presence": 17.7,
+    "air": 26.1,
+    "centroid_hz": 3270,
+    "rolloff85_hz": 7511
+   },
+   "stereo_corr": 0.471,
+   "mono_fold_loss_db": -1.34,
+   "phone_energy_retained_pct": 83.6,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.94,
+   "onsets_s": [
+    0.024,
+    0.091,
+    0.133,
+    0.205,
+    0.259,
+    0.317,
+    0.384,
+    0.445,
+    0.507
+   ],
+   "env_peaks": [
+    [
+     0.082,
+     -14.0,
+     9.2
+    ],
+    [
+     0.126,
+     -12.5,
+     5.6
+    ],
+    [
+     0.49,
+     -0.0,
+     28.3
+    ]
+   ],
+   "ring_tonal_persistence": 0.024,
+   "share_1k5_9k": 0.443,
+   "ogg_dur_s": 0.975,
+   "ogg_true_peak_dbtp": -1.66,
+   "ogg_lufs_I": -14.34,
+   "max_jump_over_rms": 4.37,
+   "start_peak": 0.0,
+   "end_rms_db": -61.4,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/ice-hit",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.024,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -1.6,
+   "lufs_I": -14.0,
+   "lufs_M_max": -7.88,
+   "true_peak_dbtp": -1.57,
+   "rms_dbfs": -19.47,
+   "crest_db": 17.9,
+   "dc": -0.00017,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.004,
+   "env_peak_s": 0.008,
+   "active_dur_s": 0.79,
+   "bands_pct": {
+    "sub": 0.1,
+    "low": 43.3,
+    "lowmid_mud": 5.8,
+    "mid": 16.0,
+    "presence": 15.3,
+    "air": 19.5,
+    "centroid_hz": 2284,
+    "rolloff85_hz": 6164
+   },
+   "stereo_corr": 0.367,
+   "mono_fold_loss_db": -1.66,
+   "phone_energy_retained_pct": 43.0,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.48,
+   "onsets_s": [
+    0.024,
+    0.112,
+    0.237,
+    0.28,
+    0.371,
+    0.405,
+    0.445,
+    0.672
+   ],
+   "env_peaks": [
+    [
+     0.1,
+     -3.3,
+     4.3
+    ],
+    [
+     0.176,
+     -5.8,
+     4.8
+    ],
+    [
+     0.834,
+     -43.6,
+     4.1
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.336,
+   "ogg_dur_s": 1.024,
+   "ogg_true_peak_dbtp": -1.35,
+   "ogg_lufs_I": -14.2,
+   "max_jump_over_rms": 8.5,
+   "start_peak": 0.0014,
+   "end_rms_db": -82.4,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/ice-shard-burst",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.205,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.8,
+   "lufs_I": -14.0,
+   "lufs_M_max": -10.13,
+   "true_peak_dbtp": -2.78,
+   "rms_dbfs": -21.79,
+   "crest_db": 18.48,
+   "dc": 6e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.168,
+   "env_peak_s": 0.172,
+   "active_dur_s": 0.86,
+   "bands_pct": {
+    "sub": 0.1,
+    "low": 33.8,
+    "lowmid_mud": 3.0,
+    "mid": 9.8,
+    "presence": 22.8,
+    "air": 30.4,
+    "centroid_hz": 3335,
+    "rolloff85_hz": 7476
+   },
+   "stereo_corr": 0.485,
+   "mono_fold_loss_db": -1.3,
+   "phone_energy_retained_pct": 47.7,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.23,
+   "onsets_s": [
+    0.024,
+    0.061,
+    0.093,
+    0.128,
+    0.16,
+    0.347,
+    0.392,
+    0.485,
+    0.517,
+    0.6
+   ],
+   "env_peaks": [
+    [
+     0.048,
+     -16.9,
+     5.1
+    ],
+    [
+     0.08,
+     -13.6,
+     5.3
+    ],
+    [
+     0.172,
+     -0.0,
+     23.4
+    ],
+    [
+     0.348,
+     -4.2,
+     7.3
+    ],
+    [
+     0.514,
+     -10.9,
+     6.8
+    ],
+    [
+     0.588,
+     -13.6,
+     6.0
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.485,
+   "ogg_dur_s": 1.205,
+   "ogg_true_peak_dbtp": -2.74,
+   "ogg_lufs_I": -14.26,
+   "max_jump_over_rms": 8.1,
+   "start_peak": 0.0008,
+   "end_rms_db": -92.2,
+   "sprite": {
+    "path": "magic/ice-shard-burst",
+    "fps": 12,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 3,
+     "end": 7,
+     "hits": [
+      2
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.25
+     ],
+     "hits": [
+      0.1667
+     ]
+    },
+    "sprite_dur_s": 0.667,
+    "sfx_hint": "crystal growth crunch, icy shatter on frames 4-5",
+    "element": "ice",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.25,
+      "nearest_event_s": 0.172,
+      "delta_ms": -78.0
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.1667,
+      "nearest_event_s": 0.172,
+      "delta_ms": 5.3
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/light-cast",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.187,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -3.3,
+   "lufs_I": -14.0,
+   "lufs_M_max": -10.13,
+   "true_peak_dbtp": -3.3,
+   "rms_dbfs": -21.73,
+   "crest_db": 18.42,
+   "dc": 3e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.196,
+   "attack_to_peak_s": 0.418,
+   "env_peak_s": 0.614,
+   "active_dur_s": 1.138,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 0.0,
+    "lowmid_mud": 9.3,
+    "mid": 59.9,
+    "presence": 13.6,
+    "air": 17.2,
+    "centroid_hz": 2537,
+    "rolloff85_hz": 5625
+   },
+   "stereo_corr": 0.309,
+   "mono_fold_loss_db": -1.84,
+   "phone_energy_retained_pct": 88.9,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.58,
+   "onsets_s": [
+    0.024,
+    0.117,
+    0.173,
+    0.213,
+    0.293,
+    0.336,
+    0.408,
+    0.459,
+    0.493,
+    0.579,
+    0.627,
+    0.68,
+    0.747,
+    0.837,
+    0.896,
+    0.997,
+    1.064,
+    1.096
+   ],
+   "env_peaks": [
+    [
+     0.202,
+     -17.6,
+     4.1
+    ],
+    [
+     0.614,
+     -0.0,
+     40.6
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.382,
+   "ogg_dur_s": 1.187,
+   "ogg_true_peak_dbtp": -3.38,
+   "ogg_lufs_I": -14.3,
+   "max_jump_over_rms": 3.76,
+   "start_peak": 0.0,
+   "end_rms_db": -54.1,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/light-hit",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.224,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.6,
+   "lufs_I": -14.0,
+   "lufs_M_max": -6.79,
+   "true_peak_dbtp": -2.57,
+   "rms_dbfs": -19.06,
+   "crest_db": 16.37,
+   "dc": 0.00059,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.022,
+   "env_peak_s": 0.026,
+   "active_dur_s": 1.0,
+   "bands_pct": {
+    "sub": 0.3,
+    "low": 80.1,
+    "lowmid_mud": 1.2,
+    "mid": 0.2,
+    "presence": 8.9,
+    "air": 9.3,
+    "centroid_hz": 1106,
+    "rolloff85_hz": 3246
+   },
+   "stereo_corr": 0.345,
+   "mono_fold_loss_db": -1.72,
+   "phone_energy_retained_pct": 15.6,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -5.55,
+   "onsets_s": [
+    0.024,
+    0.187,
+    0.304
+   ],
+   "env_peaks": [
+    [
+     0.134,
+     -2.1,
+     7.1
+    ],
+    [
+     0.178,
+     -2.3,
+     5.6
+    ],
+    [
+     0.228,
+     -8.2,
+     5.2
+    ],
+    [
+     0.272,
+     -8.4,
+     8.2
+    ],
+    [
+     0.322,
+     -8.2,
+     8.6
+    ],
+    [
+     0.486,
+     -14.8,
+     9.7
+    ],
+    [
+     0.548,
+     -19.3,
+     4.3
+    ],
+    [
+     0.634,
+     -22.4,
+     6.0
+    ],
+    [
+     0.692,
+     -25.8,
+     4.1
+    ],
+    [
+     0.806,
+     -29.3,
+     5.1
+    ],
+    [
+     0.846,
+     -32.4,
+     4.4
+    ],
+    [
+     0.914,
+     -30.7,
+     6.6
+    ],
+    [
+     1.124,
+     -41.8,
+     5.2
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.164,
+   "ogg_dur_s": 1.224,
+   "ogg_true_peak_dbtp": -1.17,
+   "ogg_lufs_I": -14.12,
+   "max_jump_over_rms": 5.64,
+   "start_peak": 0.0011,
+   "end_rms_db": -72.1,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/lightning-cast",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.703,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.2,
+   "lufs_I": -14.0,
+   "lufs_M_max": -12.85,
+   "true_peak_dbtp": -2.18,
+   "rms_dbfs": -20.82,
+   "crest_db": 17.98,
+   "dc": -0.0001,
+   "clipped_samples": 0,
+   "audible_start_s": 0.11,
+   "attack_to_peak_s": 0.398,
+   "env_peak_s": 0.508,
+   "active_dur_s": 0.662,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 0.4,
+    "lowmid_mud": 1.1,
+    "mid": 8.6,
+    "presence": 34.9,
+    "air": 55.0,
+    "centroid_hz": 5599,
+    "rolloff85_hz": 8812
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": -0.0,
+   "phone_energy_retained_pct": 68.3,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -1.75,
+   "onsets_s": [
+    0.024,
+    0.144,
+    0.307,
+    0.36,
+    0.421
+   ],
+   "env_peaks": [
+    [
+     0.128,
+     -18.0,
+     4.3
+    ],
+    [
+     0.294,
+     -8.2,
+     7.1
+    ],
+    [
+     0.318,
+     -8.1,
+     9.1
+    ],
+    [
+     0.508,
+     -0.0,
+     53.9
+    ],
+    [
+     0.538,
+     -0.5,
+     4.4
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.815,
+   "ogg_dur_s": 0.703,
+   "ogg_true_peak_dbtp": -2.16,
+   "ogg_lufs_I": -14.33,
+   "max_jump_over_rms": 6.66,
+   "start_peak": 0.0,
+   "end_rms_db": -96.5,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/lightning-hit",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.85,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -1.5,
+   "lufs_I": -14.0,
+   "lufs_M_max": -8.59,
+   "true_peak_dbtp": -1.47,
+   "rms_dbfs": -18.33,
+   "crest_db": 16.85,
+   "dc": 0.00027,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.04,
+   "env_peak_s": 0.044,
+   "active_dur_s": 0.612,
+   "bands_pct": {
+    "sub": 0.2,
+    "low": 43.9,
+    "lowmid_mud": 1.1,
+    "mid": 4.7,
+    "presence": 21.9,
+    "air": 28.1,
+    "centroid_hz": 3016,
+    "rolloff85_hz": 7230
+   },
+   "stereo_corr": 0.702,
+   "mono_fold_loss_db": -0.7,
+   "phone_energy_retained_pct": 40.9,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.18,
+   "onsets_s": [
+    0.024,
+    0.077
+   ],
+   "env_peaks": [
+    [
+     0.09,
+     -2.9,
+     4.6
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.466,
+   "ogg_dur_s": 0.85,
+   "ogg_true_peak_dbtp": -1.51,
+   "ogg_lufs_I": -14.3,
+   "max_jump_over_rms": 7.08,
+   "start_peak": 0.0067,
+   "end_rms_db": -87.4,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/lightning-strike",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.034,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.9,
+   "lufs_I": -14.0,
+   "lufs_M_max": -10.71,
+   "true_peak_dbtp": -2.84,
+   "rms_dbfs": -21.41,
+   "crest_db": 18.52,
+   "dc": 0.00066,
+   "clipped_samples": 0,
+   "audible_start_s": 0.044,
+   "attack_to_peak_s": 0.086,
+   "env_peak_s": 0.13,
+   "active_dur_s": 0.786,
+   "bands_pct": {
+    "sub": 0.3,
+    "low": 33.4,
+    "lowmid_mud": 1.6,
+    "mid": 6.4,
+    "presence": 23.0,
+    "air": 35.3,
+    "centroid_hz": 3715,
+    "rolloff85_hz": 8015
+   },
+   "stereo_corr": 0.622,
+   "mono_fold_loss_db": -0.91,
+   "phone_energy_retained_pct": 46.0,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.27,
+   "onsets_s": [
+    0.024,
+    0.061,
+    0.093,
+    0.141,
+    0.267,
+    0.637
+   ],
+   "env_peaks": [
+    [
+     0.13,
+     -0.0,
+     26.3
+    ],
+    [
+     0.26,
+     -0.9,
+     7.7
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.525,
+   "ogg_dur_s": 1.034,
+   "ogg_true_peak_dbtp": -2.61,
+   "ogg_lufs_I": -14.3,
+   "max_jump_over_rms": 5.78,
+   "start_peak": 0.0005,
+   "end_rms_db": -89.7,
+   "sprite": {
+    "path": "magic/lightning-strike",
+    "fps": 16,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 2,
+     "end": 7,
+     "hits": [
+      2,
+      4
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.125
+     ],
+     "hits": [
+      0.125,
+      0.25
+     ]
+    },
+    "sprite_dur_s": 0.5,
+    "sfx_hint": "crack of thunder on peak, second crackle on hit 2, buzzing arcs",
+    "element": "lightning",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.125,
+      "nearest_event_s": 0.13,
+      "delta_ms": 5.0
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.125,
+      "nearest_event_s": 0.13,
+      "delta_ms": 5.0
+     },
+     {
+      "target_s": 0.25,
+      "nearest_event_s": 0.26,
+      "delta_ms": 10.0
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/nature-cast",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.011,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -1.7,
+   "lufs_I": -14.0,
+   "lufs_M_max": -9.19,
+   "true_peak_dbtp": -1.72,
+   "rms_dbfs": -19.34,
+   "crest_db": 17.35,
+   "dc": 0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.076,
+   "attack_to_peak_s": 0.352,
+   "env_peak_s": 0.428,
+   "active_dur_s": 0.932,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 55.2,
+    "lowmid_mud": 17.2,
+    "mid": 10.9,
+    "presence": 7.4,
+    "air": 9.3,
+    "centroid_hz": 1188,
+    "rolloff85_hz": 2964
+   },
+   "stereo_corr": 0.685,
+   "mono_fold_loss_db": -0.75,
+   "phone_energy_retained_pct": 32.0,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -3.35,
+   "onsets_s": [
+    0.027,
+    0.059,
+    0.216,
+    0.296,
+    0.355,
+    0.421,
+    0.456,
+    0.579,
+    0.616,
+    0.651
+   ],
+   "env_peaks": [
+    [
+     0.082,
+     -16.1,
+     6.7
+    ],
+    [
+     0.128,
+     -11.9,
+     7.2
+    ],
+    [
+     0.176,
+     -9.2,
+     5.1
+    ],
+    [
+     0.222,
+     -6.1,
+     7.0
+    ],
+    [
+     0.252,
+     -2.8,
+     7.7
+    ],
+    [
+     0.292,
+     -1.8,
+     5.3
+    ],
+    [
+     0.428,
+     -0.0,
+     61.5
+    ],
+    [
+     0.576,
+     -3.0,
+     5.9
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.167,
+   "ogg_dur_s": 1.011,
+   "ogg_true_peak_dbtp": -1.82,
+   "ogg_lufs_I": -14.14,
+   "max_jump_over_rms": 2.97,
+   "start_peak": 0.0,
+   "end_rms_db": -71.6,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/nature-hit",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.776,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -1.9,
+   "lufs_I": -14.0,
+   "lufs_M_max": -6.59,
+   "true_peak_dbtp": -1.89,
+   "rms_dbfs": -16.74,
+   "crest_db": 14.85,
+   "dc": -0.0013,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.004,
+   "env_peak_s": 0.008,
+   "active_dur_s": 0.49,
+   "bands_pct": {
+    "sub": 0.1,
+    "low": 88.8,
+    "lowmid_mud": 2.3,
+    "mid": 0.9,
+    "presence": 4.5,
+    "air": 3.4,
+    "centroid_hz": 525,
+    "rolloff85_hz": 175
+   },
+   "stereo_corr": 0.45,
+   "mono_fold_loss_db": -1.42,
+   "phone_energy_retained_pct": 9.0,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -6.99,
+   "onsets_s": [
+    0.024,
+    0.347
+   ],
+   "env_peaks": [
+    [
+     0.036,
+     -2.6,
+     4.3
+    ],
+    [
+     0.06,
+     -1.0,
+     8.0
+    ],
+    [
+     0.106,
+     -7.9,
+     5.2
+    ],
+    [
+     0.136,
+     -10.0,
+     4.8
+    ],
+    [
+     0.21,
+     -13.4,
+     5.1
+    ],
+    [
+     0.246,
+     -11.5,
+     8.4
+    ],
+    [
+     0.31,
+     -18.5,
+     7.2
+    ],
+    [
+     0.382,
+     -23.6,
+     6.8
+    ],
+    [
+     0.418,
+     -28.0,
+     4.8
+    ],
+    [
+     0.454,
+     -28.0,
+     4.5
+    ],
+    [
+     0.486,
+     -34.7,
+     6.5
+    ],
+    [
+     0.548,
+     -41.4,
+     4.6
+    ],
+    [
+     0.696,
+     -54.9,
+     6.4
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.084,
+   "ogg_dur_s": 0.776,
+   "ogg_true_peak_dbtp": -1.57,
+   "ogg_lufs_I": -14.05,
+   "max_jump_over_rms": 1.83,
+   "start_peak": 0.005,
+   "end_rms_db": -85.2,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/nature-thorn-bloom",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.006,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.4,
+   "lufs_I": -14.0,
+   "lufs_M_max": -8.25,
+   "true_peak_dbtp": -2.36,
+   "rms_dbfs": -19.24,
+   "crest_db": 16.87,
+   "dc": 0.00167,
+   "clipped_samples": 0,
+   "audible_start_s": 0.04,
+   "attack_to_peak_s": 0.134,
+   "env_peak_s": 0.174,
+   "active_dur_s": 0.704,
+   "bands_pct": {
+    "sub": 0.9,
+    "low": 81.6,
+    "lowmid_mud": 3.5,
+    "mid": 0.9,
+    "presence": 6.6,
+    "air": 6.5,
+    "centroid_hz": 823,
+    "rolloff85_hz": 375
+   },
+   "stereo_corr": 0.5,
+   "mono_fold_loss_db": -1.25,
+   "phone_energy_retained_pct": 13.8,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -4.73,
+   "onsets_s": [
+    0.029,
+    0.08,
+    0.123,
+    0.181
+   ],
+   "env_peaks": [
+    [
+     0.068,
+     -16.8,
+     4.6
+    ],
+    [
+     0.174,
+     -0.0,
+     28.6
+    ],
+    [
+     0.2,
+     -3.6,
+     4.3
+    ],
+    [
+     0.262,
+     -7.5,
+     4.8
+    ],
+    [
+     0.408,
+     -9.2,
+     10.7
+    ],
+    [
+     0.446,
+     -15.7,
+     8.1
+    ],
+    [
+     0.482,
+     -21.6,
+     6.2
+    ],
+    [
+     0.544,
+     -24.1,
+     7.6
+    ],
+    [
+     0.624,
+     -32.7,
+     4.4
+    ],
+    [
+     0.648,
+     -33.7,
+     4.3
+    ],
+    [
+     0.706,
+     -38.3,
+     5.1
+    ],
+    [
+     0.774,
+     -44.2,
+     4.6
+    ],
+    [
+     0.828,
+     -47.9,
+     5.6
+    ],
+    [
+     0.906,
+     -52.8,
+     7.9
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.13,
+   "ogg_dur_s": 1.006,
+   "ogg_true_peak_dbtp": -2.25,
+   "ogg_lufs_I": -14.11,
+   "max_jump_over_rms": 2.92,
+   "start_peak": 0.0003,
+   "end_rms_db": -87.0,
+   "sprite": {
+    "path": "magic/nature-thorn-bloom",
+    "fps": 12,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 3,
+     "end": 7,
+     "hits": [
+      2
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.25
+     ],
+     "hits": [
+      0.1667
+     ]
+    },
+    "sprite_dur_s": 0.667,
+    "sfx_hint": "creaking vines, leafy rustle, soft bloom chime",
+    "element": "nature",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.029,
+      "delta_ms": 29.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.25,
+      "nearest_event_s": 0.262,
+      "delta_ms": 12.0
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.1667,
+      "nearest_event_s": 0.174,
+      "delta_ms": 7.3
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/void-cast",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.107,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -3.2,
+   "lufs_I": -14.0,
+   "lufs_M_max": -10.25,
+   "true_peak_dbtp": -3.2,
+   "rms_dbfs": -21.93,
+   "crest_db": 18.69,
+   "dc": 0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.134,
+   "attack_to_peak_s": 0.53,
+   "env_peak_s": 0.664,
+   "active_dur_s": 1.092,
+   "bands_pct": {
+    "sub": 12.0,
+    "low": 14.8,
+    "lowmid_mud": 7.3,
+    "mid": 31.8,
+    "presence": 33.3,
+    "air": 0.7,
+    "centroid_hz": 1511,
+    "rolloff85_hz": 2812
+   },
+   "stereo_corr": 0.259,
+   "mono_fold_loss_db": -2.01,
+   "phone_energy_retained_pct": 69.4,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.66,
+   "onsets_s": [
+    0.024,
+    0.077,
+    0.117,
+    0.149,
+    0.181,
+    0.235,
+    0.307,
+    0.36,
+    0.413,
+    0.528,
+    0.603,
+    0.643,
+    0.677,
+    0.739,
+    0.784,
+    0.848,
+    0.92,
+    0.984,
+    1.035
+   ],
+   "env_peaks": [
+    [
+     0.012,
+     -38.9,
+     5.0
+    ],
+    [
+     0.054,
+     -26.5,
+     7.7
+    ],
+    [
+     0.158,
+     -16.0,
+     8.8
+    ],
+    [
+     0.188,
+     -18.5,
+     4.4
+    ],
+    [
+     0.276,
+     -11.1,
+     5.6
+    ],
+    [
+     0.664,
+     -0.0,
+     35.9
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.506,
+   "ogg_dur_s": 1.107,
+   "ogg_true_peak_dbtp": -3.26,
+   "ogg_lufs_I": -14.31,
+   "max_jump_over_rms": 2.09,
+   "start_peak": 0.0,
+   "end_rms_db": -50.4,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/void-hit",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.224,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -1.4,
+   "lufs_I": -14.0,
+   "lufs_M_max": -5.88,
+   "true_peak_dbtp": -1.42,
+   "rms_dbfs": -17.12,
+   "crest_db": 15.69,
+   "dc": 0.00041,
+   "clipped_samples": 0,
+   "audible_start_s": 0.146,
+   "attack_to_peak_s": 0.124,
+   "env_peak_s": 0.27,
+   "active_dur_s": 1.202,
+   "bands_pct": {
+    "sub": 40.2,
+    "low": 51.6,
+    "lowmid_mud": 5.5,
+    "mid": 2.1,
+    "presence": 0.6,
+    "air": 0.0,
+    "centroid_hz": 135,
+    "rolloff85_hz": 164
+   },
+   "stereo_corr": 0.418,
+   "mono_fold_loss_db": -1.5,
+   "phone_energy_retained_pct": 4.9,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -10.31,
+   "onsets_s": [
+    0.024,
+    0.117,
+    0.165,
+    0.285,
+    0.725,
+    0.773,
+    0.989,
+    1.176
+   ],
+   "env_peaks": [
+    [
+     0.17,
+     -1.9,
+     9.0
+    ],
+    [
+     0.212,
+     -1.9,
+     7.9
+    ],
+    [
+     0.244,
+     -2.9,
+     4.1
+    ],
+    [
+     0.27,
+     -0.0,
+     46.2
+    ],
+    [
+     0.338,
+     -1.1,
+     5.9
+    ],
+    [
+     0.37,
+     -7.0,
+     4.5
+    ],
+    [
+     0.424,
+     -2.0,
+     10.7
+    ],
+    [
+     0.474,
+     -3.7,
+     4.1
+    ],
+    [
+     0.504,
+     -4.2,
+     10.9
+    ],
+    [
+     0.582,
+     -4.8,
+     16.2
+    ],
+    [
+     0.648,
+     -7.5,
+     7.7
+    ],
+    [
+     0.682,
+     -6.5,
+     9.0
+    ],
+    [
+     0.784,
+     -10.5,
+     7.8
+    ],
+    [
+     0.828,
+     -14.0,
+     6.2
+    ],
+    [
+     0.904,
+     -17.8,
+     7.0
+    ],
+    [
+     0.93,
+     -15.6,
+     11.1
+    ],
+    [
+     0.974,
+     -18.7,
+     4.9
+    ],
+    [
+     1.014,
+     -19.9,
+     14.3
+    ],
+    [
+     1.066,
+     -21.4,
+     5.6
+    ],
+    [
+     1.114,
+     -22.6,
+     12.8
+    ],
+    [
+     1.196,
+     -25.8,
+     6.3
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.011,
+   "ogg_dur_s": 1.224,
+   "ogg_true_peak_dbtp": -1.15,
+   "ogg_lufs_I": -14.01,
+   "max_jump_over_rms": 0.51,
+   "start_peak": 0.0,
+   "end_rms_db": -48.0,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "magic/void-rift",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.491,
+   "type": "one-shot",
+   "category": "elemental",
+   "meta_lufs": -14.0,
+   "meta_tp": -1.6,
+   "lufs_I": -14.0,
+   "lufs_M_max": -5.85,
+   "true_peak_dbtp": -1.63,
+   "rms_dbfs": -18.32,
+   "crest_db": 16.68,
+   "dc": 0.0004,
+   "clipped_samples": 0,
+   "audible_start_s": 0.088,
+   "attack_to_peak_s": 0.196,
+   "env_peak_s": 0.284,
+   "active_dur_s": 1.432,
+   "bands_pct": {
+    "sub": 28.4,
+    "low": 67.2,
+    "lowmid_mud": 2.4,
+    "mid": 1.4,
+    "presence": 0.6,
+    "air": 0.0,
+    "centroid_hz": 113,
+    "rolloff85_hz": 82
+   },
+   "stereo_corr": 0.449,
+   "mono_fold_loss_db": -1.4,
+   "phone_energy_retained_pct": 3.0,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -11.61,
+   "onsets_s": [
+    0.024,
+    0.155,
+    0.269,
+    0.347,
+    0.656,
+    1.179,
+    1.211
+   ],
+   "env_peaks": [
+    [
+     0.038,
+     -29.4,
+     4.6
+    ],
+    [
+     0.186,
+     -5.8,
+     11.0
+    ],
+    [
+     0.284,
+     -0.0,
+     38.1
+    ],
+    [
+     0.368,
+     -1.8,
+     7.5
+    ],
+    [
+     0.416,
+     -11.9,
+     5.5
+    ],
+    [
+     0.466,
+     -8.0,
+     8.2
+    ],
+    [
+     0.5,
+     -9.2,
+     6.5
+    ],
+    [
+     0.564,
+     -6.8,
+     16.2
+    ],
+    [
+     0.616,
+     -15.4,
+     4.9
+    ],
+    [
+     0.646,
+     -12.1,
+     10.7
+    ],
+    [
+     0.68,
+     -13.4,
+     11.0
+    ],
+    [
+     0.754,
+     -19.4,
+     5.1
+    ],
+    [
+     0.816,
+     -19.7,
+     13.0
+    ],
+    [
+     0.848,
+     -20.2,
+     6.5
+    ],
+    [
+     0.914,
+     -19.0,
+     8.5
+    ],
+    [
+     1.018,
+     -16.3,
+     19.0
+    ],
+    [
+     1.076,
+     -21.2,
+     6.7
+    ],
+    [
+     1.13,
+     -22.6,
+     9.9
+    ],
+    [
+     1.194,
+     -29.9,
+     5.3
+    ],
+    [
+     1.256,
+     -37.2,
+     7.0
+    ],
+    [
+     1.29,
+     -37.3,
+     5.5
+    ],
+    [
+     1.324,
+     -43.4,
+     5.1
+    ],
+    [
+     1.352,
+     -39.0,
+     11.3
+    ],
+    [
+     1.382,
+     -40.5,
+     6.4
+    ],
+    [
+     1.436,
+     -39.5,
+     10.9
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.01,
+   "ogg_dur_s": 1.491,
+   "ogg_true_peak_dbtp": -1.59,
+   "ogg_lufs_I": -13.99,
+   "max_jump_over_rms": 0.41,
+   "start_peak": 0.0001,
+   "end_rms_db": -66.2,
+   "sprite": {
+    "path": "magic/void-rift",
+    "fps": 12,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 3,
+     "end": 7,
+     "hits": [
+      2,
+      3
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.25
+     ],
+     "hits": [
+      0.1667,
+      0.25
+     ]
+    },
+    "sprite_dur_s": 0.667,
+    "sfx_hint": "reverse-suck whoosh, low distorted drone, collapse thump",
+    "element": "void",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.25,
+      "nearest_event_s": 0.269,
+      "delta_ms": 19.0
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.1667,
+      "nearest_event_s": 0.155,
+      "delta_ms": -11.7
+     },
+     {
+      "target_s": 0.25,
+      "nearest_event_s": 0.269,
+      "delta_ms": 19.0
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "projectiles/arrow-hit",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.36,
+   "type": "one-shot",
+   "category": "projectile",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.4,
+   "lufs_I": null,
+   "lufs_M_max": -11.03,
+   "true_peak_dbtp": -2.43,
+   "rms_dbfs": -16.26,
+   "crest_db": 13.82,
+   "dc": 0.00047,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.016,
+   "env_peak_s": 0.02,
+   "active_dur_s": 0.308,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 92.0,
+    "lowmid_mud": 2.6,
+    "mid": 2.6,
+    "presence": 2.2,
+    "air": 0.6,
+    "centroid_hz": 285,
+    "rolloff85_hz": 210
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": -0.0,
+   "phone_energy_retained_pct": 6.3,
+   "phone_loudness_basis": "momentary",
+   "phone_loudness_drop_lu": -12.02,
+   "onsets_s": [
+    0.024,
+    0.317
+   ],
+   "env_peaks": [],
+   "ring_tonal_persistence": 0.58,
+   "share_1k5_9k": 0.031,
+   "ogg_dur_s": 0.36,
+   "ogg_true_peak_dbtp": -2.34,
+   "ogg_lufs_I": null,
+   "max_jump_over_rms": 1.15,
+   "start_peak": 0.006,
+   "end_rms_db": -93.6,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "projectiles/arrow-release",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.365,
+   "type": "one-shot",
+   "category": "projectile",
+   "meta_lufs": -14.0,
+   "meta_tp": -5.0,
+   "lufs_I": null,
+   "lufs_M_max": -13.72,
+   "true_peak_dbtp": -4.96,
+   "rms_dbfs": -19.0,
+   "crest_db": 13.99,
+   "dc": 1e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.13,
+   "env_peak_s": 0.134,
+   "active_dur_s": 0.354,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 9.6,
+    "lowmid_mud": 1.0,
+    "mid": 47.1,
+    "presence": 39.7,
+    "air": 2.7,
+    "centroid_hz": 2118,
+    "rolloff85_hz": 3738
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": -0.0,
+   "phone_energy_retained_pct": 89.6,
+   "phone_loudness_basis": "momentary",
+   "phone_loudness_drop_lu": -0.47,
+   "onsets_s": [
+    0.024,
+    0.064,
+    0.363
+   ],
+   "env_peaks": [
+    [
+     0.134,
+     -0.0,
+     4.9
+    ]
+   ],
+   "ring_tonal_persistence": 0.142,
+   "share_1k5_9k": 0.628,
+   "ogg_dur_s": 0.365,
+   "ogg_true_peak_dbtp": -5.67,
+   "ogg_lufs_I": null,
+   "max_jump_over_rms": 1.69,
+   "start_peak": 0.0001,
+   "end_rms_db": -62.4,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "projectiles/arrow-whoosh",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.449,
+   "type": "one-shot",
+   "category": "projectile",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.8,
+   "lufs_I": -13.67,
+   "lufs_M_max": -14.0,
+   "true_peak_dbtp": -2.79,
+   "rms_dbfs": -20.18,
+   "crest_db": 17.34,
+   "dc": 0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.056,
+   "attack_to_peak_s": 0.176,
+   "env_peak_s": 0.232,
+   "active_dur_s": 0.412,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 0.0,
+    "lowmid_mud": 0.0,
+    "mid": 6.0,
+    "presence": 87.0,
+    "air": 7.0,
+    "centroid_hz": 3361,
+    "rolloff85_hz": 4359
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": -0.0,
+   "phone_energy_retained_pct": 98.5,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.08,
+   "onsets_s": [
+    0.024
+   ],
+   "env_peaks": [
+    [
+     0.232,
+     -0.0,
+     47.8
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.989,
+   "ogg_dur_s": 0.449,
+   "ogg_true_peak_dbtp": -2.71,
+   "ogg_lufs_I": -14.03,
+   "max_jump_over_rms": 3.01,
+   "start_peak": 0.0,
+   "end_rms_db": -90.1,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "projectiles/spirit-arrow",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.667,
+   "type": "loop",
+   "category": "projectile",
+   "meta_lufs": -16.0,
+   "meta_tp": -7.3,
+   "lufs_I": -16.0,
+   "lufs_M_max": -15.81,
+   "true_peak_dbtp": -7.28,
+   "rms_dbfs": -21.71,
+   "crest_db": 14.15,
+   "dc": 0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.418,
+   "env_peak_s": 0.422,
+   "active_dur_s": 0.658,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 0.5,
+    "lowmid_mud": 1.6,
+    "mid": 19.9,
+    "presence": 51.1,
+    "air": 26.9,
+    "centroid_hz": 3650,
+    "rolloff85_hz": 5835
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": 0.0,
+   "phone_energy_retained_pct": 94.7,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.24,
+   "onsets_s": [
+    0.024,
+    0.056,
+    0.101,
+    0.133,
+    0.176,
+    0.208,
+    0.251,
+    0.291,
+    0.333,
+    0.387,
+    0.424,
+    0.456,
+    0.493,
+    0.544,
+    0.587,
+    0.632
+   ],
+   "env_peaks": [
+    [
+     0.422,
+     -0.0,
+     5.7
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.893,
+   "loop_seam": {
+    "sample_jump_vs_p99_diff": 0.4,
+    "head_tail_rms_diff_db": 1.61,
+    "seam_spectral_flux_vs_median": 1.04
+   },
+   "ogg_dur_s": 0.667,
+   "ogg_true_peak_dbtp": -7.76,
+   "ogg_lufs_I": -16.41,
+   "max_jump_over_rms": 2.5,
+   "start_peak": 0.1325,
+   "end_rms_db": -21.9,
+   "sprite": {
+    "path": "projectiles/spirit-arrow",
+    "fps": 12,
+    "frames": 8,
+    "sync_frames": {
+     "loop_start": 0,
+     "end": 7
+    },
+    "sync_s": {},
+    "sprite_dur_s": 0.667,
+    "sfx_hint": "loop: light airy whistle while flying",
+    "element": "wind",
+    "loop": true
+   },
+   "sync_match": {},
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "slashes/double-x-slash",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.823,
+   "type": "one-shot",
+   "category": "slash",
+   "meta_lufs": -14.0,
+   "meta_tp": -3.2,
+   "lufs_I": -14.0,
+   "lufs_M_max": -10.81,
+   "true_peak_dbtp": -3.17,
+   "rms_dbfs": -20.66,
+   "crest_db": 17.48,
+   "dc": 0.00014,
+   "clipped_samples": 0,
+   "audible_start_s": 0.022,
+   "attack_to_peak_s": 0.082,
+   "env_peak_s": 0.104,
+   "active_dur_s": 0.65,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 13.9,
+    "lowmid_mud": 0.2,
+    "mid": 16.3,
+    "presence": 55.8,
+    "air": 13.6,
+    "centroid_hz": 2789,
+    "rolloff85_hz": 4828
+   },
+   "stereo_corr": 0.611,
+   "mono_fold_loss_db": -0.95,
+   "phone_energy_retained_pct": 82.6,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.57,
+   "onsets_s": [
+    0.024,
+    0.061,
+    0.115,
+    0.155
+   ],
+   "env_peaks": [
+    [
+     0.104,
+     -0.0,
+     37.7
+    ],
+    [
+     0.156,
+     -1.4,
+     6.2
+    ]
+   ],
+   "ring_tonal_persistence": 0.229,
+   "share_1k5_9k": 0.769,
+   "ogg_dur_s": 0.823,
+   "ogg_true_peak_dbtp": -3.41,
+   "ogg_lufs_I": -14.25,
+   "max_jump_over_rms": 4.06,
+   "start_peak": 0.0,
+   "end_rms_db": -89.6,
+   "sprite": {
+    "path": "slashes/double-x-slash",
+    "fps": 20,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 3,
+     "end": 7,
+     "hits": [
+      1,
+      2
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.15
+     ],
+     "hits": [
+      0.05,
+      0.1
+     ]
+    },
+    "sprite_dur_s": 0.4,
+    "sfx_hint": "two sharp swishes (hits 1 and 2), sparkle tinkle tail",
+    "element": "neutral",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.15,
+      "nearest_event_s": 0.155,
+      "delta_ms": 5.0
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.05,
+      "nearest_event_s": 0.061,
+      "delta_ms": 11.0
+     },
+     {
+      "target_s": 0.1,
+      "nearest_event_s": 0.104,
+      "delta_ms": 4.0
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "slashes/heavy-crescent-slash",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.834,
+   "type": "one-shot",
+   "category": "slash",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.6,
+   "lufs_I": -14.0,
+   "lufs_M_max": -9.42,
+   "true_peak_dbtp": -2.6,
+   "rms_dbfs": -19.4,
+   "crest_db": 16.79,
+   "dc": 0.00078,
+   "clipped_samples": 0,
+   "audible_start_s": 0.028,
+   "attack_to_peak_s": 0.098,
+   "env_peak_s": 0.126,
+   "active_dur_s": 0.644,
+   "bands_pct": {
+    "sub": 0.3,
+    "low": 20.0,
+    "lowmid_mud": 13.3,
+    "mid": 48.7,
+    "presence": 12.2,
+    "air": 5.5,
+    "centroid_hz": 1378,
+    "rolloff85_hz": 2542
+   },
+   "stereo_corr": 0.585,
+   "mono_fold_loss_db": -1.01,
+   "phone_energy_retained_pct": 74.0,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.96,
+   "onsets_s": [
+    0.027,
+    0.133
+   ],
+   "env_peaks": [
+    [
+     0.126,
+     -0.0,
+     45.8
+    ]
+   ],
+   "ring_tonal_persistence": 0.257,
+   "share_1k5_9k": 0.338,
+   "ogg_dur_s": 0.834,
+   "ogg_true_peak_dbtp": -1.99,
+   "ogg_lufs_I": -14.16,
+   "max_jump_over_rms": 2.94,
+   "start_peak": 0.0,
+   "end_rms_db": -86.5,
+   "sprite": {
+    "path": "slashes/heavy-crescent-slash",
+    "fps": 16,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 2,
+     "end": 7,
+     "hits": [
+      2
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.125
+     ],
+     "hits": [
+      0.125
+     ]
+    },
+    "sprite_dur_s": 0.5,
+    "sfx_hint": "deep whoosh building to a heavy energy slice, crystalline shatter tail",
+    "element": "neutral",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.027,
+      "delta_ms": 27.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.125,
+      "nearest_event_s": 0.126,
+      "delta_ms": 1.0
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.125,
+      "nearest_event_s": 0.126,
+      "delta_ms": 1.0
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "slashes/sword-slash-arc",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 0.414,
+   "type": "one-shot",
+   "category": "slash",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.9,
+   "lufs_I": -13.89,
+   "lufs_M_max": -13.18,
+   "true_peak_dbtp": -2.91,
+   "rms_dbfs": -19.01,
+   "crest_db": 16.06,
+   "dc": -2e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.032,
+   "attack_to_peak_s": 0.072,
+   "env_peak_s": 0.104,
+   "active_dur_s": 0.298,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 1.1,
+    "lowmid_mud": 8.7,
+    "mid": 41.3,
+    "presence": 40.4,
+    "air": 8.5,
+    "centroid_hz": 2342,
+    "rolloff85_hz": 3843
+   },
+   "stereo_corr": 1.0,
+   "mono_fold_loss_db": -0.0,
+   "phone_energy_retained_pct": 94.0,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.24,
+   "onsets_s": [
+    0.024,
+    0.112
+   ],
+   "env_peaks": [
+    [
+     0.104,
+     -0.0,
+     43.6
+    ]
+   ],
+   "ring_tonal_persistence": 0.074,
+   "share_1k5_9k": 0.632,
+   "ogg_dur_s": 0.414,
+   "ogg_true_peak_dbtp": -3.36,
+   "ogg_lufs_I": -14.1,
+   "max_jump_over_rms": 3.78,
+   "start_peak": 0.0,
+   "end_rms_db": -87.5,
+   "sprite": {
+    "path": "slashes/sword-slash-arc",
+    "fps": 20,
+    "frames": 8,
+    "sync_frames": {
+     "anticipation": 0,
+     "peak": 2,
+     "end": 7,
+     "hits": [
+      2
+     ]
+    },
+    "sync_s": {
+     "anticipation": [
+      0.0
+     ],
+     "peak": [
+      0.1
+     ],
+     "hits": [
+      0.1
+     ]
+    },
+    "sprite_dur_s": 0.4,
+    "sfx_hint": "quick airy blade swish, bright metallic ring on peak",
+    "element": "neutral",
+    "loop": false
+   },
+   "sync_match": {
+    "anticipation": [
+     {
+      "target_s": 0.0,
+      "nearest_event_s": 0.024,
+      "delta_ms": 24.0
+     }
+    ],
+    "peak": [
+     {
+      "target_s": 0.1,
+      "nearest_event_s": 0.104,
+      "delta_ms": 4.0
+     }
+    ],
+    "hits": [
+     {
+      "target_s": 0.1,
+      "nearest_event_s": 0.104,
+      "delta_ms": 4.0
+     }
+    ]
+   },
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ui/reveal-blaze",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.524,
+   "type": "one-shot",
+   "category": "ui",
+   "meta_lufs": -18.0,
+   "meta_tp": -8.2,
+   "lufs_I": -18.0,
+   "lufs_M_max": -12.28,
+   "true_peak_dbtp": -8.16,
+   "rms_dbfs": -23.98,
+   "crest_db": 15.8,
+   "dc": -2e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.278,
+   "env_peak_s": 0.282,
+   "active_dur_s": 1.302,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 2.6,
+    "lowmid_mud": 0.1,
+    "mid": 97.0,
+    "presence": 0.4,
+    "air": 0.0,
+    "centroid_hz": 764,
+    "rolloff85_hz": 1042
+   },
+   "stereo_corr": 0.429,
+   "mono_fold_loss_db": -1.49,
+   "phone_energy_retained_pct": 96.2,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.06,
+   "onsets_s": [
+    0.024,
+    0.093,
+    0.171,
+    0.256,
+    0.352,
+    0.528,
+    0.6,
+    0.749
+   ],
+   "env_peaks": [
+    [
+     0.098,
+     -2.3,
+     5.5
+    ],
+    [
+     0.282,
+     -0.0,
+     10.8
+    ]
+   ],
+   "ring_tonal_persistence": 0.864,
+   "share_1k5_9k": 0.008,
+   "ogg_dur_s": 1.524,
+   "ogg_true_peak_dbtp": -8.14,
+   "ogg_lufs_I": -17.94,
+   "max_jump_over_rms": 0.68,
+   "start_peak": 0.0,
+   "end_rms_db": -86.3,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ui/reveal-eclipse",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 3.424,
+   "type": "one-shot",
+   "category": "ui",
+   "meta_lufs": -18.0,
+   "meta_tp": -3.3,
+   "lufs_I": -18.0,
+   "lufs_M_max": -8.95,
+   "true_peak_dbtp": -3.25,
+   "rms_dbfs": -23.98,
+   "crest_db": 20.7,
+   "dc": -0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.838,
+   "attack_to_peak_s": 0.318,
+   "env_peak_s": 1.156,
+   "active_dur_s": 2.8,
+   "bands_pct": {
+    "sub": 19.3,
+    "low": 53.5,
+    "lowmid_mud": 9.7,
+    "mid": 14.6,
+    "presence": 2.4,
+    "air": 0.5,
+    "centroid_hz": 316,
+    "rolloff85_hz": 527
+   },
+   "stereo_corr": 0.182,
+   "mono_fold_loss_db": -2.28,
+   "phone_energy_retained_pct": 25.9,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -4.24,
+   "onsets_s": [
+    0.024,
+    0.192,
+    0.533,
+    0.645,
+    0.909,
+    0.955,
+    1.291,
+    1.72,
+    2.227
+   ],
+   "env_peaks": [
+    [
+     0.894,
+     -18.1,
+     5.9
+    ],
+    [
+     0.954,
+     -4.8,
+     7.3
+    ],
+    [
+     0.98,
+     -3.4,
+     11.5
+    ],
+    [
+     1.06,
+     -2.2,
+     10.4
+    ],
+    [
+     1.108,
+     -0.7,
+     14.8
+    ],
+    [
+     1.156,
+     -0.0,
+     50.3
+    ],
+    [
+     1.202,
+     -3.2,
+     7.3
+    ],
+    [
+     1.238,
+     -4.3,
+     5.2
+    ],
+    [
+     1.274,
+     -6.8,
+     5.1
+    ],
+    [
+     1.334,
+     -5.0,
+     7.1
+    ],
+    [
+     1.458,
+     -5.5,
+     5.8
+    ],
+    [
+     1.534,
+     -6.5,
+     8.2
+    ],
+    [
+     1.588,
+     -7.9,
+     7.7
+    ],
+    [
+     1.662,
+     -8.9,
+     8.0
+    ],
+    [
+     1.712,
+     -10.7,
+     5.0
+    ],
+    [
+     1.758,
+     -11.1,
+     6.3
+    ],
+    [
+     1.824,
+     -10.6,
+     6.8
+    ],
+    [
+     1.896,
+     -13.1,
+     5.3
+    ],
+    [
+     1.964,
+     -14.4,
+     4.5
+    ],
+    [
+     2.146,
+     -16.7,
+     4.8
+    ],
+    [
+     2.292,
+     -19.6,
+     4.4
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.033,
+   "ogg_dur_s": 3.424,
+   "ogg_true_peak_dbtp": -3.25,
+   "ogg_lufs_I": -17.81,
+   "max_jump_over_rms": 1.48,
+   "start_peak": 0.0,
+   "end_rms_db": -76.3,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ui/reveal-nova",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 2.207,
+   "type": "one-shot",
+   "category": "ui",
+   "meta_lufs": -18.0,
+   "meta_tp": -7.4,
+   "lufs_I": -18.0,
+   "lufs_M_max": -11.96,
+   "true_peak_dbtp": -7.44,
+   "rms_dbfs": -24.67,
+   "crest_db": 17.21,
+   "dc": 5e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.134,
+   "attack_to_peak_s": 0.69,
+   "env_peak_s": 0.824,
+   "active_dur_s": 2.118,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 9.3,
+    "lowmid_mud": 17.8,
+    "mid": 69.2,
+    "presence": 3.4,
+    "air": 0.2,
+    "centroid_hz": 806,
+    "rolloff85_hz": 1160
+   },
+   "stereo_corr": 0.255,
+   "mono_fold_loss_db": -2.06,
+   "phone_energy_retained_pct": 87.8,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.51,
+   "onsets_s": [
+    0.024,
+    0.085,
+    0.288,
+    1.917
+   ],
+   "env_peaks": [
+    [
+     0.336,
+     -0.3,
+     5.7
+    ],
+    [
+     0.406,
+     -1.0,
+     4.8
+    ],
+    [
+     0.824,
+     -0.0,
+     54.4
+    ]
+   ],
+   "ring_tonal_persistence": 0.214,
+   "share_1k5_9k": 0.047,
+   "ogg_dur_s": 2.207,
+   "ogg_true_peak_dbtp": -7.47,
+   "ogg_lufs_I": -17.99,
+   "max_jump_over_rms": 0.98,
+   "start_peak": 0.0,
+   "end_rms_db": -77.1,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ui/reveal-spark",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.024,
+   "type": "one-shot",
+   "category": "ui",
+   "meta_lufs": -18.0,
+   "meta_tp": -6.3,
+   "lufs_I": -18.0,
+   "lufs_M_max": -11.37,
+   "true_peak_dbtp": -6.25,
+   "rms_dbfs": -21.3,
+   "crest_db": 15.03,
+   "dc": 0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.116,
+   "env_peak_s": 0.12,
+   "active_dur_s": 0.81,
+   "bands_pct": {
+    "sub": 0.0,
+    "low": 0.0,
+    "lowmid_mud": 0.0,
+    "mid": 99.9,
+    "presence": 0.1,
+    "air": 0.0,
+    "centroid_hz": 783,
+    "rolloff85_hz": 878
+   },
+   "stereo_corr": 0.876,
+   "mono_fold_loss_db": -0.28,
+   "phone_energy_retained_pct": 99.8,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -0.01,
+   "onsets_s": [
+    0.024,
+    0.099,
+    0.144,
+    0.211,
+    0.256
+   ],
+   "env_peaks": [
+    [
+     0.12,
+     -0.0,
+     13.7
+    ]
+   ],
+   "ring_tonal_persistence": 0.952,
+   "share_1k5_9k": 0.015,
+   "ogg_dur_s": 1.024,
+   "ogg_true_peak_dbtp": -6.13,
+   "ogg_lufs_I": -17.93,
+   "max_jump_over_rms": 0.67,
+   "start_peak": 0.0,
+   "end_rms_db": -92.3,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ui/summon-portal",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 2.582,
+   "type": "one-shot",
+   "category": "ui",
+   "meta_lufs": -18.0,
+   "meta_tp": -6.6,
+   "lufs_I": -18.0,
+   "lufs_M_max": -13.2,
+   "true_peak_dbtp": -6.62,
+   "rms_dbfs": -25.77,
+   "crest_db": 19.14,
+   "dc": 5e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.336,
+   "attack_to_peak_s": 1.38,
+   "env_peak_s": 1.716,
+   "active_dur_s": 2.52,
+   "bands_pct": {
+    "sub": 0.5,
+    "low": 6.6,
+    "lowmid_mud": 2.8,
+    "mid": 54.5,
+    "presence": 32.0,
+    "air": 3.6,
+    "centroid_hz": 1856,
+    "rolloff85_hz": 3257
+   },
+   "stereo_corr": 0.345,
+   "mono_fold_loss_db": -1.72,
+   "phone_energy_retained_pct": 91.4,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": 0.04,
+   "onsets_s": [
+    0.024,
+    0.093,
+    0.125,
+    0.176,
+    0.221,
+    0.28,
+    0.315,
+    0.349,
+    0.435,
+    0.56,
+    0.597,
+    0.757,
+    0.8,
+    0.835,
+    0.933,
+    1.0,
+    1.059,
+    1.181,
+    1.323,
+    1.413,
+    1.52,
+    1.579,
+    1.693,
+    1.731,
+    1.763,
+    1.816,
+    1.853,
+    1.923,
+    2.013,
+    2.112,
+    2.339,
+    2.445,
+    2.485,
+    2.533
+   ],
+   "env_peaks": [
+    [
+     0.068,
+     -37.0,
+     5.7
+    ],
+    [
+     0.094,
+     -34.4,
+     4.8
+    ],
+    [
+     0.17,
+     -26.5,
+     6.5
+    ],
+    [
+     0.214,
+     -22.8,
+     6.7
+    ],
+    [
+     0.244,
+     -23.5,
+     5.1
+    ],
+    [
+     0.284,
+     -23.5,
+     4.3
+    ],
+    [
+     0.36,
+     -18.8,
+     4.9
+    ],
+    [
+     0.39,
+     -17.8,
+     4.1
+    ],
+    [
+     0.422,
+     -17.0,
+     7.4
+    ],
+    [
+     0.454,
+     -14.8,
+     7.7
+    ],
+    [
+     0.552,
+     -13.8,
+     4.7
+    ],
+    [
+     0.608,
+     -11.7,
+     6.6
+    ],
+    [
+     0.65,
+     -11.1,
+     6.7
+    ],
+    [
+     0.676,
+     -11.1,
+     4.7
+    ],
+    [
+     0.712,
+     -12.9,
+     4.2
+    ],
+    [
+     0.756,
+     -10.6,
+     4.7
+    ],
+    [
+     0.952,
+     -7.1,
+     4.0
+    ],
+    [
+     1.248,
+     -3.1,
+     4.2
+    ],
+    [
+     1.716,
+     -0.0,
+     50.0
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.49,
+   "ogg_dur_s": 2.582,
+   "ogg_true_peak_dbtp": -6.92,
+   "ogg_lufs_I": -18.34,
+   "max_jump_over_rms": 3.1,
+   "start_peak": 0.0,
+   "end_rms_db": -64.9,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ults/crescent-ultimate/aftermath",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 2.624,
+   "type": "one-shot",
+   "category": "ultimate",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.3,
+   "lufs_I": -14.0,
+   "lufs_M_max": -4.98,
+   "true_peak_dbtp": -2.34,
+   "rms_dbfs": -18.36,
+   "crest_db": 16.02,
+   "dc": -2e-05,
+   "clipped_samples": 0,
+   "audible_start_s": 0.008,
+   "attack_to_peak_s": 0.268,
+   "env_peak_s": 0.276,
+   "active_dur_s": 2.542,
+   "bands_pct": {
+    "sub": 30.7,
+    "low": 55.7,
+    "lowmid_mud": 6.1,
+    "mid": 7.3,
+    "presence": 0.1,
+    "air": 0.0,
+    "centroid_hz": 180,
+    "rolloff85_hz": 234
+   },
+   "stereo_corr": 0.246,
+   "mono_fold_loss_db": -2.06,
+   "phone_energy_retained_pct": 10.5,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -7.94,
+   "onsets_s": [
+    0.024,
+    0.109,
+    0.227,
+    0.347,
+    0.432,
+    0.48,
+    0.549,
+    0.677,
+    0.715,
+    0.747,
+    1.091,
+    1.171,
+    2.013
+   ],
+   "env_peaks": [
+    [
+     0.044,
+     -5.4,
+     9.5
+    ],
+    [
+     0.096,
+     -2.3,
+     8.8
+    ],
+    [
+     0.132,
+     -2.8,
+     4.4
+    ],
+    [
+     0.166,
+     -4.7,
+     5.4
+    ],
+    [
+     0.208,
+     -0.9,
+     11.0
+    ],
+    [
+     0.276,
+     -0.0,
+     35.9
+    ],
+    [
+     0.304,
+     -1.3,
+     9.2
+    ],
+    [
+     0.342,
+     -3.5,
+     6.2
+    ],
+    [
+     0.408,
+     -2.6,
+     7.2
+    ],
+    [
+     0.506,
+     -1.6,
+     8.4
+    ],
+    [
+     0.554,
+     -4.1,
+     6.5
+    ],
+    [
+     0.582,
+     -3.8,
+     8.5
+    ],
+    [
+     0.63,
+     -3.6,
+     9.3
+    ],
+    [
+     0.682,
+     -5.7,
+     4.2
+    ],
+    [
+     0.758,
+     -5.7,
+     5.5
+    ],
+    [
+     0.806,
+     -3.7,
+     8.9
+    ],
+    [
+     0.904,
+     -7.5,
+     6.4
+    ],
+    [
+     0.936,
+     -7.9,
+     5.2
+    ],
+    [
+     0.976,
+     -7.0,
+     7.3
+    ],
+    [
+     1.016,
+     -8.0,
+     6.0
+    ],
+    [
+     1.04,
+     -8.0,
+     7.9
+    ],
+    [
+     1.068,
+     -7.9,
+     8.2
+    ],
+    [
+     1.118,
+     -9.4,
+     7.4
+    ],
+    [
+     1.156,
+     -7.9,
+     11.2
+    ],
+    [
+     1.19,
+     -13.4,
+     4.6
+    ],
+    [
+     1.222,
+     -10.9,
+     8.2
+    ],
+    [
+     1.32,
+     -11.5,
+     10.7
+    ],
+    [
+     1.384,
+     -12.0,
+     6.8
+    ],
+    [
+     1.416,
+     -13.3,
+     5.7
+    ],
+    [
+     1.558,
+     -16.1,
+     4.9
+    ],
+    [
+     1.596,
+     -15.8,
+     5.8
+    ],
+    [
+     1.642,
+     -17.3,
+     5.0
+    ],
+    [
+     1.702,
+     -18.2,
+     5.5
+    ],
+    [
+     1.758,
+     -19.5,
+     4.1
+    ],
+    [
+     1.808,
+     -19.5,
+     6.6
+    ],
+    [
+     1.86,
+     -17.3,
+     9.2
+    ],
+    [
+     1.942,
+     -18.3,
+     10.0
+    ],
+    [
+     1.99,
+     -19.6,
+     7.5
+    ],
+    [
+     2.03,
+     -21.2,
+     5.8
+    ],
+    [
+     2.084,
+     -19.2,
+     11.4
+    ],
+    [
+     2.16,
+     -24.7,
+     4.4
+    ],
+    [
+     2.206,
+     -21.6,
+     11.7
+    ],
+    [
+     2.254,
+     -24.2,
+     8.7
+    ],
+    [
+     2.344,
+     -28.4,
+     6.3
+    ],
+    [
+     2.434,
+     -33.7,
+     5.1
+    ],
+    [
+     2.464,
+     -37.3,
+     5.0
+    ],
+    [
+     2.492,
+     -34.9,
+     7.4
+    ],
+    [
+     2.542,
+     -37.4,
+     5.7
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.006,
+   "ogg_dur_s": 2.624,
+   "ogg_true_peak_dbtp": -2.27,
+   "ogg_lufs_I": -14.01,
+   "max_jump_over_rms": 0.8,
+   "start_peak": 0.0,
+   "end_rms_db": -72.2,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ults/crescent-ultimate/chant-bed",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 2.618,
+   "type": "one-shot",
+   "category": "ultimate",
+   "meta_lufs": -14.0,
+   "meta_tp": -3.9,
+   "lufs_I": -14.0,
+   "lufs_M_max": -3.92,
+   "true_peak_dbtp": -3.92,
+   "rms_dbfs": -14.81,
+   "crest_db": 10.88,
+   "dc": -0.0,
+   "clipped_samples": 0,
+   "audible_start_s": 0.21,
+   "attack_to_peak_s": 1.584,
+   "env_peak_s": 1.794,
+   "active_dur_s": 2.566,
+   "bands_pct": {
+    "sub": 94.2,
+    "low": 5.4,
+    "lowmid_mud": 0.0,
+    "mid": 0.0,
+    "presence": 0.2,
+    "air": 0.1,
+    "centroid_hz": 66,
+    "rolloff85_hz": 58
+   },
+   "stereo_corr": 0.716,
+   "mono_fold_loss_db": -0.68,
+   "phone_energy_retained_pct": 0.3,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -17.02,
+   "onsets_s": [
+    0.024,
+    0.077,
+    0.131,
+    0.192,
+    0.256,
+    0.288,
+    0.333,
+    0.365,
+    0.424,
+    0.456,
+    0.488,
+    0.533,
+    0.565,
+    0.597,
+    0.637,
+    0.669,
+    0.701,
+    0.752,
+    0.797,
+    0.837,
+    0.869,
+    0.901,
+    0.933,
+    0.979,
+    1.011,
+    1.043,
+    1.085,
+    1.133,
+    1.179,
+    1.224,
+    1.256,
+    1.301,
+    1.333,
+    1.365,
+    1.405,
+    1.456,
+    1.515,
+    1.565,
+    1.643,
+    1.688,
+    1.733,
+    1.797,
+    1.869,
+    1.901,
+    1.965,
+    2.027,
+    2.067,
+    2.101,
+    2.147,
+    2.221,
+    2.267,
+    2.312,
+    2.397,
+    2.437,
+    2.507,
+    2.539,
+    2.592
+   ],
+   "env_peaks": [
+    [
+     1.794,
+     -0.0,
+     47.8
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.003,
+   "ogg_dur_s": 2.618,
+   "ogg_true_peak_dbtp": -4.08,
+   "ogg_lufs_I": -13.94,
+   "max_jump_over_rms": 0.24,
+   "start_peak": 0.0,
+   "end_rms_db": -57.7,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ults/crescent-ultimate/charge",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 2.41,
+   "type": "one-shot",
+   "category": "ultimate",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.9,
+   "lufs_I": -14.0,
+   "lufs_M_max": -7.71,
+   "true_peak_dbtp": -2.88,
+   "rms_dbfs": -20.09,
+   "crest_db": 16.97,
+   "dc": -0.00026,
+   "clipped_samples": 0,
+   "audible_start_s": 0.304,
+   "attack_to_peak_s": 1.832,
+   "env_peak_s": 2.136,
+   "active_dur_s": 2.384,
+   "bands_pct": {
+    "sub": 28.3,
+    "low": 16.8,
+    "lowmid_mud": 4.8,
+    "mid": 10.5,
+    "presence": 17.4,
+    "air": 22.2,
+    "centroid_hz": 2473,
+    "rolloff85_hz": 6398
+   },
+   "stereo_corr": 0.505,
+   "mono_fold_loss_db": -1.24,
+   "phone_energy_retained_pct": 41.0,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -1.25,
+   "onsets_s": [
+    0.093,
+    0.419,
+    0.693,
+    1.704,
+    1.88,
+    2.195
+   ],
+   "env_peaks": [
+    [
+     0.092,
+     -21.7,
+     6.7
+    ],
+    [
+     0.416,
+     -15.7,
+     5.5
+    ],
+    [
+     0.528,
+     -15.7,
+     6.0
+    ],
+    [
+     0.56,
+     -15.1,
+     6.7
+    ],
+    [
+     0.602,
+     -13.4,
+     6.3
+    ],
+    [
+     0.66,
+     -11.3,
+     5.0
+    ],
+    [
+     0.74,
+     -8.1,
+     6.8
+    ],
+    [
+     0.792,
+     -7.5,
+     4.7
+    ],
+    [
+     2.136,
+     -0.0,
+     41.9
+    ]
+   ],
+   "ring_tonal_persistence": 0.0,
+   "share_1k5_9k": 0.362,
+   "ogg_dur_s": 2.41,
+   "ogg_true_peak_dbtp": -2.71,
+   "ogg_lufs_I": -14.27,
+   "max_jump_over_rms": 5.68,
+   "start_peak": 0.0,
+   "end_rms_db": -54.4,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ults/crescent-ultimate/cutin-sting",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 1.472,
+   "type": "one-shot",
+   "category": "ultimate",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.5,
+   "lufs_I": -14.0,
+   "lufs_M_max": -6.14,
+   "true_peak_dbtp": -2.5,
+   "rms_dbfs": -19.44,
+   "crest_db": 16.94,
+   "dc": -0.0001,
+   "clipped_samples": 0,
+   "audible_start_s": 0.004,
+   "attack_to_peak_s": 0.08,
+   "env_peak_s": 0.084,
+   "active_dur_s": 1.142,
+   "bands_pct": {
+    "sub": 2.7,
+    "low": 43.7,
+    "lowmid_mud": 18.5,
+    "mid": 32.1,
+    "presence": 2.6,
+    "air": 0.3,
+    "centroid_hz": 501,
+    "rolloff85_hz": 878
+   },
+   "stereo_corr": 0.244,
+   "mono_fold_loss_db": -2.06,
+   "phone_energy_retained_pct": 48.9,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.42,
+   "onsets_s": [
+    0.024
+   ],
+   "env_peaks": [
+    [
+     0.084,
+     -0.0,
+     4.3
+    ],
+    [
+     0.23,
+     -2.3,
+     4.9
+    ],
+    [
+     0.516,
+     -11.4,
+     4.7
+    ]
+   ],
+   "ring_tonal_persistence": 0.048,
+   "share_1k5_9k": 0.059,
+   "ogg_dur_s": 1.472,
+   "ogg_true_peak_dbtp": -2.28,
+   "ogg_lufs_I": -14.03,
+   "max_jump_over_rms": 2.05,
+   "start_peak": 0.0021,
+   "end_rms_db": -89.2,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ults/crescent-ultimate/full-mix",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 8.157,
+   "type": "one-shot",
+   "category": "ultimate",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.1,
+   "lufs_I": -14.0,
+   "lufs_M_max": -2.57,
+   "true_peak_dbtp": -2.09,
+   "rms_dbfs": -19.72,
+   "crest_db": 17.63,
+   "dc": 0.00011,
+   "clipped_samples": 0,
+   "audible_start_s": 0.59,
+   "attack_to_peak_s": 3.604,
+   "env_peak_s": 4.194,
+   "active_dur_s": 7.71,
+   "bands_pct": {
+    "sub": 19.8,
+    "low": 49.9,
+    "lowmid_mud": 6.8,
+    "mid": 13.8,
+    "presence": 5.7,
+    "air": 3.9,
+    "centroid_hz": 708,
+    "rolloff85_hz": 1101
+   },
+   "stereo_corr": 0.31,
+   "mono_fold_loss_db": -1.84,
+   "phone_energy_retained_pct": 25.6,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -2.73,
+   "onsets_s": [
+    0.085,
+    2.48,
+    5.635
+   ],
+   "env_peaks": [
+    [
+     0.078,
+     -32.1,
+     6.7
+    ],
+    [
+     0.22,
+     -31.1,
+     5.2
+    ],
+    [
+     0.244,
+     -32.1,
+     4.1
+    ],
+    [
+     0.29,
+     -27.8,
+     9.7
+    ],
+    [
+     0.382,
+     -24.9,
+     8.1
+    ],
+    [
+     0.472,
+     -22.6,
+     16.8
+    ],
+    [
+     0.61,
+     -19.1,
+     13.3
+    ],
+    [
+     0.726,
+     -15.2,
+     14.2
+    ],
+    [
+     0.798,
+     -22.6,
+     5.9
+    ],
+    [
+     0.9,
+     -14.9,
+     13.3
+    ],
+    [
+     1.29,
+     -15.3,
+     6.4
+    ],
+    [
+     1.52,
+     -13.0,
+     6.3
+    ],
+    [
+     1.688,
+     -10.0,
+     6.6
+    ],
+    [
+     1.826,
+     -9.6,
+     5.8
+    ],
+    [
+     1.918,
+     -8.3,
+     23.5
+    ],
+    [
+     2.014,
+     -9.0,
+     4.3
+    ],
+    [
+     2.088,
+     -8.6,
+     5.2
+    ],
+    [
+     2.256,
+     -14.9,
+     8.4
+    ],
+    [
+     2.32,
+     -20.8,
+     5.9
+    ],
+    [
+     2.556,
+     -4.0,
+     48.8
+    ],
+    [
+     2.702,
+     -6.3,
+     5.4
+    ],
+    [
+     2.992,
+     -15.5,
+     5.1
+    ],
+    [
+     4.076,
+     -3.3,
+     4.5
+    ],
+    [
+     4.194,
+     -0.0,
+     61.4
+    ],
+    [
+     4.28,
+     -1.9,
+     6.5
+    ],
+    [
+     4.346,
+     -4.4,
+     8.4
+    ],
+    [
+     4.396,
+     -3.9,
+     5.5
+    ],
+    [
+     4.422,
+     -3.5,
+     12.0
+    ],
+    [
+     4.52,
+     -9.0,
+     7.2
+    ],
+    [
+     4.586,
+     -9.5,
+     4.2
+    ],
+    [
+     4.636,
+     -6.6,
+     12.3
+    ],
+    [
+     4.726,
+     -10.5,
+     11.4
+    ],
+    [
+     4.772,
+     -11.4,
+     5.5
+    ],
+    [
+     4.832,
+     -13.1,
+     11.2
+    ],
+    [
+     4.888,
+     -10.6,
+     6.4
+    ],
+    [
+     5.004,
+     -9.1,
+     15.6
+    ],
+    [
+     5.116,
+     -13.8,
+     11.3
+    ],
+    [
+     5.224,
+     -17.8,
+     12.0
+    ],
+    [
+     5.292,
+     -25.7,
+     5.0
+    ],
+    [
+     5.342,
+     -18.8,
+     5.2
+    ],
+    [
+     5.368,
+     -17.3,
+     15.6
+    ],
+    [
+     5.394,
+     -18.3,
+     4.6
+    ],
+    [
+     5.42,
+     -21.2,
+     4.1
+    ],
+    [
+     5.498,
+     -30.2,
+     4.0
+    ],
+    [
+     5.566,
+     -17.6,
+     10.8
+    ],
+    [
+     5.618,
+     -14.9,
+     9.3
+    ],
+    [
+     5.644,
+     -14.9,
+     6.3
+    ],
+    [
+     5.694,
+     -17.7,
+     4.2
+    ],
+    [
+     5.73,
+     -13.0,
+     12.1
+    ],
+    [
+     5.798,
+     -11.8,
+     31.6
+    ],
+    [
+     5.826,
+     -13.2,
+     10.1
+    ],
+    [
+     5.866,
+     -16.2,
+     6.8
+    ],
+    [
+     5.932,
+     -14.8,
+     7.9
+    ],
+    [
+     5.974,
+     -17.5,
+     4.8
+    ],
+    [
+     6.012,
+     -13.4,
+     10.3
+    ],
+    [
+     6.048,
+     -14.9,
+     8.3
+    ],
+    [
+     6.076,
+     -16.4,
+     5.4
+    ],
+    [
+     6.104,
+     -16.1,
+     9.5
+    ],
+    [
+     6.154,
+     -16.1,
+     8.7
+    ],
+    [
+     6.204,
+     -18.3,
+     4.6
+    ],
+    [
+     6.28,
+     -18.4,
+     5.7
+    ],
+    [
+     6.326,
+     -16.2,
+     8.8
+    ],
+    [
+     6.426,
+     -20.3,
+     6.8
+    ],
+    [
+     6.464,
+     -20.7,
+     5.3
+    ],
+    [
+     6.498,
+     -19.9,
+     7.2
+    ],
+    [
+     6.538,
+     -20.8,
+     6.1
+    ],
+    [
+     6.562,
+     -20.5,
+     8.7
+    ],
+    [
+     6.594,
+     -20.6,
+     9.6
+    ],
+    [
+     6.64,
+     -22.5,
+     7.3
+    ],
+    [
+     6.678,
+     -21.0,
+     10.5
+    ],
+    [
+     6.712,
+     -26.5,
+     4.2
+    ],
+    [
+     6.742,
+     -23.8,
+     8.1
+    ],
+    [
+     6.842,
+     -24.3,
+     11.2
+    ],
+    [
+     6.906,
+     -25.1,
+     6.4
+    ],
+    [
+     6.944,
+     -25.9,
+     6.0
+    ],
+    [
+     7.08,
+     -29.3,
+     5.3
+    ],
+    [
+     7.118,
+     -29.2,
+     5.3
+    ],
+    [
+     7.164,
+     -30.4,
+     5.0
+    ],
+    [
+     7.196,
+     -31.3,
+     4.2
+    ],
+    [
+     7.224,
+     -31.2,
+     5.4
+    ],
+    [
+     7.278,
+     -32.5,
+     4.1
+    ],
+    [
+     7.332,
+     -32.2,
+     6.8
+    ],
+    [
+     7.384,
+     -30.6,
+     8.5
+    ],
+    [
+     7.438,
+     -36.0,
+     4.0
+    ],
+    [
+     7.464,
+     -31.2,
+     10.7
+    ],
+    [
+     7.512,
+     -32.8,
+     7.7
+    ],
+    [
+     7.558,
+     -34.4,
+     5.1
+    ],
+    [
+     7.606,
+     -31.9,
+     11.5
+    ],
+    [
+     7.684,
+     -37.8,
+     4.5
+    ],
+    [
+     7.728,
+     -34.7,
+     10.8
+    ],
+    [
+     7.776,
+     -37.4,
+     10.0
+    ],
+    [
+     7.834,
+     -43.0,
+     4.9
+    ],
+    [
+     7.868,
+     -41.5,
+     6.7
+    ],
+    [
+     7.914,
+     -44.3,
+     4.1
+    ],
+    [
+     7.956,
+     -46.7,
+     4.6
+    ],
+    [
+     8.016,
+     -48.1,
+     7.6
+    ],
+    [
+     8.066,
+     -50.3,
+     5.5
+    ]
+   ],
+   "ring_tonal_persistence": 0.023,
+   "share_1k5_9k": 0.114,
+   "ogg_dur_s": 8.157,
+   "ogg_true_peak_dbtp": -1.61,
+   "ogg_lufs_I": -14.09,
+   "max_jump_over_rms": 4.15,
+   "start_peak": 0.0,
+   "end_rms_db": -101.6,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  },
+  {
+   "key": "ults/crescent-ultimate/release",
+   "sr": 48000,
+   "channels": 2,
+   "subtype": "PCM_16",
+   "dur_s": 2.207,
+   "type": "one-shot",
+   "category": "ultimate",
+   "meta_lufs": -14.0,
+   "meta_tp": -2.4,
+   "lufs_I": -14.0,
+   "lufs_M_max": -5.68,
+   "true_peak_dbtp": -2.39,
+   "rms_dbfs": -19.88,
+   "crest_db": 17.49,
+   "dc": 0.00035,
+   "clipped_samples": 0,
+   "audible_start_s": 0.228,
+   "attack_to_peak_s": 0.222,
+   "env_peak_s": 0.45,
+   "active_dur_s": 1.996,
+   "bands_pct": {
+    "sub": 12.8,
+    "low": 66.9,
+    "lowmid_mud": 3.8,
+    "mid": 10.8,
+    "presence": 4.8,
+    "air": 0.9,
+    "centroid_hz": 419,
+    "rolloff85_hz": 679
+   },
+   "stereo_corr": 0.279,
+   "mono_fold_loss_db": -1.95,
+   "phone_energy_retained_pct": 17.8,
+   "phone_loudness_basis": "integrated",
+   "phone_loudness_drop_lu": -3.32,
+   "onsets_s": [
+    0.037,
+    0.317,
+    0.488,
+    0.536,
+    0.605,
+    0.88,
+    0.995,
+    1.165,
+    1.936
+   ],
+   "env_peaks": [
+    [
+     0.33,
+     -4.3,
+     4.6
+    ],
+    [
+     0.45,
+     -0.0,
+     55.8
+    ],
+    [
+     0.512,
+     -4.3,
+     4.5
+    ],
+    [
+     0.54,
+     -2.4,
+     6.8
+    ],
+    [
+     0.606,
+     -5.3,
+     7.7
+    ],
+    [
+     0.656,
+     -4.0,
+     11.8
+    ],
+    [
+     0.69,
+     -4.8,
+     6.0
+    ],
+    [
+     0.78,
+     -10.7,
+     7.3
+    ],
+    [
+     0.846,
+     -11.1,
+     4.5
+    ],
+    [
+     0.896,
+     -8.3,
+     12.8
+    ],
+    [
+     0.986,
+     -12.2,
+     11.7
+    ],
+    [
+     1.032,
+     -13.4,
+     5.2
+    ],
+    [
+     1.092,
+     -14.9,
+     10.1
+    ],
+    [
+     1.148,
+     -12.4,
+     6.3
+    ],
+    [
+     1.264,
+     -10.7,
+     14.7
+    ],
+    [
+     1.366,
+     -15.4,
+     11.3
+    ],
+    [
+     1.424,
+     -18.9,
+     5.0
+    ],
+    [
+     1.486,
+     -19.6,
+     9.1
+    ],
+    [
+     1.522,
+     -25.0,
+     5.1
+    ],
+    [
+     1.552,
+     -27.7,
+     5.2
+    ],
+    [
+     1.602,
+     -20.8,
+     5.1
+    ],
+    [
+     1.628,
+     -19.3,
+     15.1
+    ],
+    [
+     1.654,
+     -20.2,
+     4.3
+    ],
+    [
+     1.68,
+     -23.0,
+     4.2
+    ],
+    [
+     1.76,
+     -32.3,
+     5.7
+    ],
+    [
+     1.798,
+     -32.0,
+     9.4
+    ],
+    [
+     1.826,
+     -27.8,
+     18.4
+    ],
+    [
+     1.894,
+     -31.7,
+     4.5
+    ],
+    [
+     1.922,
+     -30.7,
+     6.0
+    ],
+    [
+     1.95,
+     -28.0,
+     13.8
+    ],
+    [
+     2.006,
+     -34.1,
+     6.0
+    ],
+    [
+     2.032,
+     -37.6,
+     9.1
+    ],
+    [
+     2.066,
+     -41.3,
+     9.1
+    ],
+    [
+     2.108,
+     -40.6,
+     10.7
+    ],
+    [
+     2.134,
+     -47.7,
+     5.4
+    ],
+    [
+     2.174,
+     -47.9,
+     10.3
+    ]
+   ],
+   "ring_tonal_persistence": 0.007,
+   "share_1k5_9k": 0.086,
+   "ogg_dur_s": 2.207,
+   "ogg_true_peak_dbtp": -2.0,
+   "ogg_lufs_I": -14.09,
+   "max_jump_over_rms": 1.66,
+   "start_peak": 0.0,
+   "end_rms_db": -68.0,
+   "license": "Original procedural work, no third-party material",
+   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
+  }
+ ]
+}

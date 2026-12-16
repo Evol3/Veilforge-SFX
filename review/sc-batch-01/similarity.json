@@ -1,0 +1,8927 @@
+[
+ {
+  "a": "beams/beam-sustain",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 0.0,
+  "mel_shape_dist_db": 0.0,
+  "chroma_dist": 0.0
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 1.859,
+  "mel_shape_dist_db": 0.61,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 2.196,
+  "mel_shape_dist_db": 1.03,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "auras/battle-aura-gold",
+  "mfcc_dist": 2.464,
+  "mel_shape_dist_db": 1.06,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 3.042,
+  "mel_shape_dist_db": 1.03,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 3.808,
+  "mel_shape_dist_db": 2.18,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/void-rift",
+  "mfcc_dist": 4.708,
+  "mel_shape_dist_db": 2.36,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 4.999,
+  "mel_shape_dist_db": 2.69,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "ults/crescent-ultimate/full-mix",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 5.201,
+  "mel_shape_dist_db": 2.94,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 5.236,
+  "mel_shape_dist_db": 2.7,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 5.537,
+  "mel_shape_dist_db": 2.22,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/void-rift",
+  "mfcc_dist": 5.689,
+  "mel_shape_dist_db": 2.75,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 6.006,
+  "mel_shape_dist_db": 3.08,
+  "chroma_dist": 0.069
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 6.091,
+  "mel_shape_dist_db": 2.43,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/void-rift",
+  "mfcc_dist": 6.457,
+  "mel_shape_dist_db": 3.4,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/void-rift",
+  "mfcc_dist": 6.68,
+  "mel_shape_dist_db": 3.23,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 6.786,
+  "mel_shape_dist_db": 4.01,
+  "chroma_dist": 0.117
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 7.38,
+  "mel_shape_dist_db": 4.27,
+  "chroma_dist": 0.132
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 7.404,
+  "mel_shape_dist_db": 3.7,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 7.447,
+  "mel_shape_dist_db": 3.34,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 7.465,
+  "mel_shape_dist_db": 3.96,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 7.467,
+  "mel_shape_dist_db": 3.57,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/void-rift",
+  "mfcc_dist": 7.482,
+  "mel_shape_dist_db": 4.47,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 7.633,
+  "mel_shape_dist_db": 4.07,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 7.644,
+  "mel_shape_dist_db": 4.13,
+  "chroma_dist": 0.101
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 7.674,
+  "mel_shape_dist_db": 5.01,
+  "chroma_dist": 0.233
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 7.766,
+  "mel_shape_dist_db": 3.93,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 7.801,
+  "mel_shape_dist_db": 4.55,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 7.835,
+  "mel_shape_dist_db": 3.33,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "beams/beam-charge",
+  "mfcc_dist": 7.88,
+  "mel_shape_dist_db": 4.28,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 7.899,
+  "mel_shape_dist_db": 4.84,
+  "chroma_dist": 0.051
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 7.992,
+  "mel_shape_dist_db": 4.36,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 7.994,
+  "mel_shape_dist_db": 3.6,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "ults/crescent-ultimate/cutin-sting",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 8.083,
+  "mel_shape_dist_db": 4.82,
+  "chroma_dist": 0.213
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 8.091,
+  "mel_shape_dist_db": 4.42,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 8.14,
+  "mel_shape_dist_db": 5.83,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 8.146,
+  "mel_shape_dist_db": 3.77,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 8.161,
+  "mel_shape_dist_db": 4.18,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "beams/beam-charge",
+  "mfcc_dist": 8.212,
+  "mel_shape_dist_db": 3.22,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "beams/beam-end",
+  "mfcc_dist": 8.266,
+  "mel_shape_dist_db": 4.23,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "ults/crescent-ultimate/charge",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 8.288,
+  "mel_shape_dist_db": 4.08,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 8.363,
+  "mel_shape_dist_db": 3.75,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 8.425,
+  "mel_shape_dist_db": 4.32,
+  "chroma_dist": 0.116
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 8.439,
+  "mel_shape_dist_db": 4.39,
+  "chroma_dist": 0.134
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 8.446,
+  "mel_shape_dist_db": 4.11,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "beams/beam-end",
+  "mfcc_dist": 8.451,
+  "mel_shape_dist_db": 4.03,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 8.48,
+  "mel_shape_dist_db": 4.09,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 8.542,
+  "mel_shape_dist_db": 4.17,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 8.572,
+  "mel_shape_dist_db": 4.23,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 8.582,
+  "mel_shape_dist_db": 4.09,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 8.63,
+  "mel_shape_dist_db": 4.32,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 8.661,
+  "mel_shape_dist_db": 4.22,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 8.706,
+  "mel_shape_dist_db": 4.0,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 8.759,
+  "mel_shape_dist_db": 4.63,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 8.762,
+  "mel_shape_dist_db": 2.24,
+  "chroma_dist": 0.027
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 8.78,
+  "mel_shape_dist_db": 4.28,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 8.781,
+  "mel_shape_dist_db": 3.6,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 8.825,
+  "mel_shape_dist_db": 4.76,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 8.831,
+  "mel_shape_dist_db": 4.52,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 8.996,
+  "mel_shape_dist_db": 5.19,
+  "chroma_dist": 0.109
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 9.019,
+  "mel_shape_dist_db": 5.21,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 9.087,
+  "mel_shape_dist_db": 4.8,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 9.105,
+  "mel_shape_dist_db": 3.99,
+  "chroma_dist": 0.05
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 9.172,
+  "mel_shape_dist_db": 4.43,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 9.191,
+  "mel_shape_dist_db": 4.92,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 9.219,
+  "mel_shape_dist_db": 4.34,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 9.223,
+  "mel_shape_dist_db": 6.23,
+  "chroma_dist": 0.02
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 9.226,
+  "mel_shape_dist_db": 4.2,
+  "chroma_dist": 0.024
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 9.261,
+  "mel_shape_dist_db": 4.18,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 9.304,
+  "mel_shape_dist_db": 5.76,
+  "chroma_dist": 0.146
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 9.328,
+  "mel_shape_dist_db": 5.74,
+  "chroma_dist": 0.241
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 9.346,
+  "mel_shape_dist_db": 4.95,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "beams/beam-end",
+  "mfcc_dist": 9.353,
+  "mel_shape_dist_db": 4.62,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "ults/crescent-ultimate/charge",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 9.375,
+  "mel_shape_dist_db": 4.44,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 9.457,
+  "mel_shape_dist_db": 5.62,
+  "chroma_dist": 0.247
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 9.498,
+  "mel_shape_dist_db": 6.2,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 9.524,
+  "mel_shape_dist_db": 4.09,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 9.575,
+  "mel_shape_dist_db": 4.76,
+  "chroma_dist": 0.232
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 9.666,
+  "mel_shape_dist_db": 6.08,
+  "chroma_dist": 0.245
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 9.776,
+  "mel_shape_dist_db": 4.56,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 9.851,
+  "mel_shape_dist_db": 4.64,
+  "chroma_dist": 0.038
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 9.939,
+  "mel_shape_dist_db": 3.97,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "ults/crescent-ultimate/cutin-sting",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 9.991,
+  "mel_shape_dist_db": 6.62,
+  "chroma_dist": 0.239
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 10.039,
+  "mel_shape_dist_db": 5.66,
+  "chroma_dist": 0.077
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 10.074,
+  "mel_shape_dist_db": 5.17,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 10.076,
+  "mel_shape_dist_db": 4.87,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 10.105,
+  "mel_shape_dist_db": 4.76,
+  "chroma_dist": 0.124
+ },
+ {
+  "a": "ui/reveal-eclipse",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 10.117,
+  "mel_shape_dist_db": 6.05,
+  "chroma_dist": 0.095
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 10.126,
+  "mel_shape_dist_db": 5.49,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 10.216,
+  "mel_shape_dist_db": 4.55,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/light-cast",
+  "mfcc_dist": 10.232,
+  "mel_shape_dist_db": 4.59,
+  "chroma_dist": 0.02
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 10.234,
+  "mel_shape_dist_db": 4.45,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 10.238,
+  "mel_shape_dist_db": 6.69,
+  "chroma_dist": 0.082
+ },
+ {
+  "a": "ui/reveal-eclipse",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 10.252,
+  "mel_shape_dist_db": 6.3,
+  "chroma_dist": 0.059
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 10.27,
+  "mel_shape_dist_db": 4.81,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 10.395,
+  "mel_shape_dist_db": 6.54,
+  "chroma_dist": 0.144
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 10.4,
+  "mel_shape_dist_db": 5.21,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "beams/radiant-beam",
+  "mfcc_dist": 10.442,
+  "mel_shape_dist_db": 4.98,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 10.487,
+  "mel_shape_dist_db": 5.63,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 10.491,
+  "mel_shape_dist_db": 5.39,
+  "chroma_dist": 0.205
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 10.544,
+  "mel_shape_dist_db": 5.84,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "magic/void-rift",
+  "mfcc_dist": 10.588,
+  "mel_shape_dist_db": 5.61,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "beams/radiant-beam",
+  "mfcc_dist": 10.602,
+  "mel_shape_dist_db": 3.73,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "ults/crescent-ultimate/charge",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 10.602,
+  "mel_shape_dist_db": 6.23,
+  "chroma_dist": 0.291
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 10.647,
+  "mel_shape_dist_db": 6.26,
+  "chroma_dist": 0.251
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/void-hit",
+  "mfcc_dist": 10.686,
+  "mel_shape_dist_db": 5.9,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 10.689,
+  "mel_shape_dist_db": 5.38,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 10.777,
+  "mel_shape_dist_db": 5.26,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 10.821,
+  "mel_shape_dist_db": 6.31,
+  "chroma_dist": 0.087
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 10.838,
+  "mel_shape_dist_db": 5.62,
+  "chroma_dist": 0.108
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 10.853,
+  "mel_shape_dist_db": 5.0,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "beams/radiant-beam",
+  "mfcc_dist": 10.876,
+  "mel_shape_dist_db": 5.15,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 10.882,
+  "mel_shape_dist_db": 5.06,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 10.996,
+  "mel_shape_dist_db": 6.01,
+  "chroma_dist": 0.077
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 11.019,
+  "mel_shape_dist_db": 5.2,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 11.031,
+  "mel_shape_dist_db": 5.79,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "ui/reveal-eclipse",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 11.062,
+  "mel_shape_dist_db": 6.95,
+  "chroma_dist": 0.071
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 11.069,
+  "mel_shape_dist_db": 7.07,
+  "chroma_dist": 0.211
+ },
+ {
+  "a": "ui/reveal-eclipse",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 11.07,
+  "mel_shape_dist_db": 6.65,
+  "chroma_dist": 0.108
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 11.141,
+  "mel_shape_dist_db": 4.27,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 11.168,
+  "mel_shape_dist_db": 6.33,
+  "chroma_dist": 0.059
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 11.178,
+  "mel_shape_dist_db": 6.23,
+  "chroma_dist": 0.256
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 11.216,
+  "mel_shape_dist_db": 6.38,
+  "chroma_dist": 0.087
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 11.228,
+  "mel_shape_dist_db": 5.84,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 11.236,
+  "mel_shape_dist_db": 5.26,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 11.298,
+  "mel_shape_dist_db": 7.26,
+  "chroma_dist": 0.246
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 11.332,
+  "mel_shape_dist_db": 7.68,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 11.336,
+  "mel_shape_dist_db": 5.82,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/void-hit",
+  "mfcc_dist": 11.344,
+  "mel_shape_dist_db": 6.21,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "abilities/charge-up",
+  "mfcc_dist": 11.375,
+  "mel_shape_dist_db": 5.58,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 11.393,
+  "mel_shape_dist_db": 5.67,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 11.409,
+  "mel_shape_dist_db": 4.99,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 11.41,
+  "mel_shape_dist_db": 5.96,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 11.41,
+  "mel_shape_dist_db": 5.83,
+  "chroma_dist": 0.111
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 11.516,
+  "mel_shape_dist_db": 5.38,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 11.529,
+  "mel_shape_dist_db": 6.23,
+  "chroma_dist": 0.099
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 11.534,
+  "mel_shape_dist_db": 5.7,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 11.563,
+  "mel_shape_dist_db": 6.22,
+  "chroma_dist": 0.0
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 11.579,
+  "mel_shape_dist_db": 4.22,
+  "chroma_dist": 0.08
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 11.591,
+  "mel_shape_dist_db": 6.13,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 11.591,
+  "mel_shape_dist_db": 7.77,
+  "chroma_dist": 0.071
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 11.593,
+  "mel_shape_dist_db": 5.57,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 11.594,
+  "mel_shape_dist_db": 7.19,
+  "chroma_dist": 0.214
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 11.596,
+  "mel_shape_dist_db": 5.33,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 11.639,
+  "mel_shape_dist_db": 5.55,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 11.641,
+  "mel_shape_dist_db": 6.64,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/void-hit",
+  "mfcc_dist": 11.688,
+  "mel_shape_dist_db": 6.49,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 11.701,
+  "mel_shape_dist_db": 6.06,
+  "chroma_dist": 0.135
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 11.705,
+  "mel_shape_dist_db": 6.35,
+  "chroma_dist": 0.033
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 11.745,
+  "mel_shape_dist_db": 4.85,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 11.761,
+  "mel_shape_dist_db": 6.5,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 11.797,
+  "mel_shape_dist_db": 6.87,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 11.801,
+  "mel_shape_dist_db": 4.7,
+  "chroma_dist": 0.151
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 11.806,
+  "mel_shape_dist_db": 7.36,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/void-hit",
+  "mfcc_dist": 11.827,
+  "mel_shape_dist_db": 5.76,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/void-rift",
+  "mfcc_dist": 11.85,
+  "mel_shape_dist_db": 6.07,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "magic/void-hit",
+  "mfcc_dist": 11.865,
+  "mel_shape_dist_db": 5.2,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 11.885,
+  "mel_shape_dist_db": 6.68,
+  "chroma_dist": 0.102
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 11.895,
+  "mel_shape_dist_db": 6.54,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 11.905,
+  "mel_shape_dist_db": 5.61,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 11.907,
+  "mel_shape_dist_db": 5.99,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 11.97,
+  "mel_shape_dist_db": 6.48,
+  "chroma_dist": 0.073
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 12.056,
+  "mel_shape_dist_db": 6.96,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 12.064,
+  "mel_shape_dist_db": 6.21,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 12.094,
+  "mel_shape_dist_db": 6.26,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 12.102,
+  "mel_shape_dist_db": 5.12,
+  "chroma_dist": 0.101
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 12.118,
+  "mel_shape_dist_db": 5.4,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 12.136,
+  "mel_shape_dist_db": 5.36,
+  "chroma_dist": 0.026
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 12.155,
+  "mel_shape_dist_db": 6.39,
+  "chroma_dist": 0.119
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 12.224,
+  "mel_shape_dist_db": 5.26,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "ui/reveal-eclipse",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 12.231,
+  "mel_shape_dist_db": 8.26,
+  "chroma_dist": 0.367
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 12.246,
+  "mel_shape_dist_db": 6.7,
+  "chroma_dist": 0.136
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 12.255,
+  "mel_shape_dist_db": 6.73,
+  "chroma_dist": 0.12
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 12.287,
+  "mel_shape_dist_db": 6.27,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 12.297,
+  "mel_shape_dist_db": 5.01,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 12.299,
+  "mel_shape_dist_db": 7.03,
+  "chroma_dist": 0.127
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 12.323,
+  "mel_shape_dist_db": 7.31,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 12.336,
+  "mel_shape_dist_db": 6.65,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 12.355,
+  "mel_shape_dist_db": 7.7,
+  "chroma_dist": 0.024
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 12.366,
+  "mel_shape_dist_db": 8.28,
+  "chroma_dist": 0.25
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 12.396,
+  "mel_shape_dist_db": 6.56,
+  "chroma_dist": 0.041
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 12.409,
+  "mel_shape_dist_db": 5.6,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 12.411,
+  "mel_shape_dist_db": 7.14,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 12.412,
+  "mel_shape_dist_db": 6.53,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/void-cast",
+  "mfcc_dist": 12.5,
+  "mel_shape_dist_db": 5.8,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 12.61,
+  "mel_shape_dist_db": 5.88,
+  "chroma_dist": 0.118
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 12.644,
+  "mel_shape_dist_db": 7.35,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 12.677,
+  "mel_shape_dist_db": 7.72,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 12.682,
+  "mel_shape_dist_db": 5.4,
+  "chroma_dist": 0.037
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 12.705,
+  "mel_shape_dist_db": 5.76,
+  "chroma_dist": 0.028
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 12.745,
+  "mel_shape_dist_db": 6.63,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 12.75,
+  "mel_shape_dist_db": 6.68,
+  "chroma_dist": 0.076
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 12.757,
+  "mel_shape_dist_db": 7.82,
+  "chroma_dist": 0.079
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 12.76,
+  "mel_shape_dist_db": 5.55,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 12.806,
+  "mel_shape_dist_db": 5.4,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 12.84,
+  "mel_shape_dist_db": 5.59,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 12.844,
+  "mel_shape_dist_db": 5.48,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 12.87,
+  "mel_shape_dist_db": 6.65,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 12.874,
+  "mel_shape_dist_db": 6.12,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 12.921,
+  "mel_shape_dist_db": 8.03,
+  "chroma_dist": 0.208
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 12.983,
+  "mel_shape_dist_db": 7.21,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 13.011,
+  "mel_shape_dist_db": 5.92,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/void-rift",
+  "mfcc_dist": 13.022,
+  "mel_shape_dist_db": 6.0,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 13.045,
+  "mel_shape_dist_db": 5.63,
+  "chroma_dist": 0.247
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 13.055,
+  "mel_shape_dist_db": 5.7,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 13.121,
+  "mel_shape_dist_db": 7.1,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 13.13,
+  "mel_shape_dist_db": 6.74,
+  "chroma_dist": 0.03
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 13.142,
+  "mel_shape_dist_db": 6.46,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 13.149,
+  "mel_shape_dist_db": 6.27,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 13.191,
+  "mel_shape_dist_db": 7.03,
+  "chroma_dist": 0.142
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 13.219,
+  "mel_shape_dist_db": 7.42,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 13.22,
+  "mel_shape_dist_db": 7.0,
+  "chroma_dist": 0.167
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 13.227,
+  "mel_shape_dist_db": 5.88,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 13.248,
+  "mel_shape_dist_db": 6.8,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 13.318,
+  "mel_shape_dist_db": 7.25,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 13.32,
+  "mel_shape_dist_db": 7.16,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 13.428,
+  "mel_shape_dist_db": 6.8,
+  "chroma_dist": 0.033
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 13.549,
+  "mel_shape_dist_db": 9.58,
+  "chroma_dist": 0.03
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 13.567,
+  "mel_shape_dist_db": 7.33,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 13.586,
+  "mel_shape_dist_db": 6.9,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "ui/summon-portal",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 13.589,
+  "mel_shape_dist_db": 6.17,
+  "chroma_dist": 0.055
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 13.695,
+  "mel_shape_dist_db": 7.52,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 13.711,
+  "mel_shape_dist_db": 6.54,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 13.721,
+  "mel_shape_dist_db": 7.08,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/light-hit",
+  "mfcc_dist": 13.732,
+  "mel_shape_dist_db": 8.23,
+  "chroma_dist": 0.033
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/void-hit",
+  "mfcc_dist": 13.781,
+  "mel_shape_dist_db": 7.25,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 13.879,
+  "mel_shape_dist_db": 8.18,
+  "chroma_dist": 0.076
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 13.903,
+  "mel_shape_dist_db": 7.45,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 13.976,
+  "mel_shape_dist_db": 6.45,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 14.017,
+  "mel_shape_dist_db": 7.78,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "ui/reveal-blaze",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 14.025,
+  "mel_shape_dist_db": 9.17,
+  "chroma_dist": 0.464
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 14.036,
+  "mel_shape_dist_db": 9.82,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 14.07,
+  "mel_shape_dist_db": 9.53,
+  "chroma_dist": 0.176
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 14.08,
+  "mel_shape_dist_db": 7.23,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 14.081,
+  "mel_shape_dist_db": 7.65,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 14.082,
+  "mel_shape_dist_db": 7.42,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 14.116,
+  "mel_shape_dist_db": 7.64,
+  "chroma_dist": 0.109
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 14.148,
+  "mel_shape_dist_db": 6.3,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 14.169,
+  "mel_shape_dist_db": 6.01,
+  "chroma_dist": 0.024
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 14.184,
+  "mel_shape_dist_db": 5.84,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 14.188,
+  "mel_shape_dist_db": 7.76,
+  "chroma_dist": 0.02
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 14.193,
+  "mel_shape_dist_db": 6.11,
+  "chroma_dist": 0.026
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 14.199,
+  "mel_shape_dist_db": 5.87,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 14.231,
+  "mel_shape_dist_db": 8.05,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 14.236,
+  "mel_shape_dist_db": 7.15,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 14.254,
+  "mel_shape_dist_db": 6.99,
+  "chroma_dist": 0.105
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/void-hit",
+  "mfcc_dist": 14.257,
+  "mel_shape_dist_db": 6.88,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 14.311,
+  "mel_shape_dist_db": 7.78,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "ui/reveal-nova",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 14.321,
+  "mel_shape_dist_db": 8.61,
+  "chroma_dist": 0.507
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/void-cast",
+  "mfcc_dist": 14.34,
+  "mel_shape_dist_db": 5.98,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 14.34,
+  "mel_shape_dist_db": 7.93,
+  "chroma_dist": 0.254
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 14.384,
+  "mel_shape_dist_db": 9.39,
+  "chroma_dist": 0.247
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 14.43,
+  "mel_shape_dist_db": 5.96,
+  "chroma_dist": 0.104
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 14.481,
+  "mel_shape_dist_db": 6.12,
+  "chroma_dist": 0.188
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 14.487,
+  "mel_shape_dist_db": 9.35,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 14.505,
+  "mel_shape_dist_db": 6.73,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "ui/summon-portal",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 14.518,
+  "mel_shape_dist_db": 5.66,
+  "chroma_dist": 0.249
+ },
+ {
+  "a": "ults/crescent-ultimate/aftermath",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 14.555,
+  "mel_shape_dist_db": 6.71,
+  "chroma_dist": 0.238
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 14.593,
+  "mel_shape_dist_db": 7.27,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "ui/reveal-nova",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 14.598,
+  "mel_shape_dist_db": 7.38,
+  "chroma_dist": 0.113
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 14.621,
+  "mel_shape_dist_db": 7.26,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 14.629,
+  "mel_shape_dist_db": 7.83,
+  "chroma_dist": 0.104
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 14.645,
+  "mel_shape_dist_db": 7.98,
+  "chroma_dist": 0.0
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 14.695,
+  "mel_shape_dist_db": 7.69,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "beams/radiant-beam",
+  "mfcc_dist": 14.755,
+  "mel_shape_dist_db": 5.65,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 14.765,
+  "mel_shape_dist_db": 6.92,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 14.787,
+  "mel_shape_dist_db": 6.73,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 14.795,
+  "mel_shape_dist_db": 8.27,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 14.797,
+  "mel_shape_dist_db": 8.14,
+  "chroma_dist": 0.119
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 14.805,
+  "mel_shape_dist_db": 8.45,
+  "chroma_dist": 0.072
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 14.811,
+  "mel_shape_dist_db": 8.0,
+  "chroma_dist": 0.027
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/void-cast",
+  "mfcc_dist": 14.857,
+  "mel_shape_dist_db": 6.98,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 14.933,
+  "mel_shape_dist_db": 9.39,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 14.942,
+  "mel_shape_dist_db": 7.92,
+  "chroma_dist": 0.088
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 14.969,
+  "mel_shape_dist_db": 7.58,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 14.981,
+  "mel_shape_dist_db": 9.02,
+  "chroma_dist": 0.073
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/void-rift",
+  "mfcc_dist": 14.982,
+  "mel_shape_dist_db": 7.99,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 14.985,
+  "mel_shape_dist_db": 7.77,
+  "chroma_dist": 0.054
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 14.998,
+  "mel_shape_dist_db": 8.2,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 15.008,
+  "mel_shape_dist_db": 8.06,
+  "chroma_dist": 0.109
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 15.044,
+  "mel_shape_dist_db": 7.62,
+  "chroma_dist": 0.049
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 15.082,
+  "mel_shape_dist_db": 7.87,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/light-hit",
+  "mfcc_dist": 15.1,
+  "mel_shape_dist_db": 8.16,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "abilities/debuff-curse",
+  "mfcc_dist": 15.104,
+  "mel_shape_dist_db": 8.01,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 15.11,
+  "mel_shape_dist_db": 10.05,
+  "chroma_dist": 0.092
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 15.113,
+  "mel_shape_dist_db": 8.35,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 15.124,
+  "mel_shape_dist_db": 5.81,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 15.129,
+  "mel_shape_dist_db": 7.91,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 15.168,
+  "mel_shape_dist_db": 9.82,
+  "chroma_dist": 0.169
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 15.247,
+  "mel_shape_dist_db": 6.98,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 15.253,
+  "mel_shape_dist_db": 8.35,
+  "chroma_dist": 0.202
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 15.274,
+  "mel_shape_dist_db": 8.52,
+  "chroma_dist": 0.108
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 15.279,
+  "mel_shape_dist_db": 10.16,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 15.301,
+  "mel_shape_dist_db": 8.46,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 15.31,
+  "mel_shape_dist_db": 9.0,
+  "chroma_dist": 0.114
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 15.349,
+  "mel_shape_dist_db": 8.01,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "ui/reveal-eclipse",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 15.37,
+  "mel_shape_dist_db": 7.48,
+  "chroma_dist": 0.104
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 15.417,
+  "mel_shape_dist_db": 6.69,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 15.435,
+  "mel_shape_dist_db": 8.33,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 15.48,
+  "mel_shape_dist_db": 10.39,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 15.493,
+  "mel_shape_dist_db": 7.78,
+  "chroma_dist": 0.211
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 15.494,
+  "mel_shape_dist_db": 8.59,
+  "chroma_dist": 0.199
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 15.509,
+  "mel_shape_dist_db": 7.85,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 15.528,
+  "mel_shape_dist_db": 7.29,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 15.552,
+  "mel_shape_dist_db": 9.9,
+  "chroma_dist": 0.153
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 15.556,
+  "mel_shape_dist_db": 7.46,
+  "chroma_dist": 0.038
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/void-rift",
+  "mfcc_dist": 15.578,
+  "mel_shape_dist_db": 7.49,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 15.578,
+  "mel_shape_dist_db": 8.62,
+  "chroma_dist": 0.105
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/void-hit",
+  "mfcc_dist": 15.58,
+  "mel_shape_dist_db": 8.82,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "ults/crescent-ultimate/aftermath",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 15.596,
+  "mel_shape_dist_db": 7.61,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 15.604,
+  "mel_shape_dist_db": 10.62,
+  "chroma_dist": 0.292
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 15.617,
+  "mel_shape_dist_db": 8.08,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 15.621,
+  "mel_shape_dist_db": 8.31,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 15.623,
+  "mel_shape_dist_db": 8.08,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 15.646,
+  "mel_shape_dist_db": 5.86,
+  "chroma_dist": 0.03
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 15.652,
+  "mel_shape_dist_db": 9.37,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 15.71,
+  "mel_shape_dist_db": 6.85,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 15.755,
+  "mel_shape_dist_db": 8.61,
+  "chroma_dist": 0.143
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 15.757,
+  "mel_shape_dist_db": 7.95,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 15.757,
+  "mel_shape_dist_db": 7.15,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 15.759,
+  "mel_shape_dist_db": 8.12,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 15.767,
+  "mel_shape_dist_db": 9.58,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "ui/summon-portal",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 15.774,
+  "mel_shape_dist_db": 7.18,
+  "chroma_dist": 0.028
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 15.777,
+  "mel_shape_dist_db": 9.08,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 15.791,
+  "mel_shape_dist_db": 8.66,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 15.791,
+  "mel_shape_dist_db": 7.68,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 15.853,
+  "mel_shape_dist_db": 6.84,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 15.89,
+  "mel_shape_dist_db": 9.31,
+  "chroma_dist": 0.051
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 15.892,
+  "mel_shape_dist_db": 10.43,
+  "chroma_dist": 0.039
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 15.921,
+  "mel_shape_dist_db": 7.9,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 15.94,
+  "mel_shape_dist_db": 8.29,
+  "chroma_dist": 0.106
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 15.95,
+  "mel_shape_dist_db": 9.19,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 15.98,
+  "mel_shape_dist_db": 8.86,
+  "chroma_dist": 0.098
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 15.985,
+  "mel_shape_dist_db": 7.14,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 15.986,
+  "mel_shape_dist_db": 7.46,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 15.989,
+  "mel_shape_dist_db": 9.59,
+  "chroma_dist": 0.079
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "beams/beam-charge",
+  "mfcc_dist": 15.993,
+  "mel_shape_dist_db": 7.84,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/light-cast",
+  "mfcc_dist": 15.996,
+  "mel_shape_dist_db": 7.99,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 16.012,
+  "mel_shape_dist_db": 9.06,
+  "chroma_dist": 0.039
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/light-cast",
+  "mfcc_dist": 16.039,
+  "mel_shape_dist_db": 7.78,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 16.046,
+  "mel_shape_dist_db": 6.16,
+  "chroma_dist": 0.051
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 16.083,
+  "mel_shape_dist_db": 8.89,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 16.1,
+  "mel_shape_dist_db": 7.03,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "ui/reveal-nova",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 16.137,
+  "mel_shape_dist_db": 10.22,
+  "chroma_dist": 0.236
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 16.15,
+  "mel_shape_dist_db": 5.67,
+  "chroma_dist": 0.121
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 16.169,
+  "mel_shape_dist_db": 8.29,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/void-cast",
+  "mfcc_dist": 16.185,
+  "mel_shape_dist_db": 8.27,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 16.193,
+  "mel_shape_dist_db": 9.71,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 16.228,
+  "mel_shape_dist_db": 9.23,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 16.234,
+  "mel_shape_dist_db": 8.56,
+  "chroma_dist": 0.116
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 16.271,
+  "mel_shape_dist_db": 8.6,
+  "chroma_dist": 0.095
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 16.28,
+  "mel_shape_dist_db": 8.91,
+  "chroma_dist": 0.114
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 16.334,
+  "mel_shape_dist_db": 9.27,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 16.415,
+  "mel_shape_dist_db": 7.9,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 16.461,
+  "mel_shape_dist_db": 7.71,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "ui/reveal-nova",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 16.542,
+  "mel_shape_dist_db": 10.27,
+  "chroma_dist": 0.214
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/void-rift",
+  "mfcc_dist": 16.585,
+  "mel_shape_dist_db": 9.1,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 16.614,
+  "mel_shape_dist_db": 10.91,
+  "chroma_dist": 0.212
+ },
+ {
+  "a": "ui/reveal-blaze",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 16.616,
+  "mel_shape_dist_db": 13.1,
+  "chroma_dist": 0.868
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 16.652,
+  "mel_shape_dist_db": 9.5,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 16.656,
+  "mel_shape_dist_db": 7.33,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 16.682,
+  "mel_shape_dist_db": 5.88,
+  "chroma_dist": 0.1
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/void-cast",
+  "mfcc_dist": 16.683,
+  "mel_shape_dist_db": 8.53,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 16.686,
+  "mel_shape_dist_db": 8.78,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 16.739,
+  "mel_shape_dist_db": 7.88,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 16.756,
+  "mel_shape_dist_db": 9.45,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 16.766,
+  "mel_shape_dist_db": 8.72,
+  "chroma_dist": 0.104
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 16.774,
+  "mel_shape_dist_db": 7.98,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 16.805,
+  "mel_shape_dist_db": 11.24,
+  "chroma_dist": 0.078
+ },
+ {
+  "a": "ults/crescent-ultimate/chant-bed",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 16.811,
+  "mel_shape_dist_db": 8.12,
+  "chroma_dist": 0.022
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 16.837,
+  "mel_shape_dist_db": 9.13,
+  "chroma_dist": 0.072
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 16.846,
+  "mel_shape_dist_db": 9.52,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 16.929,
+  "mel_shape_dist_db": 7.45,
+  "chroma_dist": 0.022
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 16.955,
+  "mel_shape_dist_db": 8.01,
+  "chroma_dist": 0.117
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/void-hit",
+  "mfcc_dist": 16.956,
+  "mel_shape_dist_db": 9.38,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 16.959,
+  "mel_shape_dist_db": 9.76,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 16.998,
+  "mel_shape_dist_db": 10.21,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 17.023,
+  "mel_shape_dist_db": 8.73,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/void-hit",
+  "mfcc_dist": 17.076,
+  "mel_shape_dist_db": 8.91,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 17.082,
+  "mel_shape_dist_db": 10.4,
+  "chroma_dist": 0.211
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 17.102,
+  "mel_shape_dist_db": 7.62,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/void-cast",
+  "mfcc_dist": 17.105,
+  "mel_shape_dist_db": 8.67,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/void-hit",
+  "mfcc_dist": 17.105,
+  "mel_shape_dist_db": 8.16,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 17.137,
+  "mel_shape_dist_db": 8.97,
+  "chroma_dist": 0.022
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 17.145,
+  "mel_shape_dist_db": 11.18,
+  "chroma_dist": 0.187
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 17.15,
+  "mel_shape_dist_db": 9.18,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/void-cast",
+  "mfcc_dist": 17.163,
+  "mel_shape_dist_db": 8.03,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 17.163,
+  "mel_shape_dist_db": 9.39,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 17.21,
+  "mel_shape_dist_db": 7.41,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 17.223,
+  "mel_shape_dist_db": 8.32,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "ui/summon-portal",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 17.252,
+  "mel_shape_dist_db": 8.45,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 17.325,
+  "mel_shape_dist_db": 9.37,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "ui/reveal-blaze",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 17.325,
+  "mel_shape_dist_db": 11.92,
+  "chroma_dist": 0.372
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 17.354,
+  "mel_shape_dist_db": 11.42,
+  "chroma_dist": 0.061
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 17.36,
+  "mel_shape_dist_db": 11.01,
+  "chroma_dist": 0.227
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 17.407,
+  "mel_shape_dist_db": 8.77,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 17.426,
+  "mel_shape_dist_db": 7.44,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 17.44,
+  "mel_shape_dist_db": 8.58,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "magic/void-cast",
+  "mfcc_dist": 17.442,
+  "mel_shape_dist_db": 8.42,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 17.455,
+  "mel_shape_dist_db": 7.56,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 17.461,
+  "mel_shape_dist_db": 9.17,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 17.468,
+  "mel_shape_dist_db": 8.41,
+  "chroma_dist": 0.088
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 17.515,
+  "mel_shape_dist_db": 10.17,
+  "chroma_dist": 0.124
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 17.519,
+  "mel_shape_dist_db": 8.99,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 17.545,
+  "mel_shape_dist_db": 9.27,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 17.547,
+  "mel_shape_dist_db": 8.24,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 17.562,
+  "mel_shape_dist_db": 7.77,
+  "chroma_dist": 0.097
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 17.577,
+  "mel_shape_dist_db": 8.44,
+  "chroma_dist": 0.114
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 17.585,
+  "mel_shape_dist_db": 5.31,
+  "chroma_dist": 0.071
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 17.598,
+  "mel_shape_dist_db": 8.42,
+  "chroma_dist": 0.049
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 17.619,
+  "mel_shape_dist_db": 9.55,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 17.626,
+  "mel_shape_dist_db": 9.09,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 17.652,
+  "mel_shape_dist_db": 10.35,
+  "chroma_dist": 0.095
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 17.672,
+  "mel_shape_dist_db": 10.0,
+  "chroma_dist": 0.062
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 17.685,
+  "mel_shape_dist_db": 9.14,
+  "chroma_dist": 0.02
+ },
+ {
+  "a": "ui/reveal-blaze",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 17.689,
+  "mel_shape_dist_db": 12.01,
+  "chroma_dist": 0.404
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 17.746,
+  "mel_shape_dist_db": 8.44,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 17.763,
+  "mel_shape_dist_db": 8.75,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 17.777,
+  "mel_shape_dist_db": 8.43,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "abilities/debuff-curse",
+  "mfcc_dist": 17.849,
+  "mel_shape_dist_db": 9.75,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 17.865,
+  "mel_shape_dist_db": 4.77,
+  "chroma_dist": 0.117
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 17.865,
+  "mel_shape_dist_db": 9.23,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 17.872,
+  "mel_shape_dist_db": 9.07,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 17.891,
+  "mel_shape_dist_db": 12.31,
+  "chroma_dist": 0.346
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 17.893,
+  "mel_shape_dist_db": 9.83,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/light-hit",
+  "mfcc_dist": 17.91,
+  "mel_shape_dist_db": 9.76,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 17.918,
+  "mel_shape_dist_db": 7.84,
+  "chroma_dist": 0.246
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 17.928,
+  "mel_shape_dist_db": 11.31,
+  "chroma_dist": 0.086
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 17.928,
+  "mel_shape_dist_db": 8.85,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 17.941,
+  "mel_shape_dist_db": 10.59,
+  "chroma_dist": 0.157
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 17.962,
+  "mel_shape_dist_db": 9.22,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 17.996,
+  "mel_shape_dist_db": 9.57,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 18.008,
+  "mel_shape_dist_db": 10.54,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 18.02,
+  "mel_shape_dist_db": 10.91,
+  "chroma_dist": 0.068
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 18.055,
+  "mel_shape_dist_db": 9.24,
+  "chroma_dist": 0.198
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 18.065,
+  "mel_shape_dist_db": 10.39,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/void-rift",
+  "mfcc_dist": 18.084,
+  "mel_shape_dist_db": 9.32,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/void-hit",
+  "mfcc_dist": 18.134,
+  "mel_shape_dist_db": 10.01,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 18.181,
+  "mel_shape_dist_db": 10.87,
+  "chroma_dist": 0.07
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/light-hit",
+  "mfcc_dist": 18.188,
+  "mel_shape_dist_db": 10.03,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 18.236,
+  "mel_shape_dist_db": 9.33,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 18.255,
+  "mel_shape_dist_db": 11.52,
+  "chroma_dist": 0.077
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 18.264,
+  "mel_shape_dist_db": 11.04,
+  "chroma_dist": 0.066
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 18.273,
+  "mel_shape_dist_db": 10.06,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 18.3,
+  "mel_shape_dist_db": 9.2,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 18.317,
+  "mel_shape_dist_db": 10.75,
+  "chroma_dist": 0.092
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/void-cast",
+  "mfcc_dist": 18.317,
+  "mel_shape_dist_db": 8.64,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 18.319,
+  "mel_shape_dist_db": 9.41,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "ui/reveal-blaze",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 18.328,
+  "mel_shape_dist_db": 11.44,
+  "chroma_dist": 0.587
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 18.338,
+  "mel_shape_dist_db": 9.32,
+  "chroma_dist": 0.087
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 18.34,
+  "mel_shape_dist_db": 9.47,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 18.356,
+  "mel_shape_dist_db": 8.38,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 18.369,
+  "mel_shape_dist_db": 10.09,
+  "chroma_dist": 0.101
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 18.409,
+  "mel_shape_dist_db": 9.69,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 18.409,
+  "mel_shape_dist_db": 9.69,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 18.41,
+  "mel_shape_dist_db": 9.03,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "ults/crescent-ultimate/aftermath",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 18.448,
+  "mel_shape_dist_db": 9.81,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 18.457,
+  "mel_shape_dist_db": 9.55,
+  "chroma_dist": 0.113
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 18.48,
+  "mel_shape_dist_db": 10.21,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 18.487,
+  "mel_shape_dist_db": 10.02,
+  "chroma_dist": 0.037
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 18.507,
+  "mel_shape_dist_db": 8.62,
+  "chroma_dist": 0.026
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 18.513,
+  "mel_shape_dist_db": 6.84,
+  "chroma_dist": 0.067
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 18.546,
+  "mel_shape_dist_db": 9.16,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 18.563,
+  "mel_shape_dist_db": 10.82,
+  "chroma_dist": 0.107
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 18.565,
+  "mel_shape_dist_db": 9.6,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 18.602,
+  "mel_shape_dist_db": 11.06,
+  "chroma_dist": 0.232
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 18.605,
+  "mel_shape_dist_db": 9.59,
+  "chroma_dist": 0.148
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 18.607,
+  "mel_shape_dist_db": 8.97,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "ui/reveal-nova",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 18.614,
+  "mel_shape_dist_db": 11.97,
+  "chroma_dist": 0.201
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 18.615,
+  "mel_shape_dist_db": 9.17,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 18.621,
+  "mel_shape_dist_db": 10.33,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/void-hit",
+  "mfcc_dist": 18.661,
+  "mel_shape_dist_db": 8.96,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 18.678,
+  "mel_shape_dist_db": 11.17,
+  "chroma_dist": 0.182
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/light-hit",
+  "mfcc_dist": 18.689,
+  "mel_shape_dist_db": 10.96,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 18.697,
+  "mel_shape_dist_db": 8.18,
+  "chroma_dist": 0.087
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "magic/void-rift",
+  "mfcc_dist": 18.731,
+  "mel_shape_dist_db": 9.13,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 18.758,
+  "mel_shape_dist_db": 13.36,
+  "chroma_dist": 0.499
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 18.759,
+  "mel_shape_dist_db": 10.1,
+  "chroma_dist": 0.08
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 18.784,
+  "mel_shape_dist_db": 9.78,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 18.811,
+  "mel_shape_dist_db": 9.59,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 18.833,
+  "mel_shape_dist_db": 9.06,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 18.834,
+  "mel_shape_dist_db": 9.59,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "magic/void-rift",
+  "mfcc_dist": 18.864,
+  "mel_shape_dist_db": 10.71,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 18.868,
+  "mel_shape_dist_db": 9.74,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 18.888,
+  "mel_shape_dist_db": 11.47,
+  "chroma_dist": 0.227
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 18.906,
+  "mel_shape_dist_db": 8.78,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 18.948,
+  "mel_shape_dist_db": 9.35,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "ui/reveal-eclipse",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 18.961,
+  "mel_shape_dist_db": 10.59,
+  "chroma_dist": 0.099
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 18.966,
+  "mel_shape_dist_db": 9.21,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 18.989,
+  "mel_shape_dist_db": 9.56,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "ui/reveal-blaze",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 19.001,
+  "mel_shape_dist_db": 13.0,
+  "chroma_dist": 0.389
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 19.021,
+  "mel_shape_dist_db": 9.99,
+  "chroma_dist": 0.09
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 19.022,
+  "mel_shape_dist_db": 9.65,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 19.058,
+  "mel_shape_dist_db": 10.53,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 19.086,
+  "mel_shape_dist_db": 9.05,
+  "chroma_dist": 0.026
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 19.088,
+  "mel_shape_dist_db": 9.56,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 19.103,
+  "mel_shape_dist_db": 12.03,
+  "chroma_dist": 0.236
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 19.113,
+  "mel_shape_dist_db": 11.16,
+  "chroma_dist": 0.196
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 19.121,
+  "mel_shape_dist_db": 10.72,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 19.144,
+  "mel_shape_dist_db": 9.98,
+  "chroma_dist": 0.065
+ },
+ {
+  "a": "ui/reveal-eclipse",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 19.178,
+  "mel_shape_dist_db": 12.51,
+  "chroma_dist": 0.227
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "magic/void-hit",
+  "mfcc_dist": 19.18,
+  "mel_shape_dist_db": 9.97,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 19.184,
+  "mel_shape_dist_db": 11.22,
+  "chroma_dist": 0.191
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 19.204,
+  "mel_shape_dist_db": 10.75,
+  "chroma_dist": 0.093
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 19.207,
+  "mel_shape_dist_db": 10.46,
+  "chroma_dist": 0.118
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 19.233,
+  "mel_shape_dist_db": 9.15,
+  "chroma_dist": 0.077
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "beams/beam-sustain",
+  "mfcc_dist": 19.233,
+  "mel_shape_dist_db": 10.74,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 19.233,
+  "mel_shape_dist_db": 10.74,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 19.289,
+  "mel_shape_dist_db": 11.99,
+  "chroma_dist": 0.151
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 19.308,
+  "mel_shape_dist_db": 9.93,
+  "chroma_dist": 0.06
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 19.329,
+  "mel_shape_dist_db": 13.17,
+  "chroma_dist": 0.191
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 19.336,
+  "mel_shape_dist_db": 9.41,
+  "chroma_dist": 0.157
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 19.383,
+  "mel_shape_dist_db": 10.44,
+  "chroma_dist": 0.13
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/light-hit",
+  "mfcc_dist": 19.392,
+  "mel_shape_dist_db": 10.96,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 19.392,
+  "mel_shape_dist_db": 9.71,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 19.394,
+  "mel_shape_dist_db": 9.11,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/void-cast",
+  "mfcc_dist": 19.412,
+  "mel_shape_dist_db": 9.95,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "ults/crescent-ultimate/chant-bed",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 19.413,
+  "mel_shape_dist_db": 9.57,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "magic/void-rift",
+  "mfcc_dist": 19.444,
+  "mel_shape_dist_db": 9.23,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 19.445,
+  "mel_shape_dist_db": 10.56,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "auras/aura-void",
+  "mfcc_dist": 19.457,
+  "mel_shape_dist_db": 10.61,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 19.458,
+  "mel_shape_dist_db": 12.32,
+  "chroma_dist": 0.053
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 19.507,
+  "mel_shape_dist_db": 10.14,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 19.532,
+  "mel_shape_dist_db": 8.46,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 19.532,
+  "mel_shape_dist_db": 10.48,
+  "chroma_dist": 0.134
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 19.54,
+  "mel_shape_dist_db": 9.73,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 19.57,
+  "mel_shape_dist_db": 10.43,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 19.655,
+  "mel_shape_dist_db": 9.78,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 19.668,
+  "mel_shape_dist_db": 8.94,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 19.671,
+  "mel_shape_dist_db": 10.24,
+  "chroma_dist": 0.024
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 19.687,
+  "mel_shape_dist_db": 12.58,
+  "chroma_dist": 0.063
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 19.69,
+  "mel_shape_dist_db": 13.57,
+  "chroma_dist": 0.312
+ },
+ {
+  "a": "ults/crescent-ultimate/aftermath",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 19.72,
+  "mel_shape_dist_db": 9.89,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "ults/crescent-ultimate/chant-bed",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 19.729,
+  "mel_shape_dist_db": 10.53,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 19.737,
+  "mel_shape_dist_db": 9.77,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 19.744,
+  "mel_shape_dist_db": 12.41,
+  "chroma_dist": 0.266
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 19.77,
+  "mel_shape_dist_db": 9.79,
+  "chroma_dist": 0.173
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 19.786,
+  "mel_shape_dist_db": 12.81,
+  "chroma_dist": 0.244
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 19.819,
+  "mel_shape_dist_db": 11.28,
+  "chroma_dist": 0.178
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 19.844,
+  "mel_shape_dist_db": 9.35,
+  "chroma_dist": 0.092
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 19.873,
+  "mel_shape_dist_db": 10.05,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "beams/beam-end",
+  "mfcc_dist": 19.882,
+  "mel_shape_dist_db": 10.96,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/void-cast",
+  "mfcc_dist": 19.901,
+  "mel_shape_dist_db": 9.9,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 19.946,
+  "mel_shape_dist_db": 9.42,
+  "chroma_dist": 0.103
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 19.963,
+  "mel_shape_dist_db": 10.91,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 19.992,
+  "mel_shape_dist_db": 11.88,
+  "chroma_dist": 0.23
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 20.025,
+  "mel_shape_dist_db": 9.97,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 20.048,
+  "mel_shape_dist_db": 10.17,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "magic/void-rift",
+  "mfcc_dist": 20.06,
+  "mel_shape_dist_db": 10.98,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 20.102,
+  "mel_shape_dist_db": 11.3,
+  "chroma_dist": 0.193
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 20.111,
+  "mel_shape_dist_db": 9.53,
+  "chroma_dist": 0.092
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 20.156,
+  "mel_shape_dist_db": 10.92,
+  "chroma_dist": 0.122
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 20.156,
+  "mel_shape_dist_db": 10.92,
+  "chroma_dist": 0.122
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/void-cast",
+  "mfcc_dist": 20.177,
+  "mel_shape_dist_db": 10.3,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 20.201,
+  "mel_shape_dist_db": 15.04,
+  "chroma_dist": 0.506
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 20.223,
+  "mel_shape_dist_db": 13.46,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 20.244,
+  "mel_shape_dist_db": 13.71,
+  "chroma_dist": 0.179
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 20.3,
+  "mel_shape_dist_db": 11.39,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 20.31,
+  "mel_shape_dist_db": 13.5,
+  "chroma_dist": 0.173
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 20.312,
+  "mel_shape_dist_db": 10.55,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 20.323,
+  "mel_shape_dist_db": 9.38,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 20.347,
+  "mel_shape_dist_db": 12.05,
+  "chroma_dist": 0.201
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 20.351,
+  "mel_shape_dist_db": 9.06,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 20.369,
+  "mel_shape_dist_db": 9.42,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 20.371,
+  "mel_shape_dist_db": 13.6,
+  "chroma_dist": 0.201
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 20.389,
+  "mel_shape_dist_db": 11.03,
+  "chroma_dist": 0.162
+ },
+ {
+  "a": "ui/reveal-blaze",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 20.39,
+  "mel_shape_dist_db": 14.28,
+  "chroma_dist": 0.375
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 20.463,
+  "mel_shape_dist_db": 11.16,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/void-rift",
+  "mfcc_dist": 20.513,
+  "mel_shape_dist_db": 9.99,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 20.537,
+  "mel_shape_dist_db": 13.05,
+  "chroma_dist": 0.199
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 20.543,
+  "mel_shape_dist_db": 10.79,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 20.551,
+  "mel_shape_dist_db": 9.68,
+  "chroma_dist": 0.022
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 20.624,
+  "mel_shape_dist_db": 10.35,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 20.666,
+  "mel_shape_dist_db": 10.25,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 20.684,
+  "mel_shape_dist_db": 10.23,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 20.726,
+  "mel_shape_dist_db": 10.61,
+  "chroma_dist": 0.024
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 20.757,
+  "mel_shape_dist_db": 11.88,
+  "chroma_dist": 0.119
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "auras/battle-aura-gold",
+  "mfcc_dist": 20.759,
+  "mel_shape_dist_db": 11.37,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/light-cast",
+  "mfcc_dist": 20.761,
+  "mel_shape_dist_db": 10.22,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 20.78,
+  "mel_shape_dist_db": 13.18,
+  "chroma_dist": 0.189
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 20.784,
+  "mel_shape_dist_db": 13.5,
+  "chroma_dist": 0.349
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/light-cast",
+  "mfcc_dist": 20.815,
+  "mel_shape_dist_db": 8.86,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/void-cast",
+  "mfcc_dist": 20.902,
+  "mel_shape_dist_db": 10.8,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 20.911,
+  "mel_shape_dist_db": 10.82,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 20.916,
+  "mel_shape_dist_db": 10.2,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/void-cast",
+  "mfcc_dist": 20.944,
+  "mel_shape_dist_db": 9.66,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 20.956,
+  "mel_shape_dist_db": 9.93,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "ui/reveal-spark",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 20.965,
+  "mel_shape_dist_db": 14.26,
+  "chroma_dist": 0.452
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 21.019,
+  "mel_shape_dist_db": 10.8,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 21.021,
+  "mel_shape_dist_db": 11.03,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 21.052,
+  "mel_shape_dist_db": 11.05,
+  "chroma_dist": 0.186
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 21.054,
+  "mel_shape_dist_db": 11.48,
+  "chroma_dist": 0.082
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/light-cast",
+  "mfcc_dist": 21.054,
+  "mel_shape_dist_db": 10.0,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 21.068,
+  "mel_shape_dist_db": 8.58,
+  "chroma_dist": 0.115
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 21.071,
+  "mel_shape_dist_db": 12.94,
+  "chroma_dist": 0.192
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 21.089,
+  "mel_shape_dist_db": 10.46,
+  "chroma_dist": 0.103
+ },
+ {
+  "a": "ui/reveal-nova",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 21.139,
+  "mel_shape_dist_db": 13.85,
+  "chroma_dist": 0.811
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 21.144,
+  "mel_shape_dist_db": 14.16,
+  "chroma_dist": 0.343
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 21.146,
+  "mel_shape_dist_db": 12.49,
+  "chroma_dist": 0.194
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 21.162,
+  "mel_shape_dist_db": 11.63,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 21.188,
+  "mel_shape_dist_db": 10.67,
+  "chroma_dist": 0.024
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 21.19,
+  "mel_shape_dist_db": 9.71,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 21.212,
+  "mel_shape_dist_db": 10.58,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 21.212,
+  "mel_shape_dist_db": 13.44,
+  "chroma_dist": 0.366
+ },
+ {
+  "a": "ui/summon-portal",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 21.24,
+  "mel_shape_dist_db": 9.26,
+  "chroma_dist": 0.022
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 21.251,
+  "mel_shape_dist_db": 14.66,
+  "chroma_dist": 0.426
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 21.264,
+  "mel_shape_dist_db": 11.67,
+  "chroma_dist": 0.086
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 21.335,
+  "mel_shape_dist_db": 14.47,
+  "chroma_dist": 0.369
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 21.338,
+  "mel_shape_dist_db": 12.75,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 21.352,
+  "mel_shape_dist_db": 9.01,
+  "chroma_dist": 0.344
+ },
+ {
+  "a": "ui/reveal-blaze",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 21.358,
+  "mel_shape_dist_db": 11.66,
+  "chroma_dist": 0.355
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 21.449,
+  "mel_shape_dist_db": 11.25,
+  "chroma_dist": 0.072
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 21.466,
+  "mel_shape_dist_db": 10.58,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/void-rift",
+  "mfcc_dist": 21.468,
+  "mel_shape_dist_db": 11.4,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 21.489,
+  "mel_shape_dist_db": 14.74,
+  "chroma_dist": 0.473
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "beams/beam-sustain",
+  "mfcc_dist": 21.494,
+  "mel_shape_dist_db": 12.38,
+  "chroma_dist": 0.028
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 21.494,
+  "mel_shape_dist_db": 12.38,
+  "chroma_dist": 0.028
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 21.508,
+  "mel_shape_dist_db": 12.27,
+  "chroma_dist": 0.122
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 21.537,
+  "mel_shape_dist_db": 11.17,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 21.546,
+  "mel_shape_dist_db": 9.63,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 21.568,
+  "mel_shape_dist_db": 15.6,
+  "chroma_dist": 0.482
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 21.576,
+  "mel_shape_dist_db": 13.91,
+  "chroma_dist": 0.366
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/light-hit",
+  "mfcc_dist": 21.585,
+  "mel_shape_dist_db": 11.39,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 21.608,
+  "mel_shape_dist_db": 13.51,
+  "chroma_dist": 0.171
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 21.608,
+  "mel_shape_dist_db": 13.51,
+  "chroma_dist": 0.171
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/void-hit",
+  "mfcc_dist": 21.612,
+  "mel_shape_dist_db": 10.8,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 21.613,
+  "mel_shape_dist_db": 11.11,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 21.655,
+  "mel_shape_dist_db": 11.85,
+  "chroma_dist": 0.127
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 21.674,
+  "mel_shape_dist_db": 12.29,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 21.689,
+  "mel_shape_dist_db": 13.09,
+  "chroma_dist": 0.237
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 21.705,
+  "mel_shape_dist_db": 11.87,
+  "chroma_dist": 0.105
+ },
+ {
+  "a": "ui/reveal-blaze",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 21.729,
+  "mel_shape_dist_db": 11.62,
+  "chroma_dist": 0.359
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/light-hit",
+  "mfcc_dist": 21.777,
+  "mel_shape_dist_db": 12.15,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 21.792,
+  "mel_shape_dist_db": 11.04,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 21.854,
+  "mel_shape_dist_db": 11.49,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 21.86,
+  "mel_shape_dist_db": 11.97,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "ui/reveal-spark",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 21.872,
+  "mel_shape_dist_db": 14.5,
+  "chroma_dist": 0.515
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 21.88,
+  "mel_shape_dist_db": 11.59,
+  "chroma_dist": 0.106
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/void-cast",
+  "mfcc_dist": 21.888,
+  "mel_shape_dist_db": 11.15,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 21.903,
+  "mel_shape_dist_db": 11.63,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 21.911,
+  "mel_shape_dist_db": 11.15,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 21.913,
+  "mel_shape_dist_db": 13.31,
+  "chroma_dist": 0.231
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 21.928,
+  "mel_shape_dist_db": 10.96,
+  "chroma_dist": 0.191
+ },
+ {
+  "a": "ults/crescent-ultimate/chant-bed",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 21.932,
+  "mel_shape_dist_db": 12.49,
+  "chroma_dist": 0.281
+ },
+ {
+  "a": "ui/reveal-eclipse",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 22.007,
+  "mel_shape_dist_db": 11.15,
+  "chroma_dist": 0.072
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 22.023,
+  "mel_shape_dist_db": 13.6,
+  "chroma_dist": 0.324
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 22.084,
+  "mel_shape_dist_db": 11.77,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 22.136,
+  "mel_shape_dist_db": 11.11,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 22.167,
+  "mel_shape_dist_db": 11.55,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 22.185,
+  "mel_shape_dist_db": 10.41,
+  "chroma_dist": 0.107
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 22.189,
+  "mel_shape_dist_db": 15.29,
+  "chroma_dist": 0.357
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 22.244,
+  "mel_shape_dist_db": 17.9,
+  "chroma_dist": 0.528
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 22.244,
+  "mel_shape_dist_db": 10.99,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 22.257,
+  "mel_shape_dist_db": 11.77,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/void-hit",
+  "mfcc_dist": 22.269,
+  "mel_shape_dist_db": 12.28,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 22.348,
+  "mel_shape_dist_db": 11.36,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 22.358,
+  "mel_shape_dist_db": 10.72,
+  "chroma_dist": 0.061
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 22.364,
+  "mel_shape_dist_db": 12.42,
+  "chroma_dist": 0.096
+ },
+ {
+  "a": "ui/reveal-nova",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 22.364,
+  "mel_shape_dist_db": 11.23,
+  "chroma_dist": 0.193
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 22.398,
+  "mel_shape_dist_db": 10.48,
+  "chroma_dist": 0.03
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 22.405,
+  "mel_shape_dist_db": 11.35,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 22.411,
+  "mel_shape_dist_db": 13.29,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 22.411,
+  "mel_shape_dist_db": 13.29,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "magic/void-rift",
+  "mfcc_dist": 22.445,
+  "mel_shape_dist_db": 12.02,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 22.452,
+  "mel_shape_dist_db": 11.72,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 22.455,
+  "mel_shape_dist_db": 15.5,
+  "chroma_dist": 0.51
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 22.467,
+  "mel_shape_dist_db": 11.6,
+  "chroma_dist": 0.114
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 22.475,
+  "mel_shape_dist_db": 11.31,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 22.508,
+  "mel_shape_dist_db": 13.5,
+  "chroma_dist": 0.363
+ },
+ {
+  "a": "ui/reveal-spark",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 22.509,
+  "mel_shape_dist_db": 15.62,
+  "chroma_dist": 0.471
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 22.522,
+  "mel_shape_dist_db": 9.19,
+  "chroma_dist": 0.087
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "magic/void-rift",
+  "mfcc_dist": 22.594,
+  "mel_shape_dist_db": 12.28,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 22.607,
+  "mel_shape_dist_db": 15.46,
+  "chroma_dist": 0.4
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 22.614,
+  "mel_shape_dist_db": 11.87,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/light-cast",
+  "mfcc_dist": 22.627,
+  "mel_shape_dist_db": 11.09,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 22.63,
+  "mel_shape_dist_db": 12.75,
+  "chroma_dist": 0.063
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 22.63,
+  "mel_shape_dist_db": 12.75,
+  "chroma_dist": 0.063
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 22.659,
+  "mel_shape_dist_db": 12.53,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 22.66,
+  "mel_shape_dist_db": 11.86,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 22.71,
+  "mel_shape_dist_db": 14.25,
+  "chroma_dist": 0.036
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 22.71,
+  "mel_shape_dist_db": 14.25,
+  "chroma_dist": 0.036
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 22.715,
+  "mel_shape_dist_db": 13.85,
+  "chroma_dist": 0.419
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 22.756,
+  "mel_shape_dist_db": 16.58,
+  "chroma_dist": 0.488
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 22.784,
+  "mel_shape_dist_db": 14.27,
+  "chroma_dist": 0.378
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 22.813,
+  "mel_shape_dist_db": 11.16,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 22.813,
+  "mel_shape_dist_db": 12.83,
+  "chroma_dist": 0.108
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 22.818,
+  "mel_shape_dist_db": 14.61,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 22.818,
+  "mel_shape_dist_db": 14.61,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 22.837,
+  "mel_shape_dist_db": 11.86,
+  "chroma_dist": 0.109
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 22.845,
+  "mel_shape_dist_db": 11.08,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 22.881,
+  "mel_shape_dist_db": 11.67,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 22.886,
+  "mel_shape_dist_db": 15.81,
+  "chroma_dist": 0.417
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 22.898,
+  "mel_shape_dist_db": 11.59,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 22.924,
+  "mel_shape_dist_db": 11.09,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 22.931,
+  "mel_shape_dist_db": 12.16,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 22.992,
+  "mel_shape_dist_db": 9.14,
+  "chroma_dist": 0.076
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 23.005,
+  "mel_shape_dist_db": 13.78,
+  "chroma_dist": 0.367
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 23.016,
+  "mel_shape_dist_db": 15.46,
+  "chroma_dist": 0.219
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 23.033,
+  "mel_shape_dist_db": 11.91,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 23.041,
+  "mel_shape_dist_db": 10.57,
+  "chroma_dist": 0.217
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 23.056,
+  "mel_shape_dist_db": 14.44,
+  "chroma_dist": 0.092
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 23.06,
+  "mel_shape_dist_db": 14.31,
+  "chroma_dist": 0.037
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 23.06,
+  "mel_shape_dist_db": 14.31,
+  "chroma_dist": 0.037
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 23.084,
+  "mel_shape_dist_db": 14.43,
+  "chroma_dist": 0.057
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 23.147,
+  "mel_shape_dist_db": 15.37,
+  "chroma_dist": 0.493
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/void-rift",
+  "mfcc_dist": 23.191,
+  "mel_shape_dist_db": 12.3,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "slashes/heavy-crescent-slash",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 23.194,
+  "mel_shape_dist_db": 15.24,
+  "chroma_dist": 0.463
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "beams/beam-sustain",
+  "mfcc_dist": 23.244,
+  "mel_shape_dist_db": 12.6,
+  "chroma_dist": 0.039
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 23.244,
+  "mel_shape_dist_db": 12.6,
+  "chroma_dist": 0.039
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 23.27,
+  "mel_shape_dist_db": 11.85,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 23.285,
+  "mel_shape_dist_db": 12.84,
+  "chroma_dist": 0.109
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 23.307,
+  "mel_shape_dist_db": 12.47,
+  "chroma_dist": 0.067
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 23.312,
+  "mel_shape_dist_db": 12.06,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 23.328,
+  "mel_shape_dist_db": 13.57,
+  "chroma_dist": 0.192
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 23.362,
+  "mel_shape_dist_db": 15.76,
+  "chroma_dist": 0.513
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "beams/radiant-beam",
+  "mfcc_dist": 23.367,
+  "mel_shape_dist_db": 12.67,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 23.367,
+  "mel_shape_dist_db": 12.67,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 23.374,
+  "mel_shape_dist_db": 11.72,
+  "chroma_dist": 0.079
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 23.41,
+  "mel_shape_dist_db": 13.16,
+  "chroma_dist": 0.027
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 23.412,
+  "mel_shape_dist_db": 13.19,
+  "chroma_dist": 0.099
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/void-hit",
+  "mfcc_dist": 23.427,
+  "mel_shape_dist_db": 12.39,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 23.432,
+  "mel_shape_dist_db": 12.77,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 23.511,
+  "mel_shape_dist_db": 12.68,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 23.546,
+  "mel_shape_dist_db": 11.63,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 23.558,
+  "mel_shape_dist_db": 16.99,
+  "chroma_dist": 0.481
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/light-cast",
+  "mfcc_dist": 23.578,
+  "mel_shape_dist_db": 11.15,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 23.589,
+  "mel_shape_dist_db": 11.41,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 23.596,
+  "mel_shape_dist_db": 10.77,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "magic/light-hit",
+  "mfcc_dist": 23.607,
+  "mel_shape_dist_db": 13.47,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 23.66,
+  "mel_shape_dist_db": 12.15,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "magic/void-hit",
+  "mfcc_dist": 23.667,
+  "mel_shape_dist_db": 13.52,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 23.689,
+  "mel_shape_dist_db": 13.94,
+  "chroma_dist": 0.445
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 23.717,
+  "mel_shape_dist_db": 12.56,
+  "chroma_dist": 0.117
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 23.731,
+  "mel_shape_dist_db": 16.06,
+  "chroma_dist": 0.21
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "beams/radiant-beam",
+  "mfcc_dist": 23.745,
+  "mel_shape_dist_db": 11.97,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 23.761,
+  "mel_shape_dist_db": 11.59,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "ui/reveal-spark",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 23.912,
+  "mel_shape_dist_db": 15.04,
+  "chroma_dist": 0.175
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 23.913,
+  "mel_shape_dist_db": 12.52,
+  "chroma_dist": 0.138
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 23.947,
+  "mel_shape_dist_db": 13.76,
+  "chroma_dist": 0.045
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 23.947,
+  "mel_shape_dist_db": 15.05,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 23.947,
+  "mel_shape_dist_db": 13.76,
+  "chroma_dist": 0.045
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 23.947,
+  "mel_shape_dist_db": 15.05,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "ui/reveal-spark",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 23.954,
+  "mel_shape_dist_db": 14.05,
+  "chroma_dist": 0.524
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/void-cast",
+  "mfcc_dist": 24.024,
+  "mel_shape_dist_db": 12.26,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/void-cast",
+  "mfcc_dist": 24.024,
+  "mel_shape_dist_db": 12.26,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 24.073,
+  "mel_shape_dist_db": 11.95,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 24.076,
+  "mel_shape_dist_db": 11.74,
+  "chroma_dist": 0.22
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 24.087,
+  "mel_shape_dist_db": 16.98,
+  "chroma_dist": 0.481
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 24.116,
+  "mel_shape_dist_db": 15.46,
+  "chroma_dist": 0.407
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 24.231,
+  "mel_shape_dist_db": 13.04,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 24.255,
+  "mel_shape_dist_db": 13.08,
+  "chroma_dist": 0.122
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 24.27,
+  "mel_shape_dist_db": 14.58,
+  "chroma_dist": 0.076
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 24.275,
+  "mel_shape_dist_db": 12.6,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 24.275,
+  "mel_shape_dist_db": 12.6,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 24.314,
+  "mel_shape_dist_db": 13.52,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 24.363,
+  "mel_shape_dist_db": 14.8,
+  "chroma_dist": 0.075
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/light-cast",
+  "mfcc_dist": 24.371,
+  "mel_shape_dist_db": 12.02,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 24.417,
+  "mel_shape_dist_db": 11.19,
+  "chroma_dist": 0.084
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/light-hit",
+  "mfcc_dist": 24.435,
+  "mel_shape_dist_db": 12.74,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 24.454,
+  "mel_shape_dist_db": 16.16,
+  "chroma_dist": 0.49
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "magic/void-hit",
+  "mfcc_dist": 24.485,
+  "mel_shape_dist_db": 13.74,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 24.531,
+  "mel_shape_dist_db": 12.61,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 24.552,
+  "mel_shape_dist_db": 17.02,
+  "chroma_dist": 0.362
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 24.583,
+  "mel_shape_dist_db": 11.99,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 24.586,
+  "mel_shape_dist_db": 16.89,
+  "chroma_dist": 0.333
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 24.593,
+  "mel_shape_dist_db": 13.31,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 24.635,
+  "mel_shape_dist_db": 12.52,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/void-hit",
+  "mfcc_dist": 24.636,
+  "mel_shape_dist_db": 13.24,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 24.65,
+  "mel_shape_dist_db": 13.09,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 24.65,
+  "mel_shape_dist_db": 13.09,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 24.66,
+  "mel_shape_dist_db": 16.8,
+  "chroma_dist": 0.504
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 24.667,
+  "mel_shape_dist_db": 16.63,
+  "chroma_dist": 0.617
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/void-cast",
+  "mfcc_dist": 24.684,
+  "mel_shape_dist_db": 12.81,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "beams/beam-sustain",
+  "mfcc_dist": 24.69,
+  "mel_shape_dist_db": 12.66,
+  "chroma_dist": 0.049
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 24.69,
+  "mel_shape_dist_db": 12.66,
+  "chroma_dist": 0.049
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 24.714,
+  "mel_shape_dist_db": 12.67,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "auras/aura-void",
+  "mfcc_dist": 24.727,
+  "mel_shape_dist_db": 11.9,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 24.73,
+  "mel_shape_dist_db": 11.63,
+  "chroma_dist": 0.084
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/void-rift",
+  "mfcc_dist": 24.749,
+  "mel_shape_dist_db": 12.45,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 24.758,
+  "mel_shape_dist_db": 16.07,
+  "chroma_dist": 0.184
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/void-cast",
+  "mfcc_dist": 24.787,
+  "mel_shape_dist_db": 13.09,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 24.817,
+  "mel_shape_dist_db": 10.77,
+  "chroma_dist": 0.026
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 24.823,
+  "mel_shape_dist_db": 14.48,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 24.831,
+  "mel_shape_dist_db": 16.69,
+  "chroma_dist": 0.477
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 24.85,
+  "mel_shape_dist_db": 12.77,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/light-hit",
+  "mfcc_dist": 24.852,
+  "mel_shape_dist_db": 16.38,
+  "chroma_dist": 0.03
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/light-hit",
+  "mfcc_dist": 24.852,
+  "mel_shape_dist_db": 16.38,
+  "chroma_dist": 0.03
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 24.895,
+  "mel_shape_dist_db": 12.8,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 24.924,
+  "mel_shape_dist_db": 15.0,
+  "chroma_dist": 0.045
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 24.924,
+  "mel_shape_dist_db": 15.0,
+  "chroma_dist": 0.045
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/light-hit",
+  "mfcc_dist": 24.927,
+  "mel_shape_dist_db": 13.26,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 24.931,
+  "mel_shape_dist_db": 13.45,
+  "chroma_dist": 0.047
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 24.96,
+  "mel_shape_dist_db": 16.07,
+  "chroma_dist": 0.177
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 24.969,
+  "mel_shape_dist_db": 13.48,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 24.973,
+  "mel_shape_dist_db": 13.34,
+  "chroma_dist": 0.12
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 25.001,
+  "mel_shape_dist_db": 13.0,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 25.002,
+  "mel_shape_dist_db": 15.83,
+  "chroma_dist": 0.074
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/void-hit",
+  "mfcc_dist": 25.012,
+  "mel_shape_dist_db": 13.62,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 25.055,
+  "mel_shape_dist_db": 13.43,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 25.066,
+  "mel_shape_dist_db": 13.59,
+  "chroma_dist": 0.12
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 25.072,
+  "mel_shape_dist_db": 16.28,
+  "chroma_dist": 0.154
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 25.079,
+  "mel_shape_dist_db": 12.53,
+  "chroma_dist": 0.121
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 25.079,
+  "mel_shape_dist_db": 12.53,
+  "chroma_dist": 0.121
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 25.086,
+  "mel_shape_dist_db": 12.29,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "magic/void-cast",
+  "mfcc_dist": 25.086,
+  "mel_shape_dist_db": 13.39,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 25.091,
+  "mel_shape_dist_db": 13.72,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 25.155,
+  "mel_shape_dist_db": 14.07,
+  "chroma_dist": 0.047
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/light-hit",
+  "mfcc_dist": 25.155,
+  "mel_shape_dist_db": 13.84,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/light-cast",
+  "mfcc_dist": 25.171,
+  "mel_shape_dist_db": 13.47,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 25.213,
+  "mel_shape_dist_db": 11.95,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 25.218,
+  "mel_shape_dist_db": 11.71,
+  "chroma_dist": 0.038
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 25.223,
+  "mel_shape_dist_db": 15.61,
+  "chroma_dist": 0.379
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 25.34,
+  "mel_shape_dist_db": 17.72,
+  "chroma_dist": 0.068
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 25.371,
+  "mel_shape_dist_db": 17.17,
+  "chroma_dist": 0.364
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 25.392,
+  "mel_shape_dist_db": 13.08,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "magic/void-hit",
+  "mfcc_dist": 25.394,
+  "mel_shape_dist_db": 13.99,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 25.399,
+  "mel_shape_dist_db": 13.69,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 25.437,
+  "mel_shape_dist_db": 13.22,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 25.462,
+  "mel_shape_dist_db": 13.22,
+  "chroma_dist": 0.328
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 25.469,
+  "mel_shape_dist_db": 14.87,
+  "chroma_dist": 0.077
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 25.472,
+  "mel_shape_dist_db": 14.74,
+  "chroma_dist": 0.368
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 25.477,
+  "mel_shape_dist_db": 12.18,
+  "chroma_dist": 0.146
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 25.527,
+  "mel_shape_dist_db": 13.19,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "magic/void-cast",
+  "mfcc_dist": 25.571,
+  "mel_shape_dist_db": 13.54,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 25.578,
+  "mel_shape_dist_db": 13.16,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 25.592,
+  "mel_shape_dist_db": 13.96,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 25.667,
+  "mel_shape_dist_db": 14.74,
+  "chroma_dist": 0.073
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 25.743,
+  "mel_shape_dist_db": 17.06,
+  "chroma_dist": 0.177
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 25.763,
+  "mel_shape_dist_db": 13.38,
+  "chroma_dist": 0.094
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 25.773,
+  "mel_shape_dist_db": 16.09,
+  "chroma_dist": 0.037
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 25.773,
+  "mel_shape_dist_db": 16.09,
+  "chroma_dist": 0.037
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 25.776,
+  "mel_shape_dist_db": 13.91,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 25.776,
+  "mel_shape_dist_db": 13.91,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 25.797,
+  "mel_shape_dist_db": 12.25,
+  "chroma_dist": 0.136
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 25.804,
+  "mel_shape_dist_db": 12.49,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 25.865,
+  "mel_shape_dist_db": 17.92,
+  "chroma_dist": 0.355
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 25.878,
+  "mel_shape_dist_db": 14.09,
+  "chroma_dist": 0.098
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 25.912,
+  "mel_shape_dist_db": 16.51,
+  "chroma_dist": 0.49
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 25.923,
+  "mel_shape_dist_db": 17.14,
+  "chroma_dist": 0.422
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "magic/void-rift",
+  "mfcc_dist": 25.95,
+  "mel_shape_dist_db": 14.64,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 25.958,
+  "mel_shape_dist_db": 14.26,
+  "chroma_dist": 0.115
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "magic/void-hit",
+  "mfcc_dist": 25.961,
+  "mel_shape_dist_db": 14.6,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 25.985,
+  "mel_shape_dist_db": 17.19,
+  "chroma_dist": 0.18
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/light-hit",
+  "mfcc_dist": 25.993,
+  "mel_shape_dist_db": 14.2,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 25.999,
+  "mel_shape_dist_db": 16.82,
+  "chroma_dist": 0.484
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 26.098,
+  "mel_shape_dist_db": 14.24,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 26.098,
+  "mel_shape_dist_db": 14.24,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 26.119,
+  "mel_shape_dist_db": 13.42,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 26.177,
+  "mel_shape_dist_db": 13.1,
+  "chroma_dist": 0.154
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 26.23,
+  "mel_shape_dist_db": 13.56,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 26.278,
+  "mel_shape_dist_db": 14.05,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 26.291,
+  "mel_shape_dist_db": 12.57,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/void-cast",
+  "mfcc_dist": 26.351,
+  "mel_shape_dist_db": 14.05,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "beams/beam-charge",
+  "mfcc_dist": 26.364,
+  "mel_shape_dist_db": 13.47,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 26.365,
+  "mel_shape_dist_db": 14.37,
+  "chroma_dist": 0.151
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 26.389,
+  "mel_shape_dist_db": 13.45,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "magic/void-hit",
+  "mfcc_dist": 26.408,
+  "mel_shape_dist_db": 14.9,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 26.5,
+  "mel_shape_dist_db": 14.49,
+  "chroma_dist": 0.205
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 26.5,
+  "mel_shape_dist_db": 14.49,
+  "chroma_dist": 0.205
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 26.501,
+  "mel_shape_dist_db": 12.84,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 26.517,
+  "mel_shape_dist_db": 16.61,
+  "chroma_dist": 0.487
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 26.526,
+  "mel_shape_dist_db": 11.88,
+  "chroma_dist": 0.073
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 26.556,
+  "mel_shape_dist_db": 19.35,
+  "chroma_dist": 0.494
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "auras/aura-void",
+  "mfcc_dist": 26.625,
+  "mel_shape_dist_db": 14.03,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 26.633,
+  "mel_shape_dist_db": 15.07,
+  "chroma_dist": 0.572
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 26.638,
+  "mel_shape_dist_db": 14.76,
+  "chroma_dist": 0.099
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "magic/void-cast",
+  "mfcc_dist": 26.643,
+  "mel_shape_dist_db": 14.06,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "magic/void-cast",
+  "mfcc_dist": 26.66,
+  "mel_shape_dist_db": 12.8,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 26.69,
+  "mel_shape_dist_db": 14.12,
+  "chroma_dist": 0.136
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 26.755,
+  "mel_shape_dist_db": 11.85,
+  "chroma_dist": 0.08
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 26.756,
+  "mel_shape_dist_db": 10.05,
+  "chroma_dist": 0.095
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 26.757,
+  "mel_shape_dist_db": 14.0,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 26.761,
+  "mel_shape_dist_db": 14.41,
+  "chroma_dist": 0.087
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 26.773,
+  "mel_shape_dist_db": 13.09,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/light-cast",
+  "mfcc_dist": 26.796,
+  "mel_shape_dist_db": 14.99,
+  "chroma_dist": 0.033
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 26.821,
+  "mel_shape_dist_db": 14.42,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 26.871,
+  "mel_shape_dist_db": 14.29,
+  "chroma_dist": 0.033
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 26.871,
+  "mel_shape_dist_db": 14.29,
+  "chroma_dist": 0.033
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 26.88,
+  "mel_shape_dist_db": 12.72,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 26.939,
+  "mel_shape_dist_db": 14.51,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 26.939,
+  "mel_shape_dist_db": 14.51,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 26.959,
+  "mel_shape_dist_db": 15.09,
+  "chroma_dist": 0.212
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/void-rift",
+  "mfcc_dist": 26.965,
+  "mel_shape_dist_db": 13.63,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 27.003,
+  "mel_shape_dist_db": 13.53,
+  "chroma_dist": 0.224
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 27.03,
+  "mel_shape_dist_db": 13.92,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 27.033,
+  "mel_shape_dist_db": 19.62,
+  "chroma_dist": 0.445
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 27.191,
+  "mel_shape_dist_db": 14.8,
+  "chroma_dist": 0.178
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 27.191,
+  "mel_shape_dist_db": 14.8,
+  "chroma_dist": 0.178
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 27.194,
+  "mel_shape_dist_db": 18.91,
+  "chroma_dist": 0.626
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "magic/void-cast",
+  "mfcc_dist": 27.199,
+  "mel_shape_dist_db": 14.45,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 27.226,
+  "mel_shape_dist_db": 16.9,
+  "chroma_dist": 0.204
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 27.27,
+  "mel_shape_dist_db": 12.89,
+  "chroma_dist": 0.216
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 27.318,
+  "mel_shape_dist_db": 12.57,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 27.342,
+  "mel_shape_dist_db": 12.9,
+  "chroma_dist": 0.069
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 27.342,
+  "mel_shape_dist_db": 12.9,
+  "chroma_dist": 0.069
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 27.496,
+  "mel_shape_dist_db": 14.84,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 27.509,
+  "mel_shape_dist_db": 14.86,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 27.509,
+  "mel_shape_dist_db": 14.86,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 27.518,
+  "mel_shape_dist_db": 13.03,
+  "chroma_dist": 0.074
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 27.542,
+  "mel_shape_dist_db": 15.08,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 27.542,
+  "mel_shape_dist_db": 15.08,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "auras/aura-flame",
+  "mfcc_dist": 27.61,
+  "mel_shape_dist_db": 14.56,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 27.653,
+  "mel_shape_dist_db": 14.57,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 27.658,
+  "mel_shape_dist_db": 16.37,
+  "chroma_dist": 0.042
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 27.658,
+  "mel_shape_dist_db": 16.37,
+  "chroma_dist": 0.042
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 27.807,
+  "mel_shape_dist_db": 16.76,
+  "chroma_dist": 0.179
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 27.852,
+  "mel_shape_dist_db": 12.74,
+  "chroma_dist": 0.076
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 27.919,
+  "mel_shape_dist_db": 15.24,
+  "chroma_dist": 0.4
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 28.013,
+  "mel_shape_dist_db": 13.22,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/void-cast",
+  "mfcc_dist": 28.025,
+  "mel_shape_dist_db": 14.88,
+  "chroma_dist": 0.03
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 28.037,
+  "mel_shape_dist_db": 15.05,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 28.039,
+  "mel_shape_dist_db": 18.81,
+  "chroma_dist": 0.333
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "beams/beam-end",
+  "mfcc_dist": 28.04,
+  "mel_shape_dist_db": 14.31,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 28.045,
+  "mel_shape_dist_db": 13.99,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 28.055,
+  "mel_shape_dist_db": 14.22,
+  "chroma_dist": 0.05
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 28.082,
+  "mel_shape_dist_db": 14.5,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 28.161,
+  "mel_shape_dist_db": 13.76,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 28.19,
+  "mel_shape_dist_db": 13.74,
+  "chroma_dist": 0.071
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 28.214,
+  "mel_shape_dist_db": 14.84,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 28.313,
+  "mel_shape_dist_db": 17.7,
+  "chroma_dist": 0.447
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 28.336,
+  "mel_shape_dist_db": 13.53,
+  "chroma_dist": 0.111
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/void-hit",
+  "mfcc_dist": 28.357,
+  "mel_shape_dist_db": 15.49,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/void-hit",
+  "mfcc_dist": 28.357,
+  "mel_shape_dist_db": 15.49,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 28.391,
+  "mel_shape_dist_db": 15.49,
+  "chroma_dist": 0.14
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 28.394,
+  "mel_shape_dist_db": 14.4,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 28.431,
+  "mel_shape_dist_db": 14.92,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 28.433,
+  "mel_shape_dist_db": 13.99,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 28.456,
+  "mel_shape_dist_db": 13.8,
+  "chroma_dist": 0.235
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 28.47,
+  "mel_shape_dist_db": 15.67,
+  "chroma_dist": 0.099
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 28.473,
+  "mel_shape_dist_db": 13.45,
+  "chroma_dist": 0.042
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 28.497,
+  "mel_shape_dist_db": 17.61,
+  "chroma_dist": 0.481
+ },
+ {
+  "a": "ui/reveal-nova",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 28.507,
+  "mel_shape_dist_db": 16.73,
+  "chroma_dist": 0.195
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/light-hit",
+  "mfcc_dist": 28.516,
+  "mel_shape_dist_db": 16.03,
+  "chroma_dist": 0.0
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "auras/battle-aura-gold",
+  "mfcc_dist": 28.52,
+  "mel_shape_dist_db": 15.28,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 28.529,
+  "mel_shape_dist_db": 18.99,
+  "chroma_dist": 0.347
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 28.529,
+  "mel_shape_dist_db": 19.34,
+  "chroma_dist": 0.413
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 28.632,
+  "mel_shape_dist_db": 14.77,
+  "chroma_dist": 0.039
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 28.89,
+  "mel_shape_dist_db": 15.4,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "ui/summon-portal",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 28.919,
+  "mel_shape_dist_db": 13.83,
+  "chroma_dist": 0.041
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/light-cast",
+  "mfcc_dist": 28.947,
+  "mel_shape_dist_db": 13.86,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 28.993,
+  "mel_shape_dist_db": 14.79,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 29.037,
+  "mel_shape_dist_db": 15.85,
+  "chroma_dist": 0.291
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 29.037,
+  "mel_shape_dist_db": 15.85,
+  "chroma_dist": 0.291
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 29.099,
+  "mel_shape_dist_db": 16.81,
+  "chroma_dist": 0.076
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 29.124,
+  "mel_shape_dist_db": 14.13,
+  "chroma_dist": 0.02
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 29.16,
+  "mel_shape_dist_db": 16.01,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "magic/void-rift",
+  "mfcc_dist": 29.189,
+  "mel_shape_dist_db": 15.02,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 29.269,
+  "mel_shape_dist_db": 15.08,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 29.27,
+  "mel_shape_dist_db": 15.86,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 29.291,
+  "mel_shape_dist_db": 15.84,
+  "chroma_dist": 0.504
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 29.322,
+  "mel_shape_dist_db": 15.93,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 29.325,
+  "mel_shape_dist_db": 15.47,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/void-rift",
+  "mfcc_dist": 29.379,
+  "mel_shape_dist_db": 15.23,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 29.414,
+  "mel_shape_dist_db": 12.25,
+  "chroma_dist": 0.079
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/light-cast",
+  "mfcc_dist": 29.458,
+  "mel_shape_dist_db": 14.09,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/light-cast",
+  "mfcc_dist": 29.506,
+  "mel_shape_dist_db": 14.17,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 29.515,
+  "mel_shape_dist_db": 15.11,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "magic/void-hit",
+  "mfcc_dist": 29.563,
+  "mel_shape_dist_db": 14.81,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 29.695,
+  "mel_shape_dist_db": 15.88,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 29.695,
+  "mel_shape_dist_db": 15.88,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 29.729,
+  "mel_shape_dist_db": 20.25,
+  "chroma_dist": 0.357
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 29.746,
+  "mel_shape_dist_db": 14.43,
+  "chroma_dist": 0.025
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 29.864,
+  "mel_shape_dist_db": 18.22,
+  "chroma_dist": 0.587
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/void-rift",
+  "mfcc_dist": 29.938,
+  "mel_shape_dist_db": 16.44,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/void-rift",
+  "mfcc_dist": 29.938,
+  "mel_shape_dist_db": 16.44,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 29.946,
+  "mel_shape_dist_db": 14.61,
+  "chroma_dist": 0.071
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/light-cast",
+  "mfcc_dist": 29.951,
+  "mel_shape_dist_db": 14.15,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 29.959,
+  "mel_shape_dist_db": 14.4,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 29.964,
+  "mel_shape_dist_db": 15.59,
+  "chroma_dist": 0.114
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 30.056,
+  "mel_shape_dist_db": 14.46,
+  "chroma_dist": 0.04
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 30.056,
+  "mel_shape_dist_db": 14.46,
+  "chroma_dist": 0.04
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 30.093,
+  "mel_shape_dist_db": 16.01,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 30.095,
+  "mel_shape_dist_db": 16.69,
+  "chroma_dist": 0.099
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/light-cast",
+  "mfcc_dist": 30.171,
+  "mel_shape_dist_db": 15.27,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/light-cast",
+  "mfcc_dist": 30.171,
+  "mel_shape_dist_db": 15.27,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 30.177,
+  "mel_shape_dist_db": 16.29,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 30.221,
+  "mel_shape_dist_db": 15.97,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 30.248,
+  "mel_shape_dist_db": 15.32,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 30.311,
+  "mel_shape_dist_db": 14.12,
+  "chroma_dist": 0.082
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 30.311,
+  "mel_shape_dist_db": 15.95,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "projectiles/arrow-release",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 30.325,
+  "mel_shape_dist_db": 14.79,
+  "chroma_dist": 0.103
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "auras/aura-void",
+  "mfcc_dist": 30.346,
+  "mel_shape_dist_db": 16.27,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 30.359,
+  "mel_shape_dist_db": 16.08,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 30.377,
+  "mel_shape_dist_db": 16.42,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "ui/reveal-spark",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 30.403,
+  "mel_shape_dist_db": 20.23,
+  "chroma_dist": 0.545
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/void-rift",
+  "mfcc_dist": 30.404,
+  "mel_shape_dist_db": 16.02,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "magic/void-hit",
+  "mfcc_dist": 30.427,
+  "mel_shape_dist_db": 17.4,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 30.429,
+  "mel_shape_dist_db": 20.52,
+  "chroma_dist": 0.371
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 30.434,
+  "mel_shape_dist_db": 17.16,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "magic/void-rift",
+  "mfcc_dist": 30.473,
+  "mel_shape_dist_db": 14.7,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 30.521,
+  "mel_shape_dist_db": 15.26,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "ui/reveal-spark",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 30.621,
+  "mel_shape_dist_db": 17.39,
+  "chroma_dist": 0.484
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 30.695,
+  "mel_shape_dist_db": 17.35,
+  "chroma_dist": 0.131
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 30.753,
+  "mel_shape_dist_db": 18.09,
+  "chroma_dist": 0.084
+ },
+ {
+  "a": "ults/crescent-ultimate/aftermath",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 30.76,
+  "mel_shape_dist_db": 16.4,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 30.773,
+  "mel_shape_dist_db": 15.96,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 30.777,
+  "mel_shape_dist_db": 16.69,
+  "chroma_dist": 0.041
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 30.816,
+  "mel_shape_dist_db": 17.45,
+  "chroma_dist": 0.255
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 30.88,
+  "mel_shape_dist_db": 16.82,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 30.884,
+  "mel_shape_dist_db": 16.83,
+  "chroma_dist": 0.112
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "auras/aura-flame",
+  "mfcc_dist": 31.024,
+  "mel_shape_dist_db": 15.97,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 31.128,
+  "mel_shape_dist_db": 15.36,
+  "chroma_dist": 0.024
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 31.148,
+  "mel_shape_dist_db": 16.36,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 31.177,
+  "mel_shape_dist_db": 15.52,
+  "chroma_dist": 0.298
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 31.358,
+  "mel_shape_dist_db": 17.45,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 31.394,
+  "mel_shape_dist_db": 20.4,
+  "chroma_dist": 0.528
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 31.461,
+  "mel_shape_dist_db": 17.93,
+  "chroma_dist": 0.022
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "magic/void-cast",
+  "mfcc_dist": 31.469,
+  "mel_shape_dist_db": 16.19,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 31.524,
+  "mel_shape_dist_db": 19.81,
+  "chroma_dist": 0.341
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 31.533,
+  "mel_shape_dist_db": 22.32,
+  "chroma_dist": 0.441
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 31.596,
+  "mel_shape_dist_db": 20.39,
+  "chroma_dist": 0.196
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 31.616,
+  "mel_shape_dist_db": 16.94,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "beams/radiant-beam",
+  "mfcc_dist": 31.678,
+  "mel_shape_dist_db": 16.25,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 31.69,
+  "mel_shape_dist_db": 17.4,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "magic/void-hit",
+  "mfcc_dist": 31.745,
+  "mel_shape_dist_db": 17.2,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "beams/beam-sustain",
+  "mfcc_dist": 31.758,
+  "mel_shape_dist_db": 17.5,
+  "chroma_dist": 0.03
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 31.758,
+  "mel_shape_dist_db": 17.5,
+  "chroma_dist": 0.03
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 31.833,
+  "mel_shape_dist_db": 17.02,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 31.836,
+  "mel_shape_dist_db": 15.37,
+  "chroma_dist": 0.027
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 31.858,
+  "mel_shape_dist_db": 16.42,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "magic/void-cast",
+  "mfcc_dist": 31.858,
+  "mel_shape_dist_db": 17.21,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 31.927,
+  "mel_shape_dist_db": 17.81,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 31.944,
+  "mel_shape_dist_db": 17.3,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 31.955,
+  "mel_shape_dist_db": 19.53,
+  "chroma_dist": 0.494
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 32.046,
+  "mel_shape_dist_db": 16.05,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 32.059,
+  "mel_shape_dist_db": 16.65,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "ui/reveal-blaze",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 32.074,
+  "mel_shape_dist_db": 20.12,
+  "chroma_dist": 0.354
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 32.145,
+  "mel_shape_dist_db": 18.62,
+  "chroma_dist": 0.433
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "auras/battle-aura-gold",
+  "mfcc_dist": 32.182,
+  "mel_shape_dist_db": 16.92,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "magic/light-hit",
+  "mfcc_dist": 32.224,
+  "mel_shape_dist_db": 17.14,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 32.234,
+  "mel_shape_dist_db": 15.86,
+  "chroma_dist": 0.037
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 32.234,
+  "mel_shape_dist_db": 18.03,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 32.295,
+  "mel_shape_dist_db": 15.67,
+  "chroma_dist": 0.199
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 32.357,
+  "mel_shape_dist_db": 17.97,
+  "chroma_dist": 0.514
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 32.435,
+  "mel_shape_dist_db": 17.11,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 32.599,
+  "mel_shape_dist_db": 15.58,
+  "chroma_dist": 0.373
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 32.599,
+  "mel_shape_dist_db": 17.37,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 32.614,
+  "mel_shape_dist_db": 16.79,
+  "chroma_dist": 0.391
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 32.658,
+  "mel_shape_dist_db": 17.19,
+  "chroma_dist": 0.075
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 32.658,
+  "mel_shape_dist_db": 17.19,
+  "chroma_dist": 0.075
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 32.712,
+  "mel_shape_dist_db": 15.76,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/light-cast",
+  "mfcc_dist": 32.741,
+  "mel_shape_dist_db": 16.14,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "beams/beam-charge",
+  "mfcc_dist": 32.772,
+  "mel_shape_dist_db": 16.91,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 32.855,
+  "mel_shape_dist_db": 17.29,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 32.899,
+  "mel_shape_dist_db": 17.05,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 32.924,
+  "mel_shape_dist_db": 19.6,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 32.976,
+  "mel_shape_dist_db": 17.68,
+  "chroma_dist": 0.088
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 33.015,
+  "mel_shape_dist_db": 18.09,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 33.06,
+  "mel_shape_dist_db": 17.61,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 33.075,
+  "mel_shape_dist_db": 17.85,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 33.134,
+  "mel_shape_dist_db": 18.26,
+  "chroma_dist": 0.073
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 33.158,
+  "mel_shape_dist_db": 18.05,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 33.18,
+  "mel_shape_dist_db": 17.34,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 33.209,
+  "mel_shape_dist_db": 17.76,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 33.379,
+  "mel_shape_dist_db": 18.3,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 33.389,
+  "mel_shape_dist_db": 17.64,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 33.389,
+  "mel_shape_dist_db": 17.64,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 33.391,
+  "mel_shape_dist_db": 16.15,
+  "chroma_dist": 0.362
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 33.416,
+  "mel_shape_dist_db": 18.27,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 33.465,
+  "mel_shape_dist_db": 18.85,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 33.613,
+  "mel_shape_dist_db": 18.22,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 33.626,
+  "mel_shape_dist_db": 16.52,
+  "chroma_dist": 0.193
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 33.672,
+  "mel_shape_dist_db": 17.99,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "beams/beam-sustain",
+  "mfcc_dist": 33.694,
+  "mel_shape_dist_db": 17.08,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 33.694,
+  "mel_shape_dist_db": 17.08,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/light-hit",
+  "mfcc_dist": 33.729,
+  "mel_shape_dist_db": 17.63,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 33.733,
+  "mel_shape_dist_db": 16.8,
+  "chroma_dist": 0.037
+ },
+ {
+  "a": "slashes/double-x-slash",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 33.751,
+  "mel_shape_dist_db": 18.45,
+  "chroma_dist": 0.12
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/void-cast",
+  "mfcc_dist": 33.777,
+  "mel_shape_dist_db": 16.41,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 33.869,
+  "mel_shape_dist_db": 17.86,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 33.92,
+  "mel_shape_dist_db": 17.64,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "beams/beam-charge",
+  "mfcc_dist": 34.16,
+  "mel_shape_dist_db": 17.83,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 34.239,
+  "mel_shape_dist_db": 17.55,
+  "chroma_dist": 0.066
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 34.299,
+  "mel_shape_dist_db": 18.4,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 34.414,
+  "mel_shape_dist_db": 17.1,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 34.417,
+  "mel_shape_dist_db": 18.66,
+  "chroma_dist": 0.091
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 34.523,
+  "mel_shape_dist_db": 18.83,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 34.96,
+  "mel_shape_dist_db": 20.68,
+  "chroma_dist": 0.177
+ },
+ {
+  "a": "slashes/sword-slash-arc",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 35.15,
+  "mel_shape_dist_db": 19.26,
+  "chroma_dist": 0.093
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "beams/beam-end",
+  "mfcc_dist": 35.23,
+  "mel_shape_dist_db": 18.87,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 35.236,
+  "mel_shape_dist_db": 19.21,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 35.293,
+  "mel_shape_dist_db": 17.68,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 35.325,
+  "mel_shape_dist_db": 18.98,
+  "chroma_dist": 0.157
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 35.457,
+  "mel_shape_dist_db": 17.07,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 35.466,
+  "mel_shape_dist_db": 19.25,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 35.514,
+  "mel_shape_dist_db": 17.21,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 35.519,
+  "mel_shape_dist_db": 17.68,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 35.677,
+  "mel_shape_dist_db": 18.48,
+  "chroma_dist": 0.074
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 35.838,
+  "mel_shape_dist_db": 19.44,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 35.954,
+  "mel_shape_dist_db": 17.5,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 35.981,
+  "mel_shape_dist_db": 15.67,
+  "chroma_dist": 0.086
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 36.029,
+  "mel_shape_dist_db": 23.88,
+  "chroma_dist": 0.369
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/light-cast",
+  "mfcc_dist": 36.048,
+  "mel_shape_dist_db": 18.52,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 36.102,
+  "mel_shape_dist_db": 17.19,
+  "chroma_dist": 0.022
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 36.252,
+  "mel_shape_dist_db": 19.52,
+  "chroma_dist": 0.029
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 36.301,
+  "mel_shape_dist_db": 19.86,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 36.306,
+  "mel_shape_dist_db": 19.2,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/void-hit",
+  "mfcc_dist": 36.339,
+  "mel_shape_dist_db": 18.52,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 36.341,
+  "mel_shape_dist_db": 21.18,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 36.341,
+  "mel_shape_dist_db": 21.18,
+  "chroma_dist": 0.031
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 36.507,
+  "mel_shape_dist_db": 19.01,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "beams/beam-end",
+  "mfcc_dist": 36.669,
+  "mel_shape_dist_db": 19.85,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 36.669,
+  "mel_shape_dist_db": 20.79,
+  "chroma_dist": 0.426
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 36.669,
+  "mel_shape_dist_db": 20.79,
+  "chroma_dist": 0.426
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 36.699,
+  "mel_shape_dist_db": 20.09,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 36.823,
+  "mel_shape_dist_db": 20.1,
+  "chroma_dist": 0.24
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 36.929,
+  "mel_shape_dist_db": 20.1,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "magic/void-rift",
+  "mfcc_dist": 36.944,
+  "mel_shape_dist_db": 18.11,
+  "chroma_dist": 0.02
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 37.164,
+  "mel_shape_dist_db": 19.74,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 37.181,
+  "mel_shape_dist_db": 22.37,
+  "chroma_dist": 0.353
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 37.181,
+  "mel_shape_dist_db": 22.37,
+  "chroma_dist": 0.353
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 37.198,
+  "mel_shape_dist_db": 20.43,
+  "chroma_dist": 0.115
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "auras/aura-flame",
+  "mfcc_dist": 37.365,
+  "mel_shape_dist_db": 20.29,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 37.389,
+  "mel_shape_dist_db": 16.59,
+  "chroma_dist": 0.083
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 37.414,
+  "mel_shape_dist_db": 18.8,
+  "chroma_dist": 0.036
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 37.736,
+  "mel_shape_dist_db": 21.42,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 37.872,
+  "mel_shape_dist_db": 19.97,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 37.94,
+  "mel_shape_dist_db": 17.58,
+  "chroma_dist": 0.027
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 38.205,
+  "mel_shape_dist_db": 20.79,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/void-cast",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 38.237,
+  "mel_shape_dist_db": 17.09,
+  "chroma_dist": 0.027
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 38.251,
+  "mel_shape_dist_db": 21.96,
+  "chroma_dist": 0.125
+ },
+ {
+  "a": "beams/beam-end",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 38.328,
+  "mel_shape_dist_db": 18.13,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 38.561,
+  "mel_shape_dist_db": 20.49,
+  "chroma_dist": 0.109
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/nature-cast",
+  "mfcc_dist": 38.568,
+  "mel_shape_dist_db": 22.12,
+  "chroma_dist": 0.159
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 38.618,
+  "mel_shape_dist_db": 21.08,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 38.683,
+  "mel_shape_dist_db": 18.21,
+  "chroma_dist": 0.084
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 38.701,
+  "mel_shape_dist_db": 20.61,
+  "chroma_dist": 0.036
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "auras/battle-aura-gold",
+  "mfcc_dist": 38.806,
+  "mel_shape_dist_db": 21.22,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "beams/radiant-beam",
+  "mfcc_dist": 39.16,
+  "mel_shape_dist_db": 20.19,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 39.336,
+  "mel_shape_dist_db": 16.31,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 39.386,
+  "mel_shape_dist_db": 20.15,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 39.434,
+  "mel_shape_dist_db": 20.28,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/light-cast",
+  "mfcc_dist": 39.509,
+  "mel_shape_dist_db": 20.71,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 39.519,
+  "mel_shape_dist_db": 20.52,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 39.527,
+  "mel_shape_dist_db": 19.64,
+  "chroma_dist": 0.022
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 39.615,
+  "mel_shape_dist_db": 21.69,
+  "chroma_dist": 0.417
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 39.704,
+  "mel_shape_dist_db": 18.49,
+  "chroma_dist": 0.042
+ },
+ {
+  "a": "projectiles/arrow-hit",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 39.722,
+  "mel_shape_dist_db": 18.98,
+  "chroma_dist": 0.06
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 39.842,
+  "mel_shape_dist_db": 22.18,
+  "chroma_dist": 0.153
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 39.939,
+  "mel_shape_dist_db": 22.53,
+  "chroma_dist": 0.127
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/light-hit",
+  "mfcc_dist": 40.031,
+  "mel_shape_dist_db": 21.48,
+  "chroma_dist": 0.147
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 40.098,
+  "mel_shape_dist_db": 22.66,
+  "chroma_dist": 0.114
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "magic/light-hit",
+  "mfcc_dist": 40.197,
+  "mel_shape_dist_db": 22.1,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 40.274,
+  "mel_shape_dist_db": 23.94,
+  "chroma_dist": 0.343
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 40.412,
+  "mel_shape_dist_db": 19.91,
+  "chroma_dist": 0.144
+ },
+ {
+  "a": "magic/fire-cast",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 40.44,
+  "mel_shape_dist_db": 22.27,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 40.472,
+  "mel_shape_dist_db": 20.54,
+  "chroma_dist": 0.079
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 40.567,
+  "mel_shape_dist_db": 18.88,
+  "chroma_dist": 0.02
+ },
+ {
+  "a": "magic/nature-cast",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 40.594,
+  "mel_shape_dist_db": 20.49,
+  "chroma_dist": 0.023
+ },
+ {
+  "a": "magic/holy-pillar",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 40.624,
+  "mel_shape_dist_db": 20.06,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "beams/radiant-beam",
+  "mfcc_dist": 40.668,
+  "mel_shape_dist_db": 21.12,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "magic/light-cast",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 40.693,
+  "mel_shape_dist_db": 21.51,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 40.832,
+  "mel_shape_dist_db": 22.69,
+  "chroma_dist": 0.13
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "beams/beam-sustain",
+  "mfcc_dist": 40.841,
+  "mel_shape_dist_db": 21.25,
+  "chroma_dist": 0.033
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 40.841,
+  "mel_shape_dist_db": 21.25,
+  "chroma_dist": 0.033
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 40.883,
+  "mel_shape_dist_db": 21.77,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 40.886,
+  "mel_shape_dist_db": 22.17,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/light-cast",
+  "mfcc_dist": 40.906,
+  "mel_shape_dist_db": 21.55,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 41.022,
+  "mel_shape_dist_db": 22.89,
+  "chroma_dist": 0.017
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 41.048,
+  "mel_shape_dist_db": 21.52,
+  "chroma_dist": 0.001
+ },
+ {
+  "a": "beams/beam-sustain",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 41.164,
+  "mel_shape_dist_db": 19.42,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "beams/radiant-beam/sustain-loop",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 41.164,
+  "mel_shape_dist_db": 19.42,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 41.171,
+  "mel_shape_dist_db": 22.91,
+  "chroma_dist": 0.113
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 41.292,
+  "mel_shape_dist_db": 21.66,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 41.334,
+  "mel_shape_dist_db": 22.04,
+  "chroma_dist": 0.455
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/ice-hit",
+  "mfcc_dist": 41.354,
+  "mel_shape_dist_db": 23.77,
+  "chroma_dist": 0.119
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 41.591,
+  "mel_shape_dist_db": 21.79,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 41.763,
+  "mel_shape_dist_db": 20.16,
+  "chroma_dist": 0.072
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 41.986,
+  "mel_shape_dist_db": 22.9,
+  "chroma_dist": 0.019
+ },
+ {
+  "a": "beams/radiant-beam",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 42.268,
+  "mel_shape_dist_db": 19.89,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/light-hit",
+  "mfcc_dist": 42.287,
+  "mel_shape_dist_db": 23.32,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 42.347,
+  "mel_shape_dist_db": 20.83,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 42.348,
+  "mel_shape_dist_db": 23.1,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 42.457,
+  "mel_shape_dist_db": 22.65,
+  "chroma_dist": 0.479
+ },
+ {
+  "a": "abilities/charge-up",
+  "b": "auras/aura-holy",
+  "mfcc_dist": 42.551,
+  "mel_shape_dist_db": 22.84,
+  "chroma_dist": 0.127
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "beams/beam-sustain",
+  "mfcc_dist": 42.614,
+  "mel_shape_dist_db": 22.24,
+  "chroma_dist": 0.036
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 42.614,
+  "mel_shape_dist_db": 22.24,
+  "chroma_dist": 0.036
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 42.615,
+  "mel_shape_dist_db": 22.68,
+  "chroma_dist": 0.024
+ },
+ {
+  "a": "magic/ice-cast",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 42.615,
+  "mel_shape_dist_db": 23.03,
+  "chroma_dist": 0.034
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 42.721,
+  "mel_shape_dist_db": 23.73,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "impacts/critical-hit-flash",
+  "mfcc_dist": 42.81,
+  "mel_shape_dist_db": 23.36,
+  "chroma_dist": 0.12
+ },
+ {
+  "a": "magic/void-hit",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 42.854,
+  "mel_shape_dist_db": 19.99,
+  "chroma_dist": 0.009
+ },
+ {
+  "a": "magic/ice-hit",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 42.895,
+  "mel_shape_dist_db": 21.47,
+  "chroma_dist": 0.015
+ },
+ {
+  "a": "beams/beam-charge",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 42.923,
+  "mel_shape_dist_db": 20.63,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 43.026,
+  "mel_shape_dist_db": 20.88,
+  "chroma_dist": 0.223
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 43.083,
+  "mel_shape_dist_db": 22.9,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 43.16,
+  "mel_shape_dist_db": 22.05,
+  "chroma_dist": 0.033
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/light-cast",
+  "mfcc_dist": 43.234,
+  "mel_shape_dist_db": 24.37,
+  "chroma_dist": 0.15
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ui/reveal-eclipse",
+  "mfcc_dist": 43.243,
+  "mel_shape_dist_db": 23.31,
+  "chroma_dist": 0.21
+ },
+ {
+  "a": "magic/ice-shard-burst",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 43.283,
+  "mel_shape_dist_db": 22.31,
+  "chroma_dist": 0.035
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 43.335,
+  "mel_shape_dist_db": 23.07,
+  "chroma_dist": 0.024
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "beams/beam-end",
+  "mfcc_dist": 43.348,
+  "mel_shape_dist_db": 23.61,
+  "chroma_dist": 0.172
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 43.449,
+  "mel_shape_dist_db": 24.03,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/ice-shard-burst",
+  "mfcc_dist": 43.473,
+  "mel_shape_dist_db": 23.81,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 43.562,
+  "mel_shape_dist_db": 20.35,
+  "chroma_dist": 0.245
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 43.601,
+  "mel_shape_dist_db": 24.3,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/fire-burst",
+  "mfcc_dist": 43.614,
+  "mel_shape_dist_db": 23.62,
+  "chroma_dist": 0.123
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 43.628,
+  "mel_shape_dist_db": 20.89,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 43.951,
+  "mel_shape_dist_db": 24.49,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "beams/beam-sustain",
+  "mfcc_dist": 44.112,
+  "mel_shape_dist_db": 24.54,
+  "chroma_dist": 0.173
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "beams/radiant-beam/sustain-loop",
+  "mfcc_dist": 44.112,
+  "mel_shape_dist_db": 24.54,
+  "chroma_dist": 0.173
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/fire-hit",
+  "mfcc_dist": 44.121,
+  "mel_shape_dist_db": 23.95,
+  "chroma_dist": 0.131
+ },
+ {
+  "a": "magic/lightning-cast",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 44.128,
+  "mel_shape_dist_db": 24.1,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 44.137,
+  "mel_shape_dist_db": 23.58,
+  "chroma_dist": 0.022
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/nature-hit",
+  "mfcc_dist": 44.215,
+  "mel_shape_dist_db": 24.64,
+  "chroma_dist": 0.002
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 44.239,
+  "mel_shape_dist_db": 24.0,
+  "chroma_dist": 0.125
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 44.516,
+  "mel_shape_dist_db": 24.51,
+  "chroma_dist": 0.139
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 44.623,
+  "mel_shape_dist_db": 23.56,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 44.694,
+  "mel_shape_dist_db": 24.69,
+  "chroma_dist": 0.082
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "impacts/hit-spark",
+  "mfcc_dist": 44.749,
+  "mel_shape_dist_db": 23.92,
+  "chroma_dist": 0.022
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 44.77,
+  "mel_shape_dist_db": 25.18,
+  "chroma_dist": 0.135
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/nature-thorn-bloom",
+  "mfcc_dist": 44.969,
+  "mel_shape_dist_db": 24.94,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "magic/nature-thorn-bloom",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 44.997,
+  "mel_shape_dist_db": 23.03,
+  "chroma_dist": 0.021
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/lightning-strike",
+  "mfcc_dist": 45.177,
+  "mel_shape_dist_db": 25.2,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "magic/nature-hit",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 45.198,
+  "mel_shape_dist_db": 22.93,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "slashes/heavy-crescent-slash",
+  "mfcc_dist": 45.335,
+  "mel_shape_dist_db": 25.06,
+  "chroma_dist": 0.259
+ },
+ {
+  "a": "magic/lightning-strike",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 45.357,
+  "mel_shape_dist_db": 23.61,
+  "chroma_dist": 0.014
+ },
+ {
+  "a": "magic/lightning-hit",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 45.382,
+  "mel_shape_dist_db": 23.77,
+  "chroma_dist": 0.018
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/lightning-hit",
+  "mfcc_dist": 45.504,
+  "mel_shape_dist_db": 25.39,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "projectiles/arrow-hit",
+  "mfcc_dist": 45.535,
+  "mel_shape_dist_db": 25.78,
+  "chroma_dist": 0.12
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 45.551,
+  "mel_shape_dist_db": 23.87,
+  "chroma_dist": 0.113
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 45.575,
+  "mel_shape_dist_db": 24.53,
+  "chroma_dist": 0.226
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 45.805,
+  "mel_shape_dist_db": 24.93,
+  "chroma_dist": 0.124
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ults/crescent-ultimate/chant-bed",
+  "mfcc_dist": 45.891,
+  "mel_shape_dist_db": 21.56,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ults/crescent-ultimate/charge",
+  "mfcc_dist": 45.939,
+  "mel_shape_dist_db": 24.63,
+  "chroma_dist": 0.134
+ },
+ {
+  "a": "magic/fire-hit",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 46.019,
+  "mel_shape_dist_db": 22.17,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ults/crescent-ultimate/cutin-sting",
+  "mfcc_dist": 46.093,
+  "mel_shape_dist_db": 26.26,
+  "chroma_dist": 0.423
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/holy-pillar",
+  "mfcc_dist": 46.097,
+  "mel_shape_dist_db": 25.09,
+  "chroma_dist": 0.135
+ },
+ {
+  "a": "magic/fire-burst",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 46.123,
+  "mel_shape_dist_db": 22.15,
+  "chroma_dist": 0.011
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ults/crescent-ultimate/release",
+  "mfcc_dist": 46.241,
+  "mel_shape_dist_db": 22.27,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ui/reveal-nova",
+  "mfcc_dist": 46.263,
+  "mel_shape_dist_db": 26.69,
+  "chroma_dist": 0.288
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/void-rift",
+  "mfcc_dist": 46.309,
+  "mel_shape_dist_db": 25.66,
+  "chroma_dist": 0.132
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "beams/radiant-beam",
+  "mfcc_dist": 46.322,
+  "mel_shape_dist_db": 24.82,
+  "chroma_dist": 0.156
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 46.368,
+  "mel_shape_dist_db": 25.09,
+  "chroma_dist": 0.088
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "beams/beam-charge",
+  "mfcc_dist": 46.436,
+  "mel_shape_dist_db": 24.9,
+  "chroma_dist": 0.115
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "impacts/heavy-impact-burst",
+  "mfcc_dist": 46.44,
+  "mel_shape_dist_db": 25.1,
+  "chroma_dist": 0.131
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "auras/aura-holy",
+  "mfcc_dist": 46.503,
+  "mel_shape_dist_db": 25.71,
+  "chroma_dist": 0.151
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 46.565,
+  "mel_shape_dist_db": 28.9,
+  "chroma_dist": 0.732
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 46.684,
+  "mel_shape_dist_db": 24.62,
+  "chroma_dist": 0.024
+ },
+ {
+  "a": "abilities/buff-power-up",
+  "b": "auras/aura-holy",
+  "mfcc_dist": 46.705,
+  "mel_shape_dist_db": 25.38,
+  "chroma_dist": 0.117
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ults/crescent-ultimate/full-mix",
+  "mfcc_dist": 46.758,
+  "mel_shape_dist_db": 22.54,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "slashes/double-x-slash",
+  "mfcc_dist": 46.821,
+  "mel_shape_dist_db": 25.61,
+  "chroma_dist": 0.276
+ },
+ {
+  "a": "magic/light-hit",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 47.189,
+  "mel_shape_dist_db": 24.63,
+  "chroma_dist": 0.016
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 47.52,
+  "mel_shape_dist_db": 26.18,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "projectiles/arrow-whoosh",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 47.566,
+  "mel_shape_dist_db": 25.42,
+  "chroma_dist": 0.003
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "slashes/sword-slash-arc",
+  "mfcc_dist": 47.612,
+  "mel_shape_dist_db": 26.02,
+  "chroma_dist": 0.084
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/ice-cast",
+  "mfcc_dist": 48.071,
+  "mel_shape_dist_db": 25.45,
+  "chroma_dist": 0.02
+ },
+ {
+  "a": "auras/aura-void",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 48.214,
+  "mel_shape_dist_db": 25.53,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "magic/void-rift",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 48.51,
+  "mel_shape_dist_db": 23.54,
+  "chroma_dist": 0.01
+ },
+ {
+  "a": "impacts/critical-hit-flash",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 48.527,
+  "mel_shape_dist_db": 23.71,
+  "chroma_dist": 0.013
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 48.536,
+  "mel_shape_dist_db": 29.52,
+  "chroma_dist": 0.098
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 48.567,
+  "mel_shape_dist_db": 23.08,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "impacts/heavy-impact-burst",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 48.709,
+  "mel_shape_dist_db": 23.72,
+  "chroma_dist": 0.008
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/lightning-cast",
+  "mfcc_dist": 49.09,
+  "mel_shape_dist_db": 27.08,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "impacts/hit-spark",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 49.236,
+  "mel_shape_dist_db": 26.08,
+  "chroma_dist": 0.032
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "magic/light-hit",
+  "mfcc_dist": 49.667,
+  "mel_shape_dist_db": 27.86,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ui/summon-portal",
+  "mfcc_dist": 50.096,
+  "mel_shape_dist_db": 27.15,
+  "chroma_dist": 0.146
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ui/reveal-spark",
+  "mfcc_dist": 50.379,
+  "mel_shape_dist_db": 27.48,
+  "chroma_dist": 0.454
+ },
+ {
+  "a": "abilities/debuff-curse",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 50.553,
+  "mel_shape_dist_db": 24.99,
+  "chroma_dist": 0.012
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 50.943,
+  "mel_shape_dist_db": 24.66,
+  "chroma_dist": 0.005
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/void-hit",
+  "mfcc_dist": 51.128,
+  "mel_shape_dist_db": 28.22,
+  "chroma_dist": 0.131
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "magic/light-hit",
+  "mfcc_dist": 51.246,
+  "mel_shape_dist_db": 28.77,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "projectiles/spirit-arrow",
+  "b": "ui/reveal-blaze",
+  "mfcc_dist": 51.259,
+  "mel_shape_dist_db": 26.64,
+  "chroma_dist": 0.389
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "ults/crescent-ultimate/aftermath",
+  "mfcc_dist": 51.818,
+  "mel_shape_dist_db": 29.49,
+  "chroma_dist": 0.128
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "projectiles/arrow-release",
+  "mfcc_dist": 52.104,
+  "mel_shape_dist_db": 28.74,
+  "chroma_dist": 0.243
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/void-cast",
+  "mfcc_dist": 52.183,
+  "mel_shape_dist_db": 27.93,
+  "chroma_dist": 0.172
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 52.248,
+  "mel_shape_dist_db": 25.47,
+  "chroma_dist": 0.004
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "magic/fire-cast",
+  "mfcc_dist": 54.868,
+  "mel_shape_dist_db": 30.32,
+  "chroma_dist": 0.108
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 55.212,
+  "mel_shape_dist_db": 30.31,
+  "chroma_dist": 0.118
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 55.751,
+  "mel_shape_dist_db": 30.13,
+  "chroma_dist": 0.007
+ },
+ {
+  "a": "auras/battle-aura-gold",
+  "b": "projectiles/arrow-whoosh",
+  "mfcc_dist": 57.211,
+  "mel_shape_dist_db": 30.96,
+  "chroma_dist": 0.006
+ },
+ {
+  "a": "auras/aura-flame",
+  "b": "auras/aura-holy",
+  "mfcc_dist": 59.612,
+  "mel_shape_dist_db": 33.61,
+  "chroma_dist": 0.144
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "auras/aura-void",
+  "mfcc_dist": 59.699,
+  "mel_shape_dist_db": 32.04,
+  "chroma_dist": 0.155
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "auras/battle-aura-gold",
+  "mfcc_dist": 60.842,
+  "mel_shape_dist_db": 34.35,
+  "chroma_dist": 0.133
+ },
+ {
+  "a": "auras/aura-holy",
+  "b": "projectiles/spirit-arrow",
+  "mfcc_dist": 63.662,
+  "mel_shape_dist_db": 34.31,
+  "chroma_dist": 0.152
+ }
+]
