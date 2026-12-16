@@ -1,0 +1,95 @@
+{
+  "name": "ribbon-theft",
+  "category": "signature",
+  "character": "Kohaku (id lunette)",
+  "character_id": "lunette",
+  "rarity": "SSR",
+  "description": "Ribbon Theft: ribbon flutters, cloth-snap cinch, two-note wooden rise as the heal orbs are taken",
+  "sfx_hint": null,
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "signature/kohaku/ribbon-theft",
+    "skill_name": "Ribbon Theft",
+    "chant": "Nine ribbons, one little theft. I will take that, thank you!",
+    "frames": 8,
+    "fps": 12,
+    "frame_ms": 83.33,
+    "sprite_duration_ms": 667,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 3,
+      "end": 7,
+      "hits": [
+        3
+      ]
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.25,
+      "end": 0.5833,
+      "hits": [
+        0.25
+      ]
+    },
+    "sprite_version": null
+  },
+  "voice_slot": {
+    "text": "Nine ribbons, one little theft. I will take that, thank you!",
+    "start_s": 0.0,
+    "file": null,
+    "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_signature.py::ribbon_theft",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.signature.kohaku.ribbon-theft",
+  "element": "bloom",
+  "role": "signature",
+  "bus": "sfx_signature",
+  "priority": 3,
+  "max_voices": 1,
+  "cooldown_ms": 120,
+  "role_offset_db": 1.5,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -10.52,
+    "integrated_lufs": -13.68,
+    "target_max400_lufs": -10.5,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -1.68,
+  "phone_loss_db": -0.67,
+  "phone_retained_pct": 83.2,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -0.74
+  },
+  "mono_fold_loss_db": -0.88,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 1.215,
+  "type": "one-shot",
+  "transient_s": [
+    0.25
+  ],
+  "tail_s": 0.465,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "design": "Frame 4 two-note wooden rise marks the stolen heal orbs."
+}

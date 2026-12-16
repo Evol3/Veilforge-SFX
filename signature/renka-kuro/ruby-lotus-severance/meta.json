@@ -1,0 +1,101 @@
+{
+  "name": "ruby-lotus-severance",
+  "category": "signature",
+  "character": "Renka Kuro",
+  "character_id": "renka-kuro",
+  "rarity": "UR",
+  "description": "Ruby Lotus Severance: spinning blade whirr, slash, lotus bloom burst and chord, petal-blade scatter",
+  "sfx_hint": "Spinning blade whirr building, slash (f2), big bloom burst with gem chime (f3), petal-blade scatter (f4).",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "signature/renka-kuro/ruby-lotus-severance",
+    "skill_name": "Ruby Lotus Severance",
+    "chant": "Bloom, red lotus. Every petal is a blade.",
+    "frames": 8,
+    "fps": 14,
+    "frame_ms": 71.43,
+    "sprite_duration_ms": 571,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 3,
+      "end": 7,
+      "hits": [
+        2,
+        3,
+        4
+      ]
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.2143,
+      "end": 0.5,
+      "hits": [
+        0.1429,
+        0.2143,
+        0.2857
+      ]
+    },
+    "sprite_version": null
+  },
+  "voice_slot": {
+    "text": "Bloom, red lotus. Every petal is a blade.",
+    "start_s": 0.0,
+    "file": null,
+    "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_signature.py::ruby_lotus_severance",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.signature.renka-kuro.ruby-lotus-severance",
+  "element": "neutral",
+  "role": "signature",
+  "bus": "sfx_signature",
+  "priority": 3,
+  "max_voices": 1,
+  "cooldown_ms": 120,
+  "role_offset_db": 2.5,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -9.62,
+    "integrated_lufs": -12.37,
+    "target_max400_lufs": -9.5,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -1.68,
+  "phone_loss_db": -3.42,
+  "phone_retained_pct": 28.5,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -3.63
+  },
+  "mono_fold_loss_db": -1.87,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 1.395,
+  "type": "one-shot",
+  "transient_s": [
+    0.1429,
+    0.2143,
+    0.2857
+  ],
+  "tail_s": 0.645,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "design": "Hint asked for a gem chime on the bloom; a warm 'oh' bloom chord is used instead. Petal-blades get two tiny blade ticks (they are blades)."
+}

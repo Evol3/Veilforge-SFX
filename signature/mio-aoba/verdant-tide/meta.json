@@ -1,0 +1,98 @@
+{
+  "name": "verdant-tide",
+  "category": "signature",
+  "character": "Mio Aoba",
+  "character_id": "mio-aoba",
+  "rarity": "SSR",
+  "description": "Verdant Tide Breaker: water drop, slash with water trail and leaves, surging wave, crash, spray",
+  "sfx_hint": "Water drop plink, slash with water trail (f1), surging wave (f2), wave crash (f3), spray and splash tail.",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "signature/mio-aoba/verdant-tide",
+    "skill_name": "Verdant Tide Breaker",
+    "chant": "Green leaves upon the waves, break upon my foe!",
+    "frames": 8,
+    "fps": 14,
+    "frame_ms": 71.43,
+    "sprite_duration_ms": 571,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 3,
+      "end": 7,
+      "hits": [
+        2,
+        3
+      ]
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.2143,
+      "end": 0.5,
+      "hits": [
+        0.1429,
+        0.2143
+      ]
+    },
+    "sprite_version": null
+  },
+  "voice_slot": {
+    "text": "Green leaves upon the waves, break upon my foe!",
+    "start_s": 0.0,
+    "file": null,
+    "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_signature.py::verdant_tide",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.signature.mio-aoba.verdant-tide",
+  "element": "tide",
+  "role": "signature",
+  "bus": "sfx_signature",
+  "priority": 3,
+  "max_voices": 1,
+  "cooldown_ms": 120,
+  "role_offset_db": 2.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -10.1,
+    "integrated_lufs": -13.53,
+    "target_max400_lufs": -10.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -1.55,
+  "phone_loss_db": -0.75,
+  "phone_retained_pct": 75.7,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -0.76
+  },
+  "mono_fold_loss_db": -1.31,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 1.395,
+  "type": "one-shot",
+  "transient_s": [
+    0.1429,
+    0.2143
+  ],
+  "tail_s": 0.775,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "design": "Water drop plink is a bubble (water), not a bell."
+}

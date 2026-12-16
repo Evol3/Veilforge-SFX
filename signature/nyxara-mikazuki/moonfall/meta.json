@@ -1,0 +1,101 @@
+{
+  "name": "moonfall",
+  "category": "signature",
+  "character": "Nyxara Mikazuki",
+  "character_id": "nyxara",
+  "rarity": "LR",
+  "description": "Moonfall: choir hum, descending dive, ground crunch, white-out boom with minor choir stab, violet rumble, low eclipse hum, long rumble",
+  "sfx_hint": "Rising choir hum as the moon appears (f1), descending roar/whistle on the dive (f2), first ground contact crunch (f3), huge white-out boom (f4, main hit), violet explosion rumble (f5), ringing eclipse tone (f6), crystal shard scatter and tinkling fall (f7-f8), long low rumble and sparkle tail (f9-f11).",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "signature/nyxara-mikazuki/moonfall",
+    "skill_name": "Moonfall",
+    "chant": "Fall, dead moon. Your debt is called.",
+    "frames": 12,
+    "fps": 12,
+    "frame_ms": 83.33,
+    "sprite_duration_ms": 1000,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 4,
+      "end": 11,
+      "hits": [
+        3,
+        4,
+        5
+      ]
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.3333,
+      "end": 0.9167,
+      "hits": [
+        0.25,
+        0.3333,
+        0.4167
+      ]
+    },
+    "sprite_version": 2
+  },
+  "voice_slot": {
+    "text": "Fall, dead moon. Your debt is called.",
+    "start_s": 0.0,
+    "file": null,
+    "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_signature.py::moonfall",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.signature.nyxara-mikazuki.moonfall",
+  "element": "void",
+  "role": "ultimate",
+  "bus": "sfx_ultimate",
+  "priority": 2,
+  "max_voices": 1,
+  "cooldown_ms": 0,
+  "role_offset_db": 4.5,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -8.07,
+    "integrated_lufs": -11.57,
+    "target_max400_lufs": -7.5,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -1.98,
+  "phone_loss_db": -4.8,
+  "phone_retained_pct": 21.1,
+  "phone_fix": {
+    "applied": true,
+    "implied_bass_gain": 2.4,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -10.1
+  },
+  "mono_fold_loss_db": -2.14,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 2.451,
+  "type": "one-shot",
+  "transient_s": [
+    0.25,
+    0.3333,
+    0.4167
+  ],
+  "tail_s": 1.685,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": true,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "design": "Retimed sprite v2 (12 f @ 12 fps, hits 3/4/5). 'Ringing eclipse tone' is a low 'oo' choir hum, not a bell; crystal shards are dull brittle grains. The f4 choir stab is the same 'ah' minor stab as ults/crescent-ultimate/release, so the generic ultimate and Moonfall share a family."
+}

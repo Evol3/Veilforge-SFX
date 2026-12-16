@@ -1,0 +1,95 @@
+{
+  "name": "mute-hook",
+  "category": "signature",
+  "character": "Kuroha (id sable)",
+  "character_id": "sable",
+  "rarity": "SSR",
+  "description": "Mute Hook: sound drains away, one dry cut, low void suck, near-silent tail",
+  "sfx_hint": "Sound drains away (reverse swell/ducking f0-f2), then a single dry sharp cut (f3) and a low void suck; near-silent tail.",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "signature/kuroha/mute-hook",
+    "skill_name": "Mute Hook",
+    "chant": "Hush. The gate hears only me.",
+    "frames": 8,
+    "fps": 14,
+    "frame_ms": 71.43,
+    "sprite_duration_ms": 571,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 3,
+      "end": 7,
+      "hits": [
+        3
+      ]
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.2143,
+      "end": 0.5,
+      "hits": [
+        0.2143
+      ]
+    },
+    "sprite_version": null
+  },
+  "voice_slot": {
+    "text": "Hush. The gate hears only me.",
+    "start_s": 0.0,
+    "file": null,
+    "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_signature.py::mute_hook",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.signature.kuroha.mute-hook",
+  "element": "void",
+  "role": "signature",
+  "bus": "sfx_signature",
+  "priority": 3,
+  "max_voices": 1,
+  "cooldown_ms": 120,
+  "role_offset_db": 2.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -10.19,
+    "integrated_lufs": -12.4,
+    "target_max400_lufs": -10.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -1.63,
+  "phone_loss_db": -1.43,
+  "phone_retained_pct": 54.0,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": 0.29
+  },
+  "mono_fold_loss_db": -0.04,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 1.065,
+  "type": "one-shot",
+  "transient_s": [
+    0.2143
+  ],
+  "tail_s": 0.055,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "design": "Contrast is the design: sound drains away before the hit, the cut is dry (no reverb), the tail is near silent."
+}

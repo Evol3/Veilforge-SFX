@@ -1,0 +1,91 @@
+{
+  "name": "moonhunt-eclipse-charge",
+  "category": "signature",
+  "character": "Nyxara Mikazuki",
+  "character_id": "nyxara",
+  "rarity": "LR",
+  "description": "Nyxara wind-up: void hum and rising 'oo' choir into a warm corona flash, falling moon motif",
+  "sfx_hint": "Low void hum rising into a choir-like shimmer, bright glassy chime on the corona flash (f4), soft sparkle tail.",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "signature/nyxara-mikazuki/moonhunt-eclipse-charge",
+    "skill_name": "Moonhunt Eclipse",
+    "chant": "Dead moon, open your eye. I name my prey.",
+    "frames": 8,
+    "fps": 12,
+    "frame_ms": 83.33,
+    "sprite_duration_ms": 667,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 4,
+      "end": 7,
+      "hits": []
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.3333,
+      "end": 0.5833,
+      "hits": []
+    },
+    "sprite_version": null
+  },
+  "voice_slot": {
+    "text": "Dead moon, open your eye. I name my prey.",
+    "start_s": 0.0,
+    "file": null,
+    "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_signature.py::moonhunt_eclipse_charge",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.signature.nyxara-mikazuki.moonhunt-eclipse-charge",
+  "element": "void",
+  "role": "signature",
+  "bus": "sfx_signature",
+  "priority": 3,
+  "max_voices": 1,
+  "cooldown_ms": 120,
+  "role_offset_db": 0.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -12.07,
+    "integrated_lufs": -15.15,
+    "target_max400_lufs": -12.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -1.66,
+  "phone_loss_db": -2.84,
+  "phone_retained_pct": 34.8,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -2.85
+  },
+  "mono_fold_loss_db": -2.04,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 1.391,
+  "type": "one-shot",
+  "transient_s": [
+    0.3333
+  ],
+  "tail_s": 0.715,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "design": "Hint asked for a glassy chime on the corona flash; a warm 'ah' choir stab is used instead (metal/glass only for metal, study/02)."
+}
