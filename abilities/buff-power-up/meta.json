@@ -1,0 +1,36 @@
+{
+  "name": "buff-power-up",
+  "category": "ability",
+  "description": "Power buff: rising flames and ascending tones into a surge",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "abilities/buff-power-up",
+    "skill_name": "Valor Ascend",
+    "chant": null,
+    "frames": 8,
+    "fps": 12,
+    "frame_ms": 83.33,
+    "sprite_duration_ms": 667,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 3,
+      "end": 7
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.25,
+      "end": 0.5833
+    }
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "duration_s": 1.291,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "one-shot",
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -3.1,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_sprites.py::buff_power_up"
+}

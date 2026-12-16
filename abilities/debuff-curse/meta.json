@@ -1,0 +1,36 @@
+{
+  "name": "debuff-curse",
+  "category": "ability",
+  "description": "Curse debuff: dissonant swell and chains, brand slam",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "abilities/debuff-curse",
+    "skill_name": "Hexbind Brand",
+    "chant": "Be bound by the chains of ruin.",
+    "frames": 8,
+    "fps": 10,
+    "frame_ms": 100.0,
+    "sprite_duration_ms": 800,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 3,
+      "end": 7
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.3,
+      "end": 0.7
+    }
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "duration_s": 1.524,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "one-shot",
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -1.7,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_sprites.py::debuff_curse"
+}
