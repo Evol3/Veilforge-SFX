@@ -28,11 +28,13 @@ def whoosh(dur, rng, f0, f1, f2=None, peak=0.55, width=1.4, colour="white"):
 
 
 def shing(dur, rng, base=2400, bright=1.0, decay=0.12):
-    """Metallic anime 'shing': FM with inharmonic ratio + bright noise edge."""
-    e = env_exp(dur, decay, attack=0.001)
-    y = fm(base, 1.414, 3.0 * bright, dur, index_env=env_exp(dur, decay * 0.6)) * e
-    y += 0.6 * fm(base * 1.5, 2.71, 1.8 * bright, dur, index_env=env_exp(dur, decay * 0.4)) * env_exp(dur, decay * 0.7)
-    y += 0.5 * noise_burst(dur, rng, 4000, 12000, decay * 0.35)
+    """Blade edge: short, softer metallic bite blended with an airy swish (toned down after the 'coin' feedback)."""
+    d = decay * 0.55
+    e = env_exp(dur, d, attack=0.001)
+    y = 0.55 * fm(base, 1.414, 1.4 * bright, dur, index_env=env_exp(dur, d * 0.5)) * e
+    y += 0.2 * fm(base * 1.5, 2.0, 0.7 * bright, dur, index_env=env_exp(dur, d * 0.4)) * env_exp(dur, d * 0.6)
+    y = filt(y, "low", 6500)
+    y += 0.9 * noise_burst(dur, rng, 1800, 7500, d * 0.9)
     return y
 
 
@@ -107,7 +109,6 @@ def sword_combo():
     c = place(c, w, 0.72, 1.0)
     c = place(c, s, 0.95, 1.0)
     c = place(c, sub_drop(150, 55, 0.3, 0.1), 0.95, 0.45)
-    c = place(c, sparkle(0.3, r, 10, 3500, 9000, 0.08), 0.97, 0.25)
     return mix((c, 1)), dict(peak_at=[0.08, 0.34, 0.60, 0.95], kind="one-shot")
 
 
@@ -124,7 +125,7 @@ def hit_heavy():
     r = rng_for(202)
     d = 0.85
     b = impact_body(d, r, 160, 42, 0.22, crack=0.9, crack_band=(900, 5000), drive=2.5)
-    b = b + 0.9 * noise_burst(d, r, 250, 2500, 0.09) + 0.35 * metal_hit([520, 830, 1290], d, r, decay=0.08)
+    b = b + 0.9 * noise_burst(d, r, 250, 2500, 0.09) + 0.3 * wood_thunk(d, r, 150, 0.05)
     debris = crackle(0.5, r, 40, 1500, 7000)
     debris *= env_exp(0.5, 0.15)
     c = place(silence(d), b, 0)
@@ -137,13 +138,10 @@ def hit_crit():
     r = rng_for(203)
     d = 1.1
     b = impact_body(0.9, r, 190, 40, 0.25, crack=1.0, crack_band=(1500, 7000), drive=3.0)
-    s = shing(0.6, r, 2600, 1.2, 0.2)
-    sp = sparkle(0.8, r, 26, 3000, 10000, 0.1)
-    ring = metal_hit([1870, 2790, 4210, 5630], 0.8, r, decay=0.35)
     c = place(silence(d), b, 0)
-    c = place(c, s, 0.0, 0.6)
-    c = place(c, ring, 0.005, 0.35)
-    c = place(c, sp, 0.04, 0.35)
+    c = place(c, b + 0.6 * noise_burst(0.9, r, 200, 2200, 0.1), 0.0, 0.4)
+    c = place(c, crystal_touch(4200, 0.08, decay=0.018), 0.0, 0.18)  # one short glint
+    c = place(c, rubble(0.7, r, 16, 150, 1400, 0.04), 0.05, 0.3)
     y = reverb(c, r, decay=0.8, mix=0.22)
     return y, dict(peak_at=0.0, kind="one-shot")
 
@@ -181,13 +179,14 @@ def ice_cast():
     r = rng_for(303)
     d = 1.0
     c = silence(d)
-    # rising crystalline arpeggio of chimes
-    for i, f in enumerate([1568, 2093, 2637, 3136, 3520]):
-        c = place(c, bell(f, 0.5, decay=0.18, bright=0.6), 0.05 + i * 0.08, 0.5 - 0.04 * i)
+    # frost crackle and cold air building, with a subtle crystal touch
+    for i in range(9):
+        c = place(c, ice_crunch(0.12, r, 0.012), 0.05 + i * 0.06 + r.uniform(0, 0.02), 0.12 + 0.03 * i)
+    for i, f in enumerate([2093, 2637, 3136]):
+        c = place(c, crystal_touch(f, 0.2, decay=0.045), 0.2 + i * 0.12, 0.1)
     frost = band(white(0.8, r), 4000, 12000) * env_swell(0.8, 0.7, 2.0)
-    shimmer_ = shimmer(0.8, r, 2200, 5, 7) * env_swell(0.8, 0.6)
-    c = place(c, frost, 0.05, 0.25)
-    c = place(c, shimmer_, 0.1, 0.25)
+    c = place(c, frost, 0.05, 0.3)
+    c = place(c, air_shimmer(0.8, r, 2000, 6000, 5) * env_swell(0.8, 0.6), 0.1, 0.12)
     cold = band(pink(0.8, r), 500, 2500) * env_swell(0.8, 0.6, 1.5)
     c = place(c, cold, 0.05, 0.45)
     low = sum(np.sin(2 * np.pi * f * t_axis(0.8)) for f in (523, 784)) * env_swell(0.8, 0.6)
@@ -202,14 +201,15 @@ def ice_hit():
     crack = noise_burst(0.2, r, 1500, 9000, 0.02)
     c = place(c, crack, 0, 0.9)
     c = place(c, sub_drop(180, 70, 0.4, 0.08), 0, 0.6)
-    # shards: many tiny high modal rings at random times
-    for i in range(22):
+    # shards: brittle ice crunch scatter (noise), plus a faint crystal touch
+    c = place(c, ice_crunch(0.3, r, 0.05), 0.0, 0.6)
+    for i in range(20):
         t0 = 0.01 + r.uniform(0, 0.45) ** 1.5
-        f = r.uniform(2500, 9000)
-        g = metal_hit([f, f * 1.52, f * 2.31], 0.25, r, decay=0.05)
+        g = ice_crunch(0.08, r, rng_tau := r.uniform(0.006, 0.018))
         c = place(c, g, t0, r.uniform(0.15, 0.5) * np.exp(-3 * t0))
-    tinkle = sparkle(0.8, r, 18, 4000, 11000, 0.12)
-    c = place(c, tinkle, 0.1, 0.25)
+    for i, f in enumerate([2637, 3520]):
+        c = place(c, crystal_touch(f, 0.2, decay=0.04), 0.03 + i * 0.09, 0.08)
+    c = place(c, band(pink(0.8, r), 300, 2000) * env_exp(0.8, 0.2), 0.0, 0.3)
     return reverb(c, r, decay=0.8, mix=0.22), dict(peak_at=0.0, kind="one-shot")
 
 
@@ -268,9 +268,7 @@ def light_cast():
     d = 1.2
     pad = choir_pad(0.9, [523, 659, 784, 1046], r, 0.35) * env_swell(0.9, 0.8, 1.2)
     c = place(silence(d), pad, 0, 0.5)
-    for i, f in enumerate([2093, 2637, 3136, 4186]):
-        c = place(c, bell(f, 0.6, decay=0.25, bright=0.3), 0.25 + i * 0.1, 0.3)
-    c = place(c, sparkle(0.9, r, 24, 3500, 10000, 0.12, decay=0.5), 0.2, 0.3)
+    c = place(c, air_shimmer(0.9, r, 2500, 7000, 6) * env_swell(0.9, 0.75), 0.1, 0.14)
     riser = band(white(0.8, r), 3000, 12000) * np.linspace(0, 1, n_samples(0.8)) ** 2
     c = place(c, riser, 0.1, 0.15)
     warm = band(pink(0.9, r), 400, 2000) * env_swell(0.9, 0.7)
@@ -284,13 +282,11 @@ def light_hit():
     r = rng_for(308)
     d = 1.2
     burst = band(white(0.3, r), 2000, 12000) * env_exp(0.3, 0.05)
-    chord = choir_pad(1.0, [1046, 1318, 1568, 2093], r, 0.01) * env_exp(1.0, 0.35, attack=0.003)
-    c = place(silence(d), burst, 0, 0.6)
-    c = place(c, chord, 0, 0.35)
+    chord = choir_pad(1.0, [523, 659, 784, 1046, 1318], r, 0.01) * env_exp(1.0, 0.35, attack=0.003)
+    c = place(silence(d), burst, 0, 0.45)
+    c = place(c, chord, 0, 0.55)
     c = place(c, sub_drop(150, 60, 0.5, 0.1), 0, 0.5)
-    for i, f in enumerate([2637, 3136, 3951, 4186, 5274]):
-        c = place(c, bell(f, 0.8, decay=0.3, bright=0.3), 0.02 + i * 0.05, 0.28)
-    c = place(c, sparkle(1.0, r, 30, 4000, 11000), 0.03, 0.3)
+    c = place(c, air_shimmer(1.0, r, 2500, 7500, 7) * env_exp(1.0, 0.3, 0.01), 0.02, 0.16)
     return reverb(c, r, decay=1.3, mix=0.3), dict(peak_at=0.0, kind="one-shot")
 
 
@@ -320,7 +316,7 @@ def void_hit():
     c = place(silence(d), suck, 0.0, 0.5)
     c = place(c, boom, 0.16, 1.0)
     c = place(c, dark, 0.16, 0.7)
-    c = place(c, ring, 0.16, 0.35)
+    c = place(c, filt(ring, "low", 500), 0.16, 0.3)
     c = place(c, tail, 0.2, 0.15)
     return reverb(c, r, decay=1.2, mix=0.28), dict(peak_at=0.16, kind="one-shot")
 
@@ -332,11 +328,10 @@ def nature_cast():
     flutter = 0.5 + 0.5 * np.sin(2 * np.pi * 11 * t_axis(0.8) + 2 * np.sin(2 * np.pi * 3 * t_axis(0.8)))
     leaves *= flutter * env_swell(0.8, 0.55)
     c = place(silence(d), leaves, 0, 0.5)
-    # wooden/marimba-like tones: pentatonic
-    for i, f in enumerate([587, 659, 880, 988, 1175]):
-        tone = (np.sin(2 * np.pi * f * t_axis(0.4)) + 0.25 * np.sin(2 * np.pi * f * 3.9 * t_axis(0.4)) * env_exp(0.4, 0.03)) * env_exp(0.4, 0.12, 0.002)
-        c = place(c, tone, 0.08 + i * 0.09, 0.4)
-    c = place(c, sparkle(0.7, r, 14, 2500, 7000, 0.1, decay=0.8), 0.2, 0.2)
+    # vine creaks and leaf rustle instead of pitched tones
+    for i in range(3):
+        c = place(c, creak(0.22, r, 150 + 30 * i, 280 + 40 * i), 0.08 + i * 0.16, 0.25)
+    c = place(c, crackle(0.7, r, 60, 1500, 6000) * env_swell(0.7, 0.6), 0.15, 0.2)
     low = sum(np.sin(2 * np.pi * f * t_axis(0.8)) for f in (147, 220)) * env_swell(0.8, 0.5)
     c = place(c, low, 0.0, 0.25)
     wind = band(pink(0.8, r), 300, 1500) * env_swell(0.8, 0.5)
@@ -348,15 +343,13 @@ def nature_hit():
     r = rng_for(312)
     d = 0.9
     thud = sub_drop(170, 70, 0.5, 0.1, 1.8)
-    wood = metal_hit([310, 740, 1230], 0.3, r, decay=0.06)
+    wood = wood_thunk(0.3, r, 170, 0.05)
     burst = band(white(0.5, r), 1500, 8000) * env_exp(0.5, 0.12)
     rustle = crackle(0.6, r, 120, 2000, 9000) * env_exp(0.6, 0.18)
     c = place(silence(d), thud, 0, 0.9)
     c = place(c, wood, 0, 0.5)
     c = place(c, burst, 0, 0.4)
     c = place(c, rustle, 0.03, 0.35)
-    for i, f in enumerate([880, 1175, 1318]):
-        c = place(c, bell(f, 0.4, decay=0.12, bright=0.3), 0.05 + i * 0.06, 0.18)
     return reverb(c, r, decay=0.6, mix=0.18), dict(peak_at=0.0, kind="one-shot")
 
 
@@ -389,8 +382,8 @@ def arrow_hit():
     r = rng_for(403)
     d = 0.45
     thunk = sub_drop(190, 80, 0.35, 0.06, 1.6)
-    wood = metal_hit([420, 910, 1560, 2300], 0.3, r, decay=0.05)
-    tip = noise_burst(0.1, r, 2500, 9000, 0.01)
+    wood = wood_thunk(0.3, r, 210, 0.045)
+    tip = noise_burst(0.1, r, 1200, 5000, 0.012)
     shaft = pluck(140, 0.3, r, damp=0.985, bright=0.3)
     c = place(silence(d), thunk, 0, 1.0)
     c = place(c, wood, 0, 0.6)
@@ -450,7 +443,7 @@ def beam_end():
     tail = filt(tail, "low", 3000) * env_exp(0.6, 0.18, 0.004)
     pop = noise_burst(0.2, r, 1000, 8000, 0.03)
     down = osc(glide(3000, 600, 0.5, 0.6), 0.5) * env_exp(0.5, 0.15, 0.004)
-    diss = sparkle(0.7, r, 16, 2500, 8000, 0.1)
+    diss = air_shimmer(0.7, r, 2000, 7000, 9) * env_exp(0.7, 0.2, 0.01)
     c = place(silence(d), pop, 0, 0.5)
     c = place(c, tail, 0, 0.6)
     c = place(c, down, 0, 0.25)
@@ -505,16 +498,10 @@ def aura_holy():
         shimmer_ += np.sin(2 * np.pi * per(f) * t) * periodic_env_mod(n, cyc, 0.9) ** 3 / 4
     air = periodic_noise(n, r, 5000, 12000) * periodic_env_mod(n, 2, 0.5) * 0.05
     bells = np.zeros(n)
-    for i in range(10):
-        p = r.integers(0, n)
-        f = r.choice([2093, 2637, 3136, 3520, 4186])
-        g = bell(f, 0.9, decay=0.3, bright=0.3) * 0.25
-        idx = (p + np.arange(len(g))) % n
-        np.add.at(bells, idx, g)
     out = []
     for side in (0, 1):
         sh = shimmer_ if side == 0 else np.roll(shimmer_, n // 7)
-        y = 0.6 * chans[side] + 0.25 * sh + air + (bells if side == 0 else np.roll(bells, n // 11))
+        y = 0.7 * chans[side] + 0.06 * sh + air + 0.0 * bells
         y = cfilt(y, "high", 40)
         out.append(y)
     return np.stack(out, axis=1), dict(kind="loop", loop=(0.0, L))
@@ -556,7 +543,7 @@ def ult_charge():
     tt = 0.1
     gap = 0.32
     while tt < T - 0.05:
-        ticks = place(ticks, bell(1760, 0.15, decay=0.04, bright=0.5), tt, 0.25 * (tt / T + 0.3))
+        ticks = place(ticks, warm_tick(0.12, r, 700), tt, 0.25 * (tt / T + 0.3))
         tt += gap
         gap *= 0.86
     c = place(silence(d), rise, 0, 0.55)
@@ -579,13 +566,11 @@ def ult_chant_bed():
     pulse = (0.7 + 0.3 * np.sin(2 * np.pi * 2.0 * t - np.pi / 2))
     drone = osc(55, T, "tri") * env
     bells = silence(T)
-    for i, f in enumerate([1318, 1568, 1760, 2093, 1568, 2349]):
-        bells = place(bells, bell(f, 0.8, decay=0.3, bright=0.3), 0.2 + i * 0.34, 0.18)
     c = place(silence(d), pad * env * pulse, 0, 0.35)
     c = place(c, pad2 * env, 0, 0.3)
     c = place(c, drone, 0, 0.35)
     c = place(c, bells, 0, 1.0)
-    c = place(c, sparkle(T, r, 20, 3000, 8000, 0.15, decay=0.3), 0, 0.15)
+    c = place(c, air_shimmer(T, r, 2000, 6000, 4) * env, 0, 0.08)
     return reverb(c, r, decay=1.6, mix=0.35), dict(peak_at=None, kind="one-shot")
 
 
@@ -599,11 +584,10 @@ def ult_cutin_sting():
         s = osc(f, 1.0, "saw") + 0.5 * osc(f * 1.006, 1.0, "saw")
         stab += s
     stab = filt(stab, "low", 3000) * env_exp(1.0, 0.25, 0.004)
-    sh = shing(0.8, r, 2800, 1.2, 0.25)
     c = place(silence(d), hit, 0, 1.0)
-    c = place(c, stab, 0.0, 0.35)
-    c = place(c, sh, 0.0, 0.5)
-    c = place(c, sparkle(1.0, r, 16, 3500, 9000), 0.05, 0.25)
+    c = place(c, stab, 0.0, 0.45)
+    c = place(c, air_tail(0.6, r, 1500, 6000, 0.12), 0.0, 0.3)
+    c = place(c, sub_drop(120, 40, 0.6, 0.18, 2.5), 0.0, 0.4)
     return reverb(c, r, decay=1.1, mix=0.3), dict(peak_at=0.0, kind="one-shot")
 
 
@@ -615,13 +599,13 @@ def ult_release():
     boom = impact_body(1.6, r, 140, 32, 0.45, crack=1.0, crack_band=(700, 5000), drive=3.0)
     beamy = detuned_saw(glide(600, 120, 1.0, 0.6), 1.0) 
     beamy = filt(beamy, "low", 2500) * env_exp(1.0, 0.3)
-    crescent = metal_hit([1320, 1980, 2970, 4455, 5940], 1.4, r, decay=0.6)
     c = place(silence(d), w, 0.0, 0.9)
-    c = place(c, s, 0.32, 0.9)
+    c = place(c, s, 0.32, 0.7)  # crescent blade edge
     c = place(c, boom, 0.34, 1.0)
+    c = place(c, boom + 0.6 * noise_burst(1.6, r, 150, 1500, 0.2), 0.34, 0.4)
     c = place(c, beamy, 0.34, 0.35)
-    c = place(c, crescent, 0.35, 0.3)
-    c = place(c, sparkle(1.4, r, 40, 3000, 10000), 0.36, 0.3)
+    c = place(c, rubble(1.2, r, 22, 120, 1500, 0.05), 0.4, 0.3)
+    c = place(c, air_tail(1.0, r, 1500, 6000, 0.25), 0.36, 0.2)
     return reverb(c, r, decay=1.4, mix=0.28), dict(peak_at=0.34, kind="one-shot")
 
 
@@ -630,13 +614,11 @@ def ult_aftermath():
     d = 2.6
     rumble = band(pink(2.2, r), 30, 250) * env_exp(2.2, 0.7, 0.05)
     debris = crackle(2.2, r, 35, 800, 6000) * env_exp(2.2, 0.6)
-    ring = metal_hit([1760, 2640, 3520], 2.0, r, decay=0.9) * 0.3
     wind = band(pink(2.2, r), 300, 1500) * env_exp(2.2, 0.8, 0.2)
     c = place(silence(d), rumble, 0, 0.8)
     c = place(c, debris, 0.05, 0.3)
-    c = place(c, ring, 0, 0.3)
     c = place(c, wind, 0, 0.3)
-    c = place(c, sparkle(2.2, r, 22, 3000, 9000, 0.15, decay=1.5), 0.1, 0.2)
+    c = place(c, rubble(2.0, r, 26, 150, 1800, 0.05, seed_decay=2.0), 0.1, 0.25)
     return reverb(c, r, decay=1.6, mix=0.3), dict(peak_at=0.0, kind="one-shot")
 
 
@@ -681,15 +663,17 @@ def ui_summon_portal():
     # portal open burst
     c = place(c, noise_burst(0.5, r, 800, 8000, 0.12), T, 0.5)
     c = place(c, sub_drop(120, 50, 0.6, 0.15), T, 0.5)
-    for i, f in enumerate([1568, 2093, 2637, 3136]):
-        c = place(c, bell(f, 0.7, decay=0.3, bright=0.4), T + i * 0.05, 0.3)
-    c = place(c, sparkle(0.8, r, 24, 3000, 10000), T, 0.3)
+    chord = choir_pad(0.8, [784, 988, 1175, 1568], r, 0.01) * env_exp(0.8, 0.35, attack=0.006)
+    c = place(c, chord, T, 0.35)
+    for i, f in enumerate([784, 988, 1175]):
+        c = place(c, soft_note(f, 0.6, decay=0.22), T + i * 0.06, 0.25)
+    c = place(c, air_shimmer(0.8, r, 2500, 7000, 6) * env_exp(0.8, 0.25, 0.01), T, 0.1)
     return reverb(c, r, decay=1.2, mix=0.28), dict(peak_at=T, kind="one-shot")
 
 
 def _arp(c, freqs, start, step, gain, decay=0.3, length=0.8, bright=0.4):
     for i, f in enumerate(freqs):
-        c = place(c, bell(f, length, decay=decay, bright=bright), start + i * step, gain)
+        c = place(c, soft_note(f, length, decay=decay), start + i * step, gain)
     return c
 
 
@@ -697,8 +681,9 @@ def reveal_spark():
     r = rng_for(802)
     d = 1.0
     c = silence(d)
-    c = place(c, noise_burst(0.1, r, 3000, 9000, 0.02), 0, 0.3)
-    c = _arp(c, [1318, 1760], 0.0, 0.09, 0.6, decay=0.2, length=0.6)
+    c = place(c, noise_burst(0.1, r, 1500, 5000, 0.02), 0, 0.15)
+    c = _arp(c, [659, 880], 0.0, 0.09, 0.6, decay=0.2, length=0.6)
+    c = place(c, choir_pad(0.7, [330, 440], r, 0.01) * env_exp(0.7, 0.25, 0.006), 0.0, 0.2)
     return reverb(c, r, decay=0.6, mix=0.2), dict(peak_at=0.0, kind="one-shot")
 
 
@@ -706,10 +691,10 @@ def reveal_blaze():
     r = rng_for(803)
     d = 1.5
     c = silence(d)
-    c = place(c, noise_burst(0.15, r, 2000, 9000, 0.03), 0, 0.35)
+    c = place(c, noise_burst(0.15, r, 1000, 5000, 0.03), 0, 0.2)
     c = place(c, sub_drop(160, 80, 0.3, 0.08), 0, 0.35)
-    c = _arp(c, [1046, 1318, 1568, 2093], 0.0, 0.08, 0.55, decay=0.3, length=0.9)
-    c = place(c, sparkle(1.0, r, 14, 3000, 9000), 0.1, 0.25)
+    c = _arp(c, [523, 659, 784, 1046], 0.0, 0.08, 0.55, decay=0.3, length=0.9)
+    c = place(c, choir_pad(1.2, [262, 330, 392, 523], r, 0.01) * env_exp(1.2, 0.4, 0.008), 0.0, 0.25)
     return reverb(c, r, decay=0.9, mix=0.25), dict(peak_at=0.0, kind="one-shot")
 
 
@@ -719,10 +704,10 @@ def reveal_nova():
     c = silence(d)
     c = place(c, whoosh(0.35, r, 500, 4000, peak=0.8), 0.0, 0.4)
     c = place(c, impact_body(0.6, r, 150, 60, 0.12, crack=0.6), 0.3, 0.6)
-    c = _arp(c, [784, 988, 1175, 1568, 1976, 2349], 0.3, 0.07, 0.5, decay=0.45, length=1.2)
-    chord = choir_pad(1.6, [784, 988, 1175, 1568], r, 0.02) * env_exp(1.6, 0.6, 0.01)
-    c = place(c, chord, 0.32, 0.18)
-    c = place(c, sparkle(1.6, r, 30, 3000, 11000), 0.35, 0.3)
+    c = _arp(c, [392, 494, 587, 784, 988, 1175], 0.3, 0.07, 0.45, decay=0.45, length=1.2)
+    chord = choir_pad(1.6, [392, 494, 587, 784, 988], r, 0.02) * env_exp(1.6, 0.6, 0.01)
+    c = place(c, chord, 0.32, 0.35)
+    c = place(c, air_shimmer(1.6, r, 2500, 7000, 6) * env_exp(1.6, 0.5, 0.01), 0.35, 0.1)
     return reverb(c, r, decay=1.3, mix=0.3), dict(peak_at=0.3, kind="one-shot")
 
 
@@ -736,11 +721,12 @@ def reveal_eclipse():
     c = place(c, reverse(band(white(0.9, r), 300, 5000) * env_exp(0.9, 0.3)), 0.0, 0.35)
     T = 0.95
     c = place(c, impact_body(1.2, r, 130, 35, 0.35, crack=0.9, crack_band=(800, 6000), drive=3), T, 0.9)
-    c = place(c, shing(1.0, r, 2400, 1.2, 0.4), T, 0.5)
-    chord = choir_pad(2.2, [220, 261.6, 329.6, 440, 523.3, 659.3], r, 0.03) * env_exp(2.2, 0.9, 0.01)
-    c = place(c, chord, T, 0.3)
-    c = _arp(c, [1046, 1318, 1568, 2093, 2637, 3136, 4186], T + 0.05, 0.06, 0.4, decay=0.6, length=1.6, bright=0.3)
-    c = place(c, sparkle(2.2, r, 50, 3000, 12000, decay=1.2), T + 0.05, 0.35)
+    c = place(c, air_tail(0.8, r, 1200, 6000, 0.2), T, 0.35)
+    chord = choir_pad(2.2, [110, 164.8, 220, 261.6, 329.6, 440, 523.3], r, 0.03) * env_exp(2.2, 0.9, 0.01)
+    c = place(c, chord, T, 0.5)
+    c = place(c, sub_drop(90, 30, 1.2, 0.45, 2.5), T, 0.5)
+    c = _arp(c, [440, 523, 659, 880], T + 0.05, 0.09, 0.25, decay=0.6, length=1.6)
+    c = place(c, air_shimmer(2.2, r, 2500, 7000, 5) * env_exp(2.2, 0.7, 0.02), T + 0.05, 0.1)
     return reverb(c, r, decay=2.0, mix=0.35), dict(peak_at=T, kind="one-shot")
 
 
@@ -748,30 +734,30 @@ def reveal_eclipse():
 SOUNDS = {
     "magic/fire-cast": (fire_cast, "elemental", "Fire spell cast: ignition, roar and flame whoosh"),
     "magic/fire-hit": (fire_hit, "elemental", "Fire spell hit: explosion boom with crackle"),
-    "magic/ice-cast": (ice_cast, "elemental", "Ice spell cast: rising crystalline chimes and frost hiss"),
-    "magic/ice-hit": (ice_hit, "elemental", "Ice spell hit: crack and shattering shards"),
+    "magic/ice-cast": (ice_cast, "elemental", "Ice spell cast: rising frost hiss with a faint crystal glint"),
+    "magic/ice-hit": (ice_hit, "elemental", "Ice spell hit: ice crack, crunch and shattering shards"),
     "magic/lightning-cast": (lightning_cast, "elemental", "Lightning spell cast: crackling electric charge-up"),
     "magic/lightning-hit": (lightning_hit, "elemental", "Lightning spell hit: sharp thunder crack and zap"),
-    "magic/light-cast": (light_cast, "elemental", "Light spell cast: choir-like swell, chimes and sparkle"),
-    "magic/light-hit": (light_hit, "elemental", "Light spell hit: bright burst, radiant chord and chimes"),
+    "magic/light-cast": (light_cast, "elemental", "Light spell cast: warm choir-like pad swell and soft air"),
+    "magic/light-hit": (light_hit, "elemental", "Light spell hit: warm radiant burst, soft choir chord and air"),
     "magic/void-cast": (void_cast, "elemental", "Void spell cast: reversed whoosh into a dark drone"),
     "magic/void-hit": (void_hit, "elemental", "Void spell hit: inward suck then deep implosion boom"),
-    "magic/nature-cast": (nature_cast, "elemental", "Nature spell cast: leaf flutter and wooden pentatonic tones"),
-    "magic/nature-hit": (nature_hit, "elemental", "Nature spell hit: woody thud, leaf burst and chimes"),
+    "magic/nature-cast": (nature_cast, "elemental", "Nature spell cast: leaf rustle, wood creak and earthy low tones"),
+    "magic/nature-hit": (nature_hit, "elemental", "Nature spell hit: woody thunk, earth thud and leaf burst"),
     "projectiles/arrow-release": (arrow_release, "projectile", "Bowstring release twang with a short launch whoosh"),
     "projectiles/arrow-whoosh": (arrow_whoosh, "projectile", "Arrow flight whoosh with doppler-like pitch pass"),
-    "projectiles/arrow-hit": (arrow_hit, "projectile", "Arrow impact thunk into the target"),
+    "projectiles/arrow-hit": (arrow_hit, "projectile", "Arrow impact: wooden thunk and low thud into the target"),
     "beams/beam-charge": (beam_charge, "beam", "Beam charge-up riser"),
     "beams/beam-sustain": (beam_sustain, "beam", "Seamless looping beam sustain"),
     "beams/beam-end": (beam_end, "beam", "Beam cutoff and dissipation"),
     "auras/aura-flame": (aura_flame, "aura", "Seamless looping flame aura: roar, crackle and low rumble"),
-    "auras/aura-holy": (aura_holy, "aura", "Seamless looping holy/buff aura: warm pad, shimmer and bells"),
+    "auras/aura-holy": (aura_holy, "aura", "Seamless looping holy/buff aura: warm pad and soft breathy air"),
     "auras/aura-void": (aura_void, "aura", "Seamless looping void/dark aura: detuned drone and swirl"),
-    "ults/crescent-ultimate/charge": (ult_charge, "ultimate", "Ultimate charge-up with accelerating ticks"),
+    "ults/crescent-ultimate/charge": (ult_charge, "ultimate", "Ultimate charge-up: rising air and energy with soft warm pulses"),
     "ults/crescent-ultimate/chant-bed": (ult_chant_bed, "ultimate", "Musical bed under a chanted spell call (no voice)"),
     "ults/crescent-ultimate/cutin-sting": (ult_cutin_sting, "ultimate", "Cut-in sting: hit, brass-like stab and shimmer"),
     "ults/crescent-ultimate/release": (ult_release, "ultimate", "Ultimate release: huge crescent slash and boom"),
-    "ults/crescent-ultimate/aftermath": (ult_aftermath, "ultimate", "Aftermath rumble, debris and fading ring"),
+    "ults/crescent-ultimate/aftermath": (ult_aftermath, "ultimate", "Aftermath rumble, rubble debris and fading low tail"),
     "ults/crescent-ultimate/full-mix": (ult_full_mix, "ultimate", "Full ultimate sequence mix of all stems"),
     "ui/summon-portal": (ui_summon_portal, "ui", "Gacha summon: swirling portal charge and opening burst"),
     "ui/reveal-spark": (reveal_spark, "ui", "Rarity reveal sting: Spark (lowest)"),

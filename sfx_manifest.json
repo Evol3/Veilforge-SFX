@@ -25,7 +25,7 @@
       "sfx_hint": "rising whoosh with a heroic sparkle sting",
       "sound": "abilities/buff-power-up/sound.ogg",
       "master": "abilities/buff-power-up/sound.wav",
-      "sound_duration_s": 1.291,
+      "sound_duration_s": 1.224,
       "status": "sprite-synced"
     },
     {
@@ -178,7 +178,7 @@
       "sfx_hint": "short crisp tick/snap",
       "sound": "impacts/hit-spark/sound.ogg",
       "master": "impacts/hit-spark/sound.wav",
-      "sound_duration_s": 0.372,
+      "sound_duration_s": 0.366,
       "status": "sprite-synced"
     },
     {
@@ -244,7 +244,7 @@
       "sfx_hint": "crystal growth crunch, icy shatter on frames 4-5",
       "sound": "magic/ice-shard-burst/sound.ogg",
       "master": "magic/ice-shard-burst/sound.wav",
-      "sound_duration_s": 1.291,
+      "sound_duration_s": 1.205,
       "status": "sprite-synced"
     },
     {
@@ -289,7 +289,7 @@
       "sfx_hint": "creaking vines, leafy rustle, soft bloom chime",
       "sound": "magic/nature-thorn-bloom/sound.ogg",
       "master": "magic/nature-thorn-bloom/sound.wav",
-      "sound_duration_s": 1.168,
+      "sound_duration_s": 1.006,
       "status": "sprite-synced"
     },
     {
@@ -379,7 +379,7 @@
       "sfx_hint": "deep whoosh building to a heavy energy slice, crystalline shatter tail",
       "sound": "slashes/heavy-crescent-slash/sound.ogg",
       "master": "slashes/heavy-crescent-slash/sound.wav",
-      "sound_duration_s": 0.971,
+      "sound_duration_s": 0.834,
       "status": "sprite-synced"
     },
     {
@@ -401,7 +401,7 @@
       "sfx_hint": "quick airy blade swish, bright metallic ring on peak",
       "sound": "slashes/sword-slash-arc/sound.ogg",
       "master": "slashes/sword-slash-arc/sound.wav",
-      "sound_duration_s": 0.429,
+      "sound_duration_s": 0.414,
       "status": "sprite-synced"
     }
   ],
@@ -474,7 +474,7 @@
       "sound": "magic/ice-cast/sound.ogg",
       "category": "elemental",
       "type": "one-shot",
-      "duration_s": 0.976,
+      "duration_s": 0.975,
       "sprite": null,
       "status": "library (no sprite yet)"
     },
@@ -490,7 +490,7 @@
       "sound": "magic/light-cast/sound.ogg",
       "category": "elemental",
       "type": "one-shot",
-      "duration_s": 1.174,
+      "duration_s": 1.187,
       "sprite": null,
       "status": "library (no sprite yet)"
     },
@@ -522,7 +522,7 @@
       "sound": "magic/nature-cast/sound.ogg",
       "category": "elemental",
       "type": "one-shot",
-      "duration_s": 1.003,
+      "duration_s": 1.011,
       "sprite": null,
       "status": "library (no sprite yet)"
     },
@@ -530,7 +530,7 @@
       "sound": "magic/nature-hit/sound.ogg",
       "category": "elemental",
       "type": "one-shot",
-      "duration_s": 0.798,
+      "duration_s": 0.776,
       "sprite": null,
       "status": "library (no sprite yet)"
     },
@@ -578,7 +578,7 @@
       "sound": "ui/reveal-nova/sound.ogg",
       "category": "ui",
       "type": "one-shot",
-      "duration_s": 2.204,
+      "duration_s": 2.207,
       "sprite": null,
       "status": "library (no sprite yet)"
     },
@@ -586,7 +586,7 @@
       "sound": "ui/reveal-spark/sound.ogg",
       "category": "ui",
       "type": "one-shot",
-      "duration_s": 0.958,
+      "duration_s": 1.024,
       "sprite": null,
       "status": "library (no sprite yet)"
     },
@@ -594,7 +594,7 @@
       "sound": "ui/summon-portal/sound.ogg",
       "category": "ui",
       "type": "one-shot",
-      "duration_s": 2.583,
+      "duration_s": 2.582,
       "sprite": null,
       "status": "library (no sprite yet)"
     },
@@ -626,7 +626,7 @@
       "sound": "ults/crescent-ultimate/cutin-sting/sound.ogg",
       "category": "ultimate",
       "type": "one-shot",
-      "duration_s": 1.535,
+      "duration_s": 1.472,
       "sprite": null,
       "status": "library (no sprite yet)"
     },

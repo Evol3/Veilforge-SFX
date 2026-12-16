@@ -1,7 +1,7 @@
 {
   "name": "aura-holy",
   "category": "aura",
-  "description": "Seamless looping holy/buff aura: warm pad, shimmer and bells",
+  "description": "Seamless looping holy/buff aura: warm pad and soft breathy air",
   "sprite": null,
   "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
   "duration_s": 4.0,
@@ -10,7 +10,7 @@
   "type": "loop",
   "peak_at_s": null,
   "loudness_lufs": -16.0,
-  "true_peak_dbtp": -6.5,
+  "true_peak_dbtp": -7.4,
   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
   "license": "Original procedural work, no third-party material",
   "generator": "tools/build_core.py::aura_holy",

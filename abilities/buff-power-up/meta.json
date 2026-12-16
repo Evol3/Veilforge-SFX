@@ -24,7 +24,7 @@
     }
   },
   "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
-  "duration_s": 1.291,
+  "duration_s": 1.224,
   "sample_rate": 48000,
   "channels": 2,
   "type": "one-shot",

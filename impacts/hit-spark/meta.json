@@ -1,7 +1,7 @@
 {
   "name": "hit-spark",
   "category": "impact",
-  "description": "Light hit spark: crisp smack and sparkle",
+  "description": "Light hit spark: crisp smack with a short airy tail",
   "sprite": {
     "repo": "Evol3/Veilforge-Attacks",
     "path": "impacts/hit-spark",
@@ -30,7 +30,7 @@
     }
   },
   "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
-  "duration_s": 0.372,
+  "duration_s": 0.366,
   "sample_rate": 48000,
   "channels": 2,
   "type": "one-shot",

@@ -1,7 +1,7 @@
 {
   "name": "double-x-slash",
   "category": "slash",
-  "description": "Two crossing slashes then a cross flash with sparkle",
+  "description": "Two crossing slashes then a cross flash with a short airy blade shing",
   "sprite": {
     "repo": "Evol3/Veilforge-Attacks",
     "path": "slashes/double-x-slash",
@@ -37,7 +37,7 @@
   "channels": 2,
   "type": "one-shot",
   "loudness_lufs": -14.0,
-  "true_peak_dbtp": -2.7,
+  "true_peak_dbtp": -3.2,
   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
   "license": "Original procedural work, no third-party material",
   "generator": "tools/build_sprites.py::double_x_slash"

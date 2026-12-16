@@ -1,7 +1,7 @@
 {
   "name": "crescent-ultimate/charge",
   "category": "ultimate",
-  "description": "Ultimate charge-up with accelerating ticks",
+  "description": "Ultimate charge-up: rising air and energy with soft warm pulses",
   "sprite": null,
   "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
   "duration_s": 2.41,

@@ -10,7 +10,7 @@
   "type": "one-shot",
   "peak_at_s": 0.95,
   "loudness_lufs": -18.0,
-  "true_peak_dbtp": -7.0,
+  "true_peak_dbtp": -3.3,
   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
   "license": "Original procedural work, no third-party material",
   "generator": "tools/build_core.py::reveal_eclipse"

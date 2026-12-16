@@ -1,7 +1,7 @@
 {
   "name": "crescent-ultimate/aftermath",
   "category": "ultimate",
-  "description": "Aftermath rumble, debris and fading ring",
+  "description": "Aftermath rumble, rubble debris and fading low tail",
   "sprite": null,
   "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
   "duration_s": 2.624,

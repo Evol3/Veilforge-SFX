@@ -1,7 +1,7 @@
 {
   "name": "arrow-hit",
   "category": "projectile",
-  "description": "Arrow impact thunk into the target",
+  "description": "Arrow impact: wooden thunk and low thud into the target",
   "sprite": null,
   "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
   "duration_s": 0.36,

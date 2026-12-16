@@ -324,3 +324,89 @@ def mix(*layers):
     for x in st:
         out[: len(x)] += x
     return out
+
+
+# ---------------------------------------------------------------- non-metallic body layers (added in the de-clink pass)
+def air_tail(dur, rng, lo=1500, hi=7000, tau=0.08):
+    """Soft airy swish tail (no pitched ring)."""
+    return band(white(dur, rng), lo, hi) * env_exp(dur, tau, attack=0.003)
+
+
+def rubble(dur, rng, count=14, lo=150, hi=1600, tau=0.05, spread=None, seed_decay=3.0):
+    """Dull dirt/rubble scatter: short low-mid noise puffs, no pitched partials."""
+    n = n_samples(dur)
+    y = np.zeros(n)
+    spread = spread if spread is not None else dur * 0.8
+    for i in range(count):
+        u = rng.uniform(0, 1) ** 1.3
+        p = n_samples(spread * u)
+        g = noise_burst(0.06, rng, lo * rng.uniform(0.8, 1.2), hi * rng.uniform(0.7, 1.1), tau * rng.uniform(0.5, 1.2))
+        a = rng.uniform(0.3, 1.0) * np.exp(-seed_decay * u)
+        m = min(len(g), n - p)
+        if m > 0:
+            y[p:p + m] += a * g[:m]
+    return y / (np.max(np.abs(y)) + 1e-9)
+
+
+def wood_thunk(dur, rng, f=190, tau=0.05):
+    """Wooden knock: low damped body (harmonic-ish, fast decay) plus a dull noise knock."""
+    t = t_axis(dur)
+    body = (np.sin(2 * np.pi * f * t) * np.exp(-t / tau)
+            + 0.35 * np.sin(2 * np.pi * f * 2.0 * t) * np.exp(-t / (tau * 0.5))
+            + 0.12 * np.sin(2 * np.pi * f * 3.0 * t) * np.exp(-t / (tau * 0.3)))
+    knock = band(white(dur, rng), 200, 1500) * env_exp(dur, 0.012, attack=0.0005)
+    return body + 0.6 * knock
+
+
+def creak(dur, rng, f0=160, f1=300):
+    """Wood/vine creak: stepped, rough low tone."""
+    t = t_axis(dur)
+    f = glide(f0, f1, dur, 0.7) * (1 + 0.03 * np.sin(2 * np.pi * 9 * t))
+    y = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    y = y * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 23 * t))) * np.linspace(0.3, 1, len(t))
+    y += 0.3 * band(white(dur, rng), 300, 2000) * (0.5 + 0.5 * np.sin(2 * np.pi * 17 * t))
+    return band(y, 120, 1800)
+
+
+def ice_crunch(dur, rng, tau=0.03):
+    """Icy crack/crunch: crisp high noise crack with a short brittle body, no ringing."""
+    crack = band(white(dur, rng), 1800, 11000) * env_exp(dur, tau, attack=0.0004)
+    body = band(white(dur, rng), 500, 2500) * env_exp(dur, tau * 2.5, attack=0.001)
+    return crack + 0.5 * body
+
+
+def crystal_touch(f, dur, decay=0.05):
+    """Very subtle, short glassy tone for ice only."""
+    t = t_axis(dur)
+    y = np.sin(2 * np.pi * f * t) * np.exp(-t / decay)
+    a = max(n_samples(0.002), 1)
+    y[:a] *= np.linspace(0, 1, a)
+    return y
+
+
+def soft_note(f, dur, decay=0.25, attack=0.012):
+    """Warm mallet/pad-like note for UI: sine + soft octave, gentle attack, no FM clang."""
+    t = t_axis(dur)
+    y = np.sin(2 * np.pi * f * t) + 0.22 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t / (decay * 0.6))
+    y += 0.06 * np.sin(2 * np.pi * 3 * f * t) * np.exp(-t / (decay * 0.3))
+    e = np.exp(-t / decay)
+    a = max(n_samples(attack), 1)
+    e[:a] *= np.linspace(0, 1, a) ** 1.5
+    r = min(n_samples(0.03), len(y))
+    e[-r:] *= np.linspace(1, 0, r)
+    return y * e
+
+
+def warm_tick(dur, rng, f=900):
+    """Soft low pulse tick (energy pulse), replaces bell ticks."""
+    t = t_axis(dur)
+    y = np.sin(2 * np.pi * f * t) * env_exp(dur, 0.025, attack=0.003)
+    y += 0.5 * band(white(dur, rng), 300, 1800) * env_exp(dur, 0.015, attack=0.002)
+    return y
+
+
+def air_shimmer(dur, rng, lo=2500, hi=8000, rate=7.0):
+    """Breathy shimmer: amplitude-modulated air noise, unpitched."""
+    t = t_axis(dur)
+    n = band(white(dur, rng), lo, hi)
+    return n * (0.55 + 0.45 * np.sin(2 * np.pi * rate * t + 1.3 * np.sin(2 * np.pi * 1.7 * t)))

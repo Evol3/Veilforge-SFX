@@ -39,7 +39,7 @@
   "channels": 2,
   "type": "one-shot",
   "loudness_lufs": -14.0,
-  "true_peak_dbtp": -2.8,
+  "true_peak_dbtp": -3.0,
   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
   "license": "Original procedural work, no third-party material",
   "generator": "tools/build_sprites.py::radiant_beam",
