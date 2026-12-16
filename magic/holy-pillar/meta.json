@@ -1,0 +1,42 @@
+{
+  "name": "holy-pillar",
+  "category": "elemental",
+  "description": "Holy pillar: magic-circle shimmer, radiant pillar burst, chime cross flash",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "magic/holy-pillar",
+    "skill_name": "Seraph Judgement",
+    "chant": "Light of the heavens, pass judgement!",
+    "frames": 8,
+    "fps": 12,
+    "frame_ms": 83.33,
+    "sprite_duration_ms": 667,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 3,
+      "end": 7,
+      "hits": [
+        2
+      ]
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.25,
+      "end": 0.5833,
+      "hits": [
+        0.1667
+      ]
+    }
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "duration_s": 1.591,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "one-shot",
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -4.4,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_sprites.py::holy_pillar"
+}

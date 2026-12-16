@@ -1,0 +1,19 @@
+{
+  "name": "aura-void",
+  "category": "aura",
+  "description": "Seamless looping void/dark aura: detuned drone and swirl",
+  "sprite": null,
+  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
+  "duration_s": 4.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "loop",
+  "peak_at_s": null,
+  "loudness_lufs": -16.0,
+  "true_peak_dbtp": -3.4,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_core.py::aura_void",
+  "loop_start_s": 0.0,
+  "loop_end_s": 4.0
+}

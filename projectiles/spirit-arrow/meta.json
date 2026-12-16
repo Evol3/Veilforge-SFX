@@ -1,0 +1,36 @@
+{
+  "name": "spirit-arrow",
+  "category": "projectile",
+  "description": "Seamless spirit arrow flight loop (pair with release and hit-spark)",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "projectiles/spirit-arrow",
+    "skill_name": "Azure Wing Arrow",
+    "chant": null,
+    "frames": 8,
+    "fps": 12,
+    "frame_ms": 83.33,
+    "sprite_duration_ms": 667,
+    "loop": true,
+    "sync_frames": {
+      "loop_start": 0,
+      "end": 7
+    },
+    "sync_seconds": {
+      "loop_start": 0.0,
+      "end": 0.5833
+    }
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "duration_s": 0.667,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "loop",
+  "loudness_lufs": -16.0,
+  "true_peak_dbtp": -7.3,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_sprites.py::spirit_arrow",
+  "loop_start_s": 0.0,
+  "loop_end_s": 0.667
+}

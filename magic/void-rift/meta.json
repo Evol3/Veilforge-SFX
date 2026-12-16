@@ -1,0 +1,44 @@
+{
+  "name": "void-rift",
+  "category": "elemental",
+  "description": "Void rift: tearing swell, maw opens with implosion, burst",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "magic/void-rift",
+    "skill_name": "Abyssal Maw",
+    "chant": "Open, gate of the endless night!",
+    "frames": 8,
+    "fps": 12,
+    "frame_ms": 83.33,
+    "sprite_duration_ms": 667,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 3,
+      "end": 7,
+      "hits": [
+        2,
+        3
+      ]
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.25,
+      "end": 0.5833,
+      "hits": [
+        0.1667,
+        0.25
+      ]
+    }
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "duration_s": 1.491,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "one-shot",
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -1.6,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_sprites.py::void_rift"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "battle-aura-gold",
+  "category": "aura",
+  "description": "Seamless golden flame aura loop with swell on the pulse frame",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "auras/battle-aura-gold",
+    "skill_name": "Sovereign Flame Aura",
+    "chant": "Awaken, blood of the hero!",
+    "frames": 8,
+    "fps": 10,
+    "frame_ms": 100.0,
+    "sprite_duration_ms": 800,
+    "loop": true,
+    "sync_frames": {
+      "loop_start": 0,
+      "pulse": 4,
+      "end": 7
+    },
+    "sync_seconds": {
+      "loop_start": 0.0,
+      "pulse": 0.4,
+      "end": 0.7
+    }
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "duration_s": 1.6,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "loop",
+  "loudness_lufs": -16.0,
+  "true_peak_dbtp": -4.8,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_sprites.py::battle_aura_gold",
+  "loop_start_s": 0.0,
+  "loop_end_s": 1.6,
+  "pulse_times_s": [
+    0.4,
+    1.2
+  ]
+}

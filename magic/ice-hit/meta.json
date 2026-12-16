@@ -1,0 +1,17 @@
+{
+  "name": "ice-hit",
+  "category": "elemental",
+  "description": "Ice spell hit: crack and shattering shards",
+  "sprite": null,
+  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
+  "duration_s": 1.024,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "one-shot",
+  "peak_at_s": 0.0,
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -2.5,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_core.py::ice_hit"
+}

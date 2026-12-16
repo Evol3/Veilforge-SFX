@@ -1,0 +1,42 @@
+{
+  "name": "fire-burst",
+  "category": "elemental",
+  "description": "Fire burst: ignition spark, explosion boom, flame crackle",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "magic/fire-burst",
+    "skill_name": "Crimson Nova",
+    "chant": "Blaze of the crimson sun, burn all to ash!",
+    "frames": 8,
+    "fps": 14,
+    "frame_ms": 71.43,
+    "sprite_duration_ms": 571,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 2,
+      "end": 7,
+      "hits": [
+        1
+      ]
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.1429,
+      "end": 0.5,
+      "hits": [
+        0.0714
+      ]
+    }
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "duration_s": 1.295,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "one-shot",
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -2.7,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_sprites.py::fire_burst"
+}
