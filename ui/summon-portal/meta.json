@@ -1,0 +1,17 @@
+{
+  "name": "summon-portal",
+  "category": "ui",
+  "description": "Gacha summon: swirling portal charge and opening burst",
+  "sprite": null,
+  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
+  "duration_s": 2.583,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "one-shot",
+  "peak_at_s": 1.8,
+  "loudness_lufs": -18.0,
+  "true_peak_dbtp": -7.3,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_core.py::ui_summon_portal"
+}

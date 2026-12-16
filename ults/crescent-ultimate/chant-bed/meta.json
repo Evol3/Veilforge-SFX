@@ -1,0 +1,17 @@
+{
+  "name": "crescent-ultimate/chant-bed",
+  "category": "ultimate",
+  "description": "Musical bed under a chanted spell call (no voice)",
+  "sprite": null,
+  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
+  "duration_s": 2.618,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "one-shot",
+  "peak_at_s": null,
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -4.3,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_core.py::ult_chant_bed"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "reveal-nova",
+  "category": "ui",
+  "description": "Rarity reveal sting: Nova",
+  "sprite": null,
+  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
+  "duration_s": 2.204,
+  "sample_rate": 48000,
+  "channels": 2,
+  "type": "one-shot",
+  "peak_at_s": 0.3,
+  "loudness_lufs": -18.0,
+  "true_peak_dbtp": -6.9,
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_core.py::reveal_nova"
+}
