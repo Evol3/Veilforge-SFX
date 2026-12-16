@@ -15,67 +15,90 @@ Each sound folder holds `sound.wav` (48 kHz master), `sound.ogg` (in-game), and 
 ## Notes for other agents
 Claude, Gemini and Forge FX also work on Veilforge. Read `NOTES.md` before changing anything here, and add a line there about what you changed.
 
-## Index (2026-12-16, Echo SFX)
+## Index (2026-12-16, Echo SFX, schema v2)
 
-Mapping of every sprite to its sound: [sfx_manifest.json](sfx_manifest.json). Rebuild with the scripts in tools/ (needs numpy, scipy, pyloudnorm, matplotlib and ffmpeg).
-Each sound folder has sound.wav (48 kHz stereo master), sound.ogg (game) and meta.json (timing, loudness, source, licence).
+Coverage and mapping: [sfx_manifest.json](sfx_manifest.json). Runtime handoff for Claude (events, variants, randomisation, loops with intro/outro, buses, ducking, timelines, gacha switch): [sfx_events.json](sfx_events.json). Rebuild: tools/build_core.py, tools/build_sprites.py, tools/build_signature.py, then tools/make_manifest.py (needs numpy, scipy, pyloudnorm, soundfile, matplotlib, ffmpeg).
+Each sound folder has sound.wav (48 kHz master), sound.ogg (game; mono for frequent combat sounds), extra variants sound_02.ogg ... and meta.json (role, bus, element, loudness, phone and mono checks, timing, variants, randomisation, loop points, licence). Loops also have intro/ and outro/.
+Loudness is set by role (basic < cast < skill < heavy < crit < signature < ultimate; loops and UI lower) and baked into the files.
 
 ### Sprite-synced sounds (same path as Veilforge-Attacks)
 
-| Sprite | Skill | Sound |
-|---|---|---|
-| abilities/buff-power-up | Valor Ascend | abilities/buff-power-up/sound.ogg |
-| abilities/charge-up | Limit Surge | abilities/charge-up/sound.ogg |
-| abilities/debuff-curse | Hexbind Brand | abilities/debuff-curse/sound.ogg |
-| auras/battle-aura-gold | Sovereign Flame Aura | auras/battle-aura-gold/sound.ogg |
-| beams/radiant-beam | Solaris Ray | beams/radiant-beam/sound.ogg + beams/radiant-beam/sustain-loop/sound.ogg |
-| impacts/critical-hit-flash | Fatal Bloom | impacts/critical-hit-flash/sound.ogg |
-| impacts/heavy-impact-burst | Thunderous Ruin | impacts/heavy-impact-burst/sound.ogg |
-| impacts/hit-spark | Spark Kiss | impacts/hit-spark/sound.ogg |
-| magic/fire-burst | Crimson Nova | magic/fire-burst/sound.ogg |
-| magic/holy-pillar | Seraph Judgement | magic/holy-pillar/sound.ogg |
-| magic/ice-shard-burst | Glacial Spire | magic/ice-shard-burst/sound.ogg |
-| magic/lightning-strike | Heaven Splitter | magic/lightning-strike/sound.ogg |
-| magic/nature-thorn-bloom | Thornbloom Waltz | magic/nature-thorn-bloom/sound.ogg |
-| magic/void-rift | Abyssal Maw | magic/void-rift/sound.ogg |
-| projectiles/spirit-arrow | Azure Wing Arrow | projectiles/spirit-arrow/sound.ogg + projectiles/arrow-release/sound.ogg, projectiles/arrow-hit/sound.ogg |
-| slashes/double-x-slash | Twin Fang Cross | slashes/double-x-slash/sound.ogg |
-| slashes/heavy-crescent-slash | Crescent Rend | slashes/heavy-crescent-slash/sound.ogg |
-| slashes/sword-slash-arc | Moonedge Cut | slashes/sword-slash-arc/sound.ogg |
+| Sprite | Skill | Element | Role | Variants | Extra sounds |
+|---|---|---|---|---|---|
+| abilities/buff-power-up | Valor Ascend | light | status | 1 |  |
+| abilities/charge-up | Limit Surge | neutral | status | 1 |  |
+| abilities/debuff-curse | Hexbind Brand | void | status | 1 |  |
+| auras/battle-aura-gold | Sovereign Flame Aura | flame | loop | 1 |  |
+| beams/radiant-beam | Solaris Ray | light | skill | 1 | beams/beam-charge, beams/radiant-beam/sustain-loop, beams/beam-end |
+| impacts/critical-hit-flash | Fatal Bloom | neutral | crit | 2 |  |
+| impacts/heavy-impact-burst | Thunderous Ruin | neutral | heavy | 2 |  |
+| impacts/hit-spark | Spark Kiss | neutral | basic | 4 |  |
+| magic/fire-burst | Crimson Nova | flame | skill | 1 |  |
+| magic/holy-pillar | Seraph Judgement | light | skill | 1 |  |
+| magic/ice-shard-burst | Glacial Spire | ice | skill | 1 |  |
+| magic/lightning-strike | Heaven Splitter | storm | skill | 1 |  |
+| magic/nature-thorn-bloom | Thornbloom Waltz | bloom | skill | 1 |  |
+| magic/void-rift | Abyssal Maw | void | skill | 1 |  |
+| projectiles/spirit-arrow | Azure Wing Arrow | neutral | loop | 1 | projectiles/arrow-release, projectiles/arrow-hit |
+| signature/beniko-ran/crimson-phoenix-ascension | Crimson Phoenix Ascension | flame | signature | 1 |  |
+| signature/emiri-hisui/jade-tempest-cleave | Jade Tempest Cleave | bloom | signature | 1 |  |
+| signature/garan/planet-bead | Planet Bead | bloom | signature | 1 |  |
+| signature/homura-infernum/dragonwake | Dragonwake | flame | signature | 1 |  |
+| signature/hotaru-ame/firefly-rain | Hotaru Ame: Firefly Rain | light | signature | 1 |  |
+| signature/jin-kurogane/rain-cut | Rain Cut | flame | signature | 1 |  |
+| signature/kohaku/ribbon-theft | Ribbon Theft | bloom | signature | 1 |  |
+| signature/kuroha/mute-hook | Mute Hook | void | signature | 1 |  |
+| signature/mao-enka/enka-ranbu | Enka Ranbu: Flame-Flower Wild Dance | neutral | signature | 1 |  |
+| signature/mio-aoba/verdant-tide | Verdant Tide Breaker | tide | signature | 1 |  |
+| signature/mizuki/third-tide | Third Tide | tide | ultimate | 1 |  |
+| signature/nyxara-mikazuki/moonfall | Moonfall | void | ultimate | 1 |  |
+| signature/nyxara-mikazuki/moonhunt-eclipse-charge | Moonhunt Eclipse | void | signature | 1 |  |
+| signature/renka-kuro/ruby-lotus-severance | Ruby Lotus Severance | neutral | signature | 1 |  |
+| signature/seraphine-shion/unwritten-end | Unwritten End | bloom | signature | 1 |  |
+| signature/shiden/ash-line | Ash Line | storm | signature | 1 |  |
+| signature/shirase-kuren/crimson-requiem | Crimson Requiem | neutral | signature | 1 |  |
+| signature/vorr/star-chain | Star Chain | storm | signature | 1 |  |
+| slashes/double-x-slash | Twin Fang Cross | neutral | skill | 3 |  |
+| slashes/heavy-crescent-slash | Crescent Rend | neutral | skill | 3 |  |
+| slashes/sword-slash-arc | Moonedge Cut | neutral | basic | 4 |  |
 
 ### Library sounds (no sprite yet)
 
-| Sound | Category | Type | Length (s) |
-|---|---|---|---|
-| auras/aura-flame/sound.ogg | aura | loop | 3.0 |
-| auras/aura-holy/sound.ogg | aura | loop | 4.0 |
-| auras/aura-void/sound.ogg | aura | loop | 4.0 |
-| beams/beam-charge/sound.ogg | beam | one-shot | 1.415 |
-| beams/beam-end/sound.ogg | beam | one-shot | 0.924 |
-| beams/beam-sustain/sound.ogg | beam | loop | 2.0 |
-| magic/fire-cast/sound.ogg | elemental | one-shot | 0.906 |
-| magic/fire-hit/sound.ogg | elemental | one-shot | 1.224 |
-| magic/ice-cast/sound.ogg | elemental | one-shot | 0.975 |
-| magic/ice-hit/sound.ogg | elemental | one-shot | 1.024 |
-| magic/light-cast/sound.ogg | elemental | one-shot | 1.187 |
-| magic/light-hit/sound.ogg | elemental | one-shot | 1.224 |
-| magic/lightning-cast/sound.ogg | elemental | one-shot | 0.703 |
-| magic/lightning-hit/sound.ogg | elemental | one-shot | 0.85 |
-| magic/nature-cast/sound.ogg | elemental | one-shot | 1.011 |
-| magic/nature-hit/sound.ogg | elemental | one-shot | 0.776 |
-| magic/void-cast/sound.ogg | elemental | one-shot | 1.107 |
-| magic/void-hit/sound.ogg | elemental | one-shot | 1.224 |
-| projectiles/arrow-whoosh/sound.ogg | projectile | one-shot | 0.449 |
-| ui/reveal-blaze/sound.ogg | ui | one-shot | 1.524 |
-| ui/reveal-eclipse/sound.ogg | ui | one-shot | 3.424 |
-| ui/reveal-nova/sound.ogg | ui | one-shot | 2.207 |
-| ui/reveal-spark/sound.ogg | ui | one-shot | 1.024 |
-| ui/summon-portal/sound.ogg | ui | one-shot | 2.582 |
-| ults/crescent-ultimate/aftermath/sound.ogg | ultimate | one-shot | 2.624 |
-| ults/crescent-ultimate/chant-bed/sound.ogg | ultimate | one-shot | 2.618 |
-| ults/crescent-ultimate/charge/sound.ogg | ultimate | one-shot | 2.41 |
-| ults/crescent-ultimate/cutin-sting/sound.ogg | ultimate | one-shot | 1.472 |
-| ults/crescent-ultimate/full-mix/sound.ogg | ultimate | one-shot | 8.157 |
-| ults/crescent-ultimate/release/sound.ogg | ultimate | one-shot | 2.207 |
+| Sound | Element | Role | Type | Variants | Length (s) |
+|---|---|---|---|---|---|
+| auras/aura-flame | flame | loop | loop | 1 | 3.0 |
+| auras/aura-holy | light | loop | loop | 1 | 4.0 |
+| auras/aura-tide | tide | loop | loop | 1 | 4.0 |
+| auras/aura-void | void | loop | loop | 1 | 4.0 |
+| beams/beam-sustain | neutral | loop | loop | 1 | 2.0 |
+| magic/fire-cast | flame | cast | one-shot | 2 | 0.906 |
+| magic/fire-hit | flame | skill | one-shot | 3 | 0.79 |
+| magic/ice-cast | ice | cast | one-shot | 2 | 0.975 |
+| magic/ice-hit | ice | skill | one-shot | 3 | 1.024 |
+| magic/light-cast | light | cast | one-shot | 2 | 1.187 |
+| magic/light-hit | light | skill | one-shot | 3 | 1.124 |
+| magic/lightning-cast | storm | cast | one-shot | 2 | 0.703 |
+| magic/lightning-hit | storm | skill | one-shot | 3 | 0.85 |
+| magic/nature-cast | bloom | cast | one-shot | 2 | 1.011 |
+| magic/nature-hit | bloom | skill | one-shot | 3 | 0.824 |
+| magic/tide-cast | tide | cast | one-shot | 2 | 1.022 |
+| magic/tide-hit | tide | skill | one-shot | 3 | 1.024 |
+| magic/void-cast | void | cast | one-shot | 2 | 1.107 |
+| magic/void-hit | void | skill | one-shot | 3 | 1.124 |
+| projectiles/arrow-whoosh | neutral | flight | one-shot | 2 | 0.449 |
+| ui/reveal-blaze | neutral | gacha | one-shot | 1 | 1.524 |
+| ui/reveal-eclipse | neutral | gacha | one-shot | 1 | 3.496 |
+| ui/reveal-nova | neutral | gacha | one-shot | 1 | 2.214 |
+| ui/reveal-spark | neutral | gacha | one-shot | 1 | 1.024 |
+| ui/summon-portal | neutral | gacha | one-shot | 1 | 2.582 |
+| ults/crescent-ultimate/aftermath | neutral | ult_stem | one-shot | 1 | 2.624 |
+| ults/crescent-ultimate/chant-bed | neutral | ult_stem | one-shot | 1 | 2.611 |
+| ults/crescent-ultimate/charge | neutral | ult_stem | one-shot | 1 | 2.41 |
+| ults/crescent-ultimate/cutin-sting | neutral | ult_stem | one-shot | 1 | 1.472 |
+| ults/crescent-ultimate/full-mix | neutral | ultimate | one-shot | 1 | 8.157 |
+| ults/crescent-ultimate/release | neutral | ultimate | one-shot | 1 | 2.316 |
 
-All sounds are procedural synthesis by Echo SFX (no recorded or generated samples).
+### Sprites still without a sound
+
+gacha/card-flip-shine, gacha/reveal-lr, gacha/reveal-sr, gacha/reveal-ssr, gacha/reveal-ur, gacha/summon-circle, particles/ember-mote, particles/ink-petal, particles/rift-mote, particles/shard-pickup, particles/snowflake, stage/ash-fall, stage/boss-aura-rift, stage/enemy-dissolve-ash, stage/festival-lantern-sparks, stage/rain, stage/snowfall-frost, stage/stage-entry-rift, stage/void-wisps, status/atk-up, status/burn, status/frozen, status/guard-break, status/heal-sparkle, status/level-up, status/riptide-mark, status/star-up
+

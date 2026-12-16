@@ -1,18 +1,67 @@
 {
   "generated_by": "tools/make_manifest.py",
-  "naming": "Sprite-matched sounds use the same <category>/<effect-id> path as Veilforge-Attacks (kebab-case). Library sounds with no sprite yet use kebab-case category/effect names.",
-  "playback": "Sprite-synced sounds start at sprite frame 0; their transients sit on sync.hits / sync.peak.",
+  "schema_version": 2,
+  "naming": "Sprite-matched sounds use the same path as Veilforge-Attacks (category/effect, signature/character/effect). Library sounds without a sprite use kebab-case category/effect names. Variants are sound.ogg, sound_02.ogg, ...",
+  "playback": "Sprite-synced sounds start at sprite frame 0; transients sit on sync.hits / sync.peak. Runtime rules are in sfx_events.json.",
+  "elements": "element uses game ids flame/tide/storm/void/bloom (+ light/ice/neutral); folder names are unchanged (fire-*, lightning-*, nature-*).",
   "counts": {
-    "sprites": 18,
-    "sprites_with_sound": 18,
-    "sounds_total": 51,
-    "library_sounds_without_sprite": 30
+    "sprites": 63,
+    "sprites_with_sound": 36,
+    "sprites_missing_sound": 27,
+    "sounds_total": 72,
+    "library_sounds_without_sprite": 31
+  },
+  "sprites_missing_sound": [
+    "gacha/card-flip-shine",
+    "gacha/reveal-lr",
+    "gacha/reveal-sr",
+    "gacha/reveal-ssr",
+    "gacha/reveal-ur",
+    "gacha/summon-circle",
+    "particles/ember-mote",
+    "particles/ink-petal",
+    "particles/rift-mote",
+    "particles/shard-pickup",
+    "particles/snowflake",
+    "stage/ash-fall",
+    "stage/boss-aura-rift",
+    "stage/enemy-dissolve-ash",
+    "stage/festival-lantern-sparks",
+    "stage/rain",
+    "stage/snowfall-frost",
+    "stage/stage-entry-rift",
+    "stage/void-wisps",
+    "status/atk-up",
+    "status/burn",
+    "status/frozen",
+    "status/guard-break",
+    "status/heal-sparkle",
+    "status/level-up",
+    "status/riptide-mark",
+    "status/star-up"
+  ],
+  "gacha_rarity_mapping": {
+    "sprite_rarities": [
+      "lr",
+      "sr",
+      "ssr",
+      "ur"
+    ],
+    "sound_tiers_low_to_high": [
+      "spark",
+      "blaze",
+      "nova",
+      "eclipse"
+    ],
+    "mapping": null,
+    "note": "Not decided yet: Forge FX reveal sprites use sr/ssr/ur/lr, the reveal stings use spark/blaze/nova/eclipse. Fill this in when the gacha sounds for batch 3 are built; nothing here assumes a mapping."
   },
   "sprites": [
     {
       "sprite": "abilities/buff-power-up",
       "skill_name": "Valor Ascend",
       "chant": null,
+      "element": "fire",
       "frames": 8,
       "fps": 12,
       "duration_ms": 667,
@@ -23,15 +72,20 @@
         "end": 7
       },
       "sfx_hint": "rising whoosh with a heroic sparkle sting",
-      "sound": "abilities/buff-power-up/sound.ogg",
-      "master": "abilities/buff-power-up/sound.wav",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.abilities.buff-power-up",
+      "sound_role": "status",
+      "sound_element": "light",
+      "sound_type": "one-shot",
       "sound_duration_s": 1.224,
-      "status": "sprite-synced"
+      "sound_variants": 1,
+      "sound": "abilities/buff-power-up"
     },
     {
       "sprite": "abilities/charge-up",
       "skill_name": "Limit Surge",
       "chant": "My soul, burn brighter!",
+      "element": "light",
       "frames": 8,
       "fps": 14,
       "duration_ms": 571,
@@ -45,15 +99,20 @@
         ]
       },
       "sfx_hint": "rising pitch power-up hum, burst on hit frame",
-      "sound": "abilities/charge-up/sound.ogg",
-      "master": "abilities/charge-up/sound.wav",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.abilities.charge-up",
+      "sound_role": "status",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
       "sound_duration_s": 1.195,
-      "status": "sprite-synced"
+      "sound_variants": 1,
+      "sound": "abilities/charge-up"
     },
     {
       "sprite": "abilities/debuff-curse",
       "skill_name": "Hexbind Brand",
       "chant": "Be bound by the chains of ruin.",
+      "element": "void",
       "frames": 8,
       "fps": 10,
       "duration_ms": 800,
@@ -64,15 +123,20 @@
         "end": 7
       },
       "sfx_hint": "low ominous chime, chain rattle, sinking drone",
-      "sound": "abilities/debuff-curse/sound.ogg",
-      "master": "abilities/debuff-curse/sound.wav",
-      "sound_duration_s": 1.524,
-      "status": "sprite-synced"
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.abilities.debuff-curse",
+      "sound_role": "status",
+      "sound_element": "void",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.418,
+      "sound_variants": 1,
+      "sound": "abilities/debuff-curse"
     },
     {
       "sprite": "auras/battle-aura-gold",
       "skill_name": "Sovereign Flame Aura",
       "chant": "Awaken, blood of the hero!",
+      "element": "light",
       "frames": 8,
       "fps": 10,
       "duration_ms": 800,
@@ -83,15 +147,20 @@
         "end": 7
       },
       "sfx_hint": "loop: low roaring flame rumble with a soft swell on the pulse frame",
-      "sound": "auras/battle-aura-gold/sound.ogg",
-      "master": "auras/battle-aura-gold/sound.wav",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.auras.battle-aura-gold",
+      "sound_role": "loop",
+      "sound_element": "flame",
+      "sound_type": "loop",
       "sound_duration_s": 1.6,
-      "status": "sprite-synced"
+      "sound_variants": 1,
+      "sound": "auras/battle-aura-gold"
     },
     {
       "sprite": "beams/radiant-beam",
       "skill_name": "Solaris Ray",
       "chant": "Gather, light of a thousand suns!",
+      "element": "light",
       "frames": 8,
       "fps": 14,
       "duration_ms": 571,
@@ -107,18 +176,174 @@
         ]
       },
       "sfx_hint": "charge whine, sustained bright beam hum (hits 2-4), fizzle out",
-      "sound": "beams/radiant-beam/sound.ogg",
-      "master": "beams/radiant-beam/sound.wav",
-      "sound_duration_s": 1.192,
       "status": "sprite-synced",
+      "sound_event_id": "sfx.beams.radiant-beam",
+      "sound_role": "skill",
+      "sound_element": "light",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.192,
+      "sound_variants": 1,
+      "sound": "beams/radiant-beam",
       "extra_sounds": [
-        "beams/radiant-beam/sustain-loop/sound.ogg"
+        {
+          "sound": "beams/beam-charge",
+          "event_id": "sfx.beams.beam-charge",
+          "role": "cast",
+          "element": "neutral",
+          "type": "one-shot",
+          "duration_s": 1.415,
+          "variants": 1
+        },
+        {
+          "sound": "beams/radiant-beam/sustain-loop",
+          "event_id": "sfx.beams.radiant-beam.sustain-loop",
+          "role": "loop",
+          "element": "light",
+          "type": "loop",
+          "duration_s": null,
+          "variants": 1,
+          "alias_of": "beams/beam-sustain"
+        },
+        {
+          "sound": "beams/beam-end",
+          "event_id": "sfx.beams.beam-end",
+          "role": "skill",
+          "element": "neutral",
+          "type": "one-shot",
+          "duration_s": 0.924,
+          "variants": 1
+        }
       ]
+    },
+    {
+      "sprite": "gacha/card-flip-shine",
+      "skill_name": "Fortune Gleam",
+      "chant": null,
+      "element": "light",
+      "frames": 10,
+      "fps": 20,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 4,
+        "hits": [
+          4
+        ],
+        "end": 9
+      },
+      "sfx_hint": "quick glassy swish across frames 1-7 with a tiny ting on the corner sparkle (frame 7)",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "gacha/reveal-lr",
+      "skill_name": "Moonhunt Eclipse Apotheosis",
+      "chant": "Bow, for the moon has chosen you.",
+      "element": "void",
+      "frames": 20,
+      "fps": 16,
+      "duration_ms": 1250,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 7,
+        "hits": [
+          7,
+          8
+        ],
+        "end": 19
+      },
+      "sfx_hint": "silence and a deep heartbeat as the eclipse forms (0-6), a rising shimmer on the diamond-ring bead, a colossal choir-and-bell hit on 7 with a second swell on 8, long sparkling star-shower tail",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "gacha/reveal-sr",
+      "skill_name": "Nova Flare",
+      "chant": null,
+      "element": "light",
+      "frames": 10,
+      "fps": 20,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 1,
+        "peak": 3,
+        "hits": [
+          3
+        ],
+        "end": 9
+      },
+      "sfx_hint": "bright two-note chime peaking on frame 3 (matches sfx.nova triad)",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "gacha/reveal-ssr",
+      "skill_name": "Eclipse Crown Burst",
+      "chant": null,
+      "element": "light",
+      "frames": 14,
+      "fps": 20,
+      "duration_ms": 700,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 4,
+        "hits": [
+          4
+        ],
+        "end": 13
+      },
+      "sfx_hint": "rising shimmer (0-3) into a big bell-like hit on frame 4, glitter tail (matches sfx.eclipse)",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "gacha/reveal-ur",
+      "skill_name": "Crimson Rift Ascension",
+      "chant": null,
+      "element": "fire",
+      "frames": 16,
+      "fps": 18,
+      "duration_ms": 889,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 5,
+        "hits": [
+          5
+        ],
+        "end": 15
+      },
+      "sfx_hint": "tearing crack (0-4), huge boom on frame 5, crackling ember glitter tail",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "gacha/summon-circle",
+      "skill_name": "Altar of Binding",
+      "chant": "By oath and ember, open.",
+      "element": "light",
+      "frames": 12,
+      "fps": 12,
+      "duration_ms": 1000,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 0,
+        "end": 11
+      },
+      "sfx_hint": "loop: low choir hum with a soft heartbeat pulse on frame 0",
+      "status": "missing",
+      "sound": null
     },
     {
       "sprite": "impacts/critical-hit-flash",
       "skill_name": "Fatal Bloom",
       "chant": null,
+      "element": "neutral",
       "frames": 8,
       "fps": 18,
       "duration_ms": 444,
@@ -132,15 +357,20 @@
         ]
       },
       "sfx_hint": "sharp high slash-ring + glass shatter, dramatic",
-      "sound": "impacts/critical-hit-flash/sound.ogg",
-      "master": "impacts/critical-hit-flash/sound.wav",
-      "sound_duration_s": 1.168,
-      "status": "sprite-synced"
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.impacts.critical-hit-flash",
+      "sound_role": "crit",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.163,
+      "sound_variants": 2,
+      "sound": "impacts/critical-hit-flash"
     },
     {
       "sprite": "impacts/heavy-impact-burst",
       "skill_name": "Thunderous Ruin",
       "chant": null,
+      "element": "neutral",
       "frames": 8,
       "fps": 16,
       "duration_ms": 500,
@@ -154,15 +384,20 @@
         ]
       },
       "sfx_hint": "heavy thud + boom, rumble and dust tail",
-      "sound": "impacts/heavy-impact-burst/sound.ogg",
-      "master": "impacts/heavy-impact-burst/sound.wav",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.impacts.heavy-impact-burst",
+      "sound_role": "heavy",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
       "sound_duration_s": 1.124,
-      "status": "sprite-synced"
+      "sound_variants": 2,
+      "sound": "impacts/heavy-impact-burst"
     },
     {
       "sprite": "impacts/hit-spark",
       "skill_name": "Spark Kiss",
       "chant": null,
+      "element": "neutral",
       "frames": 8,
       "fps": 24,
       "duration_ms": 333,
@@ -176,15 +411,20 @@
         ]
       },
       "sfx_hint": "short crisp tick/snap",
-      "sound": "impacts/hit-spark/sound.ogg",
-      "master": "impacts/hit-spark/sound.wav",
-      "sound_duration_s": 0.366,
-      "status": "sprite-synced"
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.impacts.hit-spark",
+      "sound_role": "basic",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
+      "sound_duration_s": 0.238,
+      "sound_variants": 4,
+      "sound": "impacts/hit-spark"
     },
     {
       "sprite": "magic/fire-burst",
       "skill_name": "Crimson Nova",
       "chant": "Blaze of the crimson sun, burn all to ash!",
+      "element": "fire",
       "frames": 8,
       "fps": 14,
       "duration_ms": 571,
@@ -198,15 +438,20 @@
         ]
       },
       "sfx_hint": "whoomp ignition into a roaring fireball, crackling embers",
-      "sound": "magic/fire-burst/sound.ogg",
-      "master": "magic/fire-burst/sound.wav",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.magic.fire-burst",
+      "sound_role": "skill",
+      "sound_element": "flame",
+      "sound_type": "one-shot",
       "sound_duration_s": 1.295,
-      "status": "sprite-synced"
+      "sound_variants": 1,
+      "sound": "magic/fire-burst"
     },
     {
       "sprite": "magic/holy-pillar",
       "skill_name": "Seraph Judgement",
       "chant": "Light of the heavens, pass judgement!",
+      "element": "light",
       "frames": 8,
       "fps": 12,
       "duration_ms": 667,
@@ -220,15 +465,20 @@
         ]
       },
       "sfx_hint": "choral swell into a bright bell-like blast, shimmering tail",
-      "sound": "magic/holy-pillar/sound.ogg",
-      "master": "magic/holy-pillar/sound.wav",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.magic.holy-pillar",
+      "sound_role": "skill",
+      "sound_element": "light",
+      "sound_type": "one-shot",
       "sound_duration_s": 1.591,
-      "status": "sprite-synced"
+      "sound_variants": 1,
+      "sound": "magic/holy-pillar"
     },
     {
       "sprite": "magic/ice-shard-burst",
       "skill_name": "Glacial Spire",
       "chant": "Frozen fangs of the north, pierce!",
+      "element": "ice",
       "frames": 8,
       "fps": 12,
       "duration_ms": 667,
@@ -242,15 +492,20 @@
         ]
       },
       "sfx_hint": "crystal growth crunch, icy shatter on frames 4-5",
-      "sound": "magic/ice-shard-burst/sound.ogg",
-      "master": "magic/ice-shard-burst/sound.wav",
-      "sound_duration_s": 1.205,
-      "status": "sprite-synced"
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.magic.ice-shard-burst",
+      "sound_role": "skill",
+      "sound_element": "ice",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.12,
+      "sound_variants": 1,
+      "sound": "magic/ice-shard-burst"
     },
     {
       "sprite": "magic/lightning-strike",
       "skill_name": "Heaven Splitter",
       "chant": "Thunder of the seventh sky, fall!",
+      "element": "lightning",
       "frames": 8,
       "fps": 16,
       "duration_ms": 500,
@@ -265,15 +520,20 @@
         ]
       },
       "sfx_hint": "crack of thunder on peak, second crackle on hit 2, buzzing arcs",
-      "sound": "magic/lightning-strike/sound.ogg",
-      "master": "magic/lightning-strike/sound.wav",
-      "sound_duration_s": 1.034,
-      "status": "sprite-synced"
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.magic.lightning-strike",
+      "sound_role": "skill",
+      "sound_element": "storm",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.124,
+      "sound_variants": 1,
+      "sound": "magic/lightning-strike"
     },
     {
       "sprite": "magic/nature-thorn-bloom",
       "skill_name": "Thornbloom Waltz",
       "chant": "Bloom, briar of the old forest!",
+      "element": "nature",
       "frames": 8,
       "fps": 12,
       "duration_ms": 667,
@@ -287,15 +547,20 @@
         ]
       },
       "sfx_hint": "creaking vines, leafy rustle, soft bloom chime",
-      "sound": "magic/nature-thorn-bloom/sound.ogg",
-      "master": "magic/nature-thorn-bloom/sound.wav",
-      "sound_duration_s": 1.006,
-      "status": "sprite-synced"
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.magic.nature-thorn-bloom",
+      "sound_role": "skill",
+      "sound_element": "bloom",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.076,
+      "sound_variants": 1,
+      "sound": "magic/nature-thorn-bloom"
     },
     {
       "sprite": "magic/void-rift",
       "skill_name": "Abyssal Maw",
       "chant": "Open, gate of the endless night!",
+      "element": "void",
       "frames": 8,
       "fps": 12,
       "duration_ms": 667,
@@ -310,15 +575,113 @@
         ]
       },
       "sfx_hint": "reverse-suck whoosh, low distorted drone, collapse thump",
-      "sound": "magic/void-rift/sound.ogg",
-      "master": "magic/void-rift/sound.wav",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.magic.void-rift",
+      "sound_role": "skill",
+      "sound_element": "void",
+      "sound_type": "one-shot",
       "sound_duration_s": 1.491,
-      "status": "sprite-synced"
+      "sound_variants": 1,
+      "sound": "magic/void-rift"
+    },
+    {
+      "sprite": "particles/ember-mote",
+      "skill_name": "Ember Mote",
+      "chant": null,
+      "element": "fire",
+      "frames": 6,
+      "fps": 10,
+      "duration_ms": 600,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 3,
+        "end": 5
+      },
+      "sfx_hint": "none per particle (ambient crackle comes from the stage loop)",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "particles/ink-petal",
+      "skill_name": "Ink-Tipped Petal",
+      "chant": null,
+      "element": "nature",
+      "frames": 8,
+      "fps": 10,
+      "duration_ms": 800,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 0,
+        "end": 7
+      },
+      "sfx_hint": "none per particle (soft paper flutter if anything)",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "particles/rift-mote",
+      "skill_name": "Rift Mote",
+      "chant": null,
+      "element": "void",
+      "frames": 8,
+      "fps": 10,
+      "duration_ms": 800,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 2,
+        "end": 7
+      },
+      "sfx_hint": "none per particle",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "particles/shard-pickup",
+      "skill_name": "Rift Shard Get",
+      "chant": null,
+      "element": "neutral",
+      "frames": 10,
+      "fps": 20,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 4,
+        "hits": [
+          4
+        ],
+        "end": 9
+      },
+      "sfx_hint": "bright crystalline ping on frame 4 (glint), soft chime sparkle tail",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "particles/snowflake",
+      "skill_name": "Frost Flake",
+      "chant": null,
+      "element": "ice",
+      "frames": 8,
+      "fps": 8,
+      "duration_ms": 1000,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 2,
+        "end": 7
+      },
+      "sfx_hint": "none per particle",
+      "status": "missing",
+      "sound": null
     },
     {
       "sprite": "projectiles/spirit-arrow",
       "skill_name": "Azure Wing Arrow",
       "chant": null,
+      "element": "wind",
       "frames": 8,
       "fps": 12,
       "duration_ms": 667,
@@ -328,19 +691,541 @@
         "end": 7
       },
       "sfx_hint": "loop: light airy whistle while flying",
-      "sound": "projectiles/spirit-arrow/sound.ogg",
-      "master": "projectiles/spirit-arrow/sound.wav",
-      "sound_duration_s": 0.667,
       "status": "sprite-synced",
+      "sound_event_id": "sfx.projectiles.spirit-arrow",
+      "sound_role": "loop",
+      "sound_element": "neutral",
+      "sound_type": "loop",
+      "sound_duration_s": 0.667,
+      "sound_variants": 1,
+      "sound": "projectiles/spirit-arrow",
       "extra_sounds": [
-        "projectiles/arrow-release/sound.ogg",
-        "projectiles/arrow-hit/sound.ogg"
+        {
+          "sound": "projectiles/arrow-release",
+          "event_id": "sfx.projectiles.arrow-release",
+          "role": "basic",
+          "element": "neutral",
+          "type": "one-shot",
+          "duration_s": 0.365,
+          "variants": 3
+        },
+        {
+          "sound": "projectiles/arrow-hit",
+          "event_id": "sfx.projectiles.arrow-hit",
+          "role": "basic",
+          "element": "neutral",
+          "type": "one-shot",
+          "duration_s": 0.19,
+          "variants": 4
+        }
       ]
+    },
+    {
+      "sprite": "signature/beniko-ran/crimson-phoenix-ascension",
+      "skill_name": "Crimson Phoenix Ascension",
+      "chant": "Rise from the ashes, crimson phoenix!",
+      "element": "fire",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          2,
+          4
+        ]
+      },
+      "sfx_hint": "Fire whoosh rising, wing flap roar (f2), phoenix cry + bright flame burst (f3), shockwave ring thump (f4), crackling feathers.",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.beniko-ran.crimson-phoenix-ascension",
+      "sound_role": "signature",
+      "sound_element": "flame",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.487,
+      "sound_variants": 1,
+      "sound": "signature/beniko-ran/crimson-phoenix-ascension"
+    },
+    {
+      "sprite": "signature/emiri-hisui/jade-tempest-cleave",
+      "skill_name": "Jade Tempest Cleave",
+      "chant": "Wind of the jade grove, carry my blade!",
+      "element": "nature",
+      "frames": 8,
+      "fps": 14,
+      "duration_ms": 571,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          1,
+          3
+        ]
+      },
+      "sfx_hint": "Leaf rustle, wide wind slash (f1), whirling cyclone roar peaking at f3, leaves scattering.",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.emiri-hisui.jade-tempest-cleave",
+      "sound_role": "signature",
+      "sound_element": "bloom",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.211,
+      "sound_variants": 1,
+      "sound": "signature/emiri-hisui/jade-tempest-cleave"
+    },
+    {
+      "sprite": "signature/garan/planet-bead",
+      "skill_name": "Planet Bead",
+      "chant": "Small worlds, turn for them. Heal what the rift tore.",
+      "element": "nature",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          3,
+          4
+        ]
+      },
+      "sfx_hint": "",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.garan.planet-bead",
+      "sound_role": "signature",
+      "sound_element": "bloom",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.563,
+      "sound_variants": 1,
+      "sound": "signature/garan/planet-bead"
+    },
+    {
+      "sprite": "signature/homura-infernum/dragonwake",
+      "skill_name": "Dragonwake",
+      "chant": "Burn, crown of the ember throne. Dragon, wake!",
+      "element": "fire",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          2,
+          4
+        ]
+      },
+      "sfx_hint": "Ground rumble and crackle, dragon roar + fire whoosh as the head erupts (f2-f3), big explosion thump (f4), sizzling embers.",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.homura-infernum.dragonwake",
+      "sound_role": "signature",
+      "sound_element": "flame",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.591,
+      "sound_variants": 1,
+      "sound": "signature/homura-infernum/dragonwake"
+    },
+    {
+      "sprite": "signature/hotaru-ame/firefly-rain",
+      "skill_name": "Hotaru Ame: Firefly Rain",
+      "chant": "Glow in the rain, little lights. Show me the way to their heart.",
+      "element": "light",
+      "frames": 7,
+      "fps": 12,
+      "duration_ms": 583,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 6,
+        "hits": [
+          3
+        ]
+      },
+      "sfx_hint": "Soft twinkles and light rain patter, warm golden slash swell (f3), firefly twinkle scatter tail.",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.hotaru-ame.firefly-rain",
+      "sound_role": "signature",
+      "sound_element": "light",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.506,
+      "sound_variants": 1,
+      "sound": "signature/hotaru-ame/firefly-rain"
+    },
+    {
+      "sprite": "signature/jin-kurogane/rain-cut",
+      "skill_name": "Rain Cut",
+      "chant": "The rain has not stopped. Neither have I.",
+      "element": "fire",
+      "frames": 8,
+      "fps": 16,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          1,
+          2
+        ]
+      },
+      "sfx_hint": "",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.jin-kurogane.rain-cut",
+      "sound_role": "signature",
+      "sound_element": "flame",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.424,
+      "sound_variants": 1,
+      "sound": "signature/jin-kurogane/rain-cut"
+    },
+    {
+      "sprite": "signature/kohaku/ribbon-theft",
+      "skill_name": "Ribbon Theft",
+      "chant": "Nine ribbons, one little theft. I will take that, thank you!",
+      "element": "nature",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          3
+        ]
+      },
+      "sfx_hint": "",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.kohaku.ribbon-theft",
+      "sound_role": "signature",
+      "sound_element": "bloom",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.215,
+      "sound_variants": 1,
+      "sound": "signature/kohaku/ribbon-theft"
+    },
+    {
+      "sprite": "signature/kuroha/mute-hook",
+      "skill_name": "Mute Hook",
+      "chant": "Hush. The gate hears only me.",
+      "element": "void",
+      "frames": 8,
+      "fps": 14,
+      "duration_ms": 571,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          3
+        ]
+      },
+      "sfx_hint": "Sound drains away (reverse swell/ducking f0-f2), then a single dry sharp cut (f3) and a low void suck; near-silent tail.",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.kuroha.mute-hook",
+      "sound_role": "signature",
+      "sound_element": "void",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.065,
+      "sound_variants": 1,
+      "sound": "signature/kuroha/mute-hook"
+    },
+    {
+      "sprite": "signature/mao-enka/enka-ranbu",
+      "skill_name": "Enka Ranbu: Flame-Flower Wild Dance",
+      "chant": "Dance, flame flower! Scatter them all!",
+      "element": "neutral",
+      "frames": 8,
+      "fps": 16,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          1,
+          2,
+          3
+        ]
+      },
+      "sfx_hint": "Quick bright slash flurry (f1, f2, f3), flame-flower bloom whoosh on f3, crackling petal embers.",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.mao-enka.enka-ranbu",
+      "sound_role": "signature",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.065,
+      "sound_variants": 1,
+      "sound": "signature/mao-enka/enka-ranbu"
+    },
+    {
+      "sprite": "signature/mio-aoba/verdant-tide",
+      "skill_name": "Verdant Tide Breaker",
+      "chant": "Green leaves upon the waves, break upon my foe!",
+      "element": "water",
+      "frames": 8,
+      "fps": 14,
+      "duration_ms": 571,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          2,
+          3
+        ]
+      },
+      "sfx_hint": "Water drop plink, slash with water trail (f1), surging wave (f2), wave crash (f3), spray and splash tail.",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.mio-aoba.verdant-tide",
+      "sound_role": "signature",
+      "sound_element": "tide",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.395,
+      "sound_variants": 1,
+      "sound": "signature/mio-aoba/verdant-tide"
+    },
+    {
+      "sprite": "signature/mizuki/third-tide",
+      "skill_name": "Third Tide",
+      "chant": "First tide, second tide... the third one drowns you.",
+      "element": "water",
+      "frames": 8,
+      "fps": 16,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 4,
+        "end": 7,
+        "hits": [
+          1,
+          2,
+          3
+        ]
+      },
+      "sfx_hint": "",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.mizuki.third-tide",
+      "sound_role": "ultimate",
+      "sound_element": "tide",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.599,
+      "sound_variants": 1,
+      "sound": "signature/mizuki/third-tide"
+    },
+    {
+      "sprite": "signature/nyxara-mikazuki/moonfall",
+      "skill_name": "Moonfall",
+      "chant": "Fall, dead moon. Your debt is called.",
+      "element": "void",
+      "frames": 12,
+      "fps": 12,
+      "duration_ms": 1000,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 4,
+        "end": 11,
+        "hits": [
+          3,
+          4,
+          5
+        ]
+      },
+      "sfx_hint": "Rising choir hum as the moon appears (f1), descending roar/whistle on the dive (f2), first ground contact crunch (f3), huge white-out boom (f4, main hit), violet explosion rumble (f5), ringing eclipse tone (f6), crystal shard scatter and tinkling fall (f7-f8), long low rumble and sparkle tail (f9-f11).",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.nyxara-mikazuki.moonfall",
+      "sound_role": "ultimate",
+      "sound_element": "void",
+      "sound_type": "one-shot",
+      "sound_duration_s": 2.451,
+      "sound_variants": 1,
+      "sound": "signature/nyxara-mikazuki/moonfall"
+    },
+    {
+      "sprite": "signature/nyxara-mikazuki/moonhunt-eclipse-charge",
+      "skill_name": "Moonhunt Eclipse",
+      "chant": "Dead moon, open your eye. I name my prey.",
+      "element": "void",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 4,
+        "end": 7,
+        "hits": []
+      },
+      "sfx_hint": "Low void hum rising into a choir-like shimmer, bright glassy chime on the corona flash (f4), soft sparkle tail.",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.nyxara-mikazuki.moonhunt-eclipse-charge",
+      "sound_role": "signature",
+      "sound_element": "void",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.391,
+      "sound_variants": 1,
+      "sound": "signature/nyxara-mikazuki/moonhunt-eclipse-charge"
+    },
+    {
+      "sprite": "signature/renka-kuro/ruby-lotus-severance",
+      "skill_name": "Ruby Lotus Severance",
+      "chant": "Bloom, red lotus. Every petal is a blade.",
+      "element": "neutral",
+      "frames": 8,
+      "fps": 14,
+      "duration_ms": 571,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          2,
+          3,
+          4
+        ]
+      },
+      "sfx_hint": "Spinning blade whirr building, slash (f2), big bloom burst with gem chime (f3), petal-blade scatter (f4).",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.renka-kuro.ruby-lotus-severance",
+      "sound_role": "signature",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.395,
+      "sound_variants": 1,
+      "sound": "signature/renka-kuro/ruby-lotus-severance"
+    },
+    {
+      "sprite": "signature/seraphine-shion/unwritten-end",
+      "skill_name": "Unwritten End",
+      "chant": "This ending is struck from the record.",
+      "element": "nature",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          3
+        ]
+      },
+      "sfx_hint": "Ink drip, quill scratch across paper (f1-f2), sharp pen-slash + bell chime on the cross-out (f3), soft paper/petal flutter tail.",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.seraphine-shion.unwritten-end",
+      "sound_role": "signature",
+      "sound_element": "bloom",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.491,
+      "sound_variants": 1,
+      "sound": "signature/seraphine-shion/unwritten-end"
+    },
+    {
+      "sprite": "signature/shiden/ash-line",
+      "skill_name": "Ash Line",
+      "chant": "One line. One breath. Ash.",
+      "element": "lightning",
+      "frames": 8,
+      "fps": 16,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 2,
+        "end": 7,
+        "hits": [
+          2
+        ]
+      },
+      "sfx_hint": "",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.shiden.ash-line",
+      "sound_role": "signature",
+      "sound_element": "storm",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.224,
+      "sound_variants": 1,
+      "sound": "signature/shiden/ash-line"
+    },
+    {
+      "sprite": "signature/shirase-kuren/crimson-requiem",
+      "skill_name": "Crimson Requiem",
+      "chant": "Sing, crimson blade. Let the white streak be your last sight.",
+      "element": "neutral",
+      "frames": 8,
+      "fps": 16,
+      "duration_ms": 500,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          1,
+          2,
+          3
+        ]
+      },
+      "sfx_hint": "Sharp blade ring, two fast heavy slashes (f1, f2), resonant crimson burst (f3), shard tinkle tail.",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.shirase-kuren.crimson-requiem",
+      "sound_role": "signature",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.524,
+      "sound_variants": 1,
+      "sound": "signature/shirase-kuren/crimson-requiem"
+    },
+    {
+      "sprite": "signature/vorr/star-chain",
+      "skill_name": "Star Chain",
+      "chant": "Storm that ate my name, come down in chains!",
+      "element": "lightning",
+      "frames": 8,
+      "fps": 14,
+      "duration_ms": 571,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "end": 7,
+        "hits": [
+          3,
+          4
+        ]
+      },
+      "sfx_hint": "Chain rattle, electric crackle building, heavy chain whoosh (f2), thunderclap + metal clang on impact (f3), lightning skitter along the ground (f4).",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.signature.vorr.star-chain",
+      "sound_role": "signature",
+      "sound_element": "storm",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.395,
+      "sound_variants": 1,
+      "sound": "signature/vorr/star-chain"
     },
     {
       "sprite": "slashes/double-x-slash",
       "skill_name": "Twin Fang Cross",
       "chant": null,
+      "element": "neutral",
       "frames": 8,
       "fps": 20,
       "duration_ms": 400,
@@ -355,15 +1240,20 @@
         ]
       },
       "sfx_hint": "two sharp swishes (hits 1 and 2), sparkle tinkle tail",
-      "sound": "slashes/double-x-slash/sound.ogg",
-      "master": "slashes/double-x-slash/sound.wav",
-      "sound_duration_s": 0.823,
-      "status": "sprite-synced"
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.slashes.double-x-slash",
+      "sound_role": "skill",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
+      "sound_duration_s": 0.716,
+      "sound_variants": 3,
+      "sound": "slashes/double-x-slash"
     },
     {
       "sprite": "slashes/heavy-crescent-slash",
       "skill_name": "Crescent Rend",
       "chant": "Moon, bare your fang!",
+      "element": "neutral",
       "frames": 8,
       "fps": 16,
       "duration_ms": 500,
@@ -377,15 +1267,20 @@
         ]
       },
       "sfx_hint": "deep whoosh building to a heavy energy slice, crystalline shatter tail",
-      "sound": "slashes/heavy-crescent-slash/sound.ogg",
-      "master": "slashes/heavy-crescent-slash/sound.wav",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.slashes.heavy-crescent-slash",
+      "sound_role": "skill",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
       "sound_duration_s": 0.834,
-      "status": "sprite-synced"
+      "sound_variants": 3,
+      "sound": "slashes/heavy-crescent-slash"
     },
     {
       "sprite": "slashes/sword-slash-arc",
       "skill_name": "Moonedge Cut",
       "chant": null,
+      "element": "neutral",
       "frames": 8,
       "fps": 20,
       "duration_ms": 400,
@@ -399,251 +1294,628 @@
         ]
       },
       "sfx_hint": "quick airy blade swish, bright metallic ring on peak",
-      "sound": "slashes/sword-slash-arc/sound.ogg",
-      "master": "slashes/sword-slash-arc/sound.wav",
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.slashes.sword-slash-arc",
+      "sound_role": "basic",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
       "sound_duration_s": 0.414,
-      "status": "sprite-synced"
+      "sound_variants": 4,
+      "sound": "slashes/sword-slash-arc"
+    },
+    {
+      "sprite": "stage/ash-fall",
+      "skill_name": "Ashfall Veil",
+      "chant": null,
+      "element": "fire",
+      "frames": 32,
+      "fps": 10,
+      "duration_ms": 3200,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 16,
+        "end": 31
+      },
+      "sfx_hint": "loop: low wind with a faint crackle; very quiet, sits under the battle",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "stage/boss-aura-rift",
+      "skill_name": "Riftborn Dread",
+      "chant": null,
+      "element": "void",
+      "frames": 8,
+      "fps": 10,
+      "duration_ms": 800,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 4,
+        "end": 7
+      },
+      "sfx_hint": "loop: deep ominous rumble with a heartbeat-like swell every loop",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "stage/enemy-dissolve-ash",
+      "skill_name": "Ashen Unbinding",
+      "chant": null,
+      "element": "neutral",
+      "frames": 14,
+      "fps": 14,
+      "duration_ms": 1000,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "hits": [
+          0
+        ],
+        "end": 13
+      },
+      "sfx_hint": "soft whump on frame 0, then a dry crumbling hiss rising and fading",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "stage/festival-lantern-sparks",
+      "skill_name": "Lantern Festival Sparks",
+      "chant": null,
+      "element": "light",
+      "frames": 32,
+      "fps": 10,
+      "duration_ms": 3200,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 0,
+        "end": 31
+      },
+      "sfx_hint": "loop: distant festival hum, faint wind chimes on sparkle frames",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "stage/rain",
+      "skill_name": "Weeping Sky Rain",
+      "chant": null,
+      "element": "water",
+      "frames": 16,
+      "fps": 16,
+      "duration_ms": 1000,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 0,
+        "end": 15
+      },
+      "sfx_hint": "loop: steady rain hiss, no thunder (add a separate thunder one-shot if wanted)",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "stage/snowfall-frost",
+      "skill_name": "Hoarfrost Drift",
+      "chant": null,
+      "element": "ice",
+      "frames": 32,
+      "fps": 10,
+      "duration_ms": 3200,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 0,
+        "end": 31
+      },
+      "sfx_hint": "loop: soft cold wind, occasional tiny glass-chime on a frost glint",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "stage/stage-entry-rift",
+      "skill_name": "Veil Tear",
+      "chant": "The veil parts. Something answers.",
+      "element": "void",
+      "frames": 14,
+      "fps": 16,
+      "duration_ms": 875,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 7,
+        "hits": [
+          7
+        ],
+        "end": 13
+      },
+      "sfx_hint": "rising tearing-cloth shriek (0-6), bright boom on frame 7, glassy sparkle tail",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "stage/void-wisps",
+      "skill_name": "Hollow Rift Wisps",
+      "chant": null,
+      "element": "void",
+      "frames": 32,
+      "fps": 10,
+      "duration_ms": 3200,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 0,
+        "end": 31
+      },
+      "sfx_hint": "loop: low eerie drone with faint whispery shimmers",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "status/atk-up",
+      "skill_name": "Valor Surge",
+      "chant": null,
+      "element": "fire",
+      "frames": 8,
+      "fps": 10,
+      "duration_ms": 800,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 0,
+        "end": 7
+      },
+      "sfx_hint": "one-shot on apply: rising brass swell; loop: none or a very faint warm pulse",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "status/burn",
+      "skill_name": "Cinder Brand",
+      "chant": null,
+      "element": "fire",
+      "frames": 8,
+      "fps": 12,
+      "duration_ms": 667,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 0,
+        "end": 7
+      },
+      "sfx_hint": "loop: soft crackle; tick: short sizzle on each damage tick (game timing)",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "status/frozen",
+      "skill_name": "Glacial Shackle",
+      "chant": null,
+      "element": "ice",
+      "frames": 8,
+      "fps": 8,
+      "duration_ms": 1000,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 4,
+        "end": 7
+      },
+      "sfx_hint": "one-shot on apply: crackling ice-lock; loop: faint glassy tinkle on the glint",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "status/guard-break",
+      "skill_name": "Sundered Guard",
+      "chant": null,
+      "element": "neutral",
+      "frames": 8,
+      "fps": 8,
+      "duration_ms": 1000,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 2,
+        "end": 7
+      },
+      "sfx_hint": "one-shot on apply: metallic crack + clank; loop: none",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "status/heal-sparkle",
+      "skill_name": "Verdant Mend",
+      "chant": null,
+      "element": "nature",
+      "frames": 12,
+      "fps": 14,
+      "duration_ms": 857,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 3,
+        "hits": [
+          3
+        ],
+        "end": 11
+      },
+      "sfx_hint": "soft rising harp/chime glissando, brightest on frame 3",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "status/level-up",
+      "skill_name": "Ascension Pillar",
+      "chant": null,
+      "element": "light",
+      "frames": 14,
+      "fps": 16,
+      "duration_ms": 875,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 4,
+        "hits": [
+          4
+        ],
+        "end": 13
+      },
+      "sfx_hint": "rising arpeggio (like sfx.win) with a bright sparkle ping on frame 4",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "status/riptide-mark",
+      "skill_name": "Riptide Mark",
+      "chant": null,
+      "element": "water",
+      "frames": 8,
+      "fps": 10,
+      "duration_ms": 800,
+      "loop": true,
+      "sync": {
+        "loop_start": 0,
+        "pulse": 2,
+        "end": 7
+      },
+      "sfx_hint": "one-shot on apply: watery ping + click-lock; loop: none",
+      "status": "missing",
+      "sound": null
+    },
+    {
+      "sprite": "status/star-up",
+      "skill_name": "Pact Star Awakening",
+      "chant": null,
+      "element": "light",
+      "frames": 12,
+      "fps": 16,
+      "duration_ms": 750,
+      "loop": false,
+      "sync": {
+        "anticipation": 0,
+        "peak": 4,
+        "hits": [
+          4
+        ],
+        "end": 11
+      },
+      "sfx_hint": "glassy rising shimmer into a bright star-ping on frame 4, five small twinkles as the mini-stars fly out (8-10)",
+      "status": "missing",
+      "sound": null
     }
   ],
   "library": [
     {
-      "sound": "auras/aura-flame/sound.ogg",
-      "category": "aura",
+      "sound": "auras/aura-flame",
+      "event_id": "sfx.auras.aura-flame",
+      "role": "loop",
+      "element": "flame",
       "type": "loop",
       "duration_s": 3.0,
-      "sprite": null,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "auras/aura-holy/sound.ogg",
-      "category": "aura",
+      "sound": "auras/aura-holy",
+      "event_id": "sfx.auras.aura-holy",
+      "role": "loop",
+      "element": "light",
       "type": "loop",
       "duration_s": 4.0,
-      "sprite": null,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "auras/aura-void/sound.ogg",
-      "category": "aura",
+      "sound": "auras/aura-tide",
+      "event_id": "sfx.auras.aura-tide",
+      "role": "loop",
+      "element": "tide",
       "type": "loop",
       "duration_s": 4.0,
-      "sprite": null,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "beams/beam-charge/sound.ogg",
-      "category": "beam",
-      "type": "one-shot",
-      "duration_s": 1.415,
-      "sprite": null,
+      "sound": "auras/aura-void",
+      "event_id": "sfx.auras.aura-void",
+      "role": "loop",
+      "element": "void",
+      "type": "loop",
+      "duration_s": 4.0,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "beams/beam-end/sound.ogg",
-      "category": "beam",
-      "type": "one-shot",
-      "duration_s": 0.924,
-      "sprite": null,
-      "status": "library (no sprite yet)"
-    },
-    {
-      "sound": "beams/beam-sustain/sound.ogg",
-      "category": "beam",
+      "sound": "beams/beam-sustain",
+      "event_id": "sfx.beams.beam-sustain",
+      "role": "loop",
+      "element": "neutral",
       "type": "loop",
       "duration_s": 2.0,
-      "sprite": null,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/fire-cast/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/fire-cast",
+      "event_id": "sfx.magic.fire-cast",
+      "role": "cast",
+      "element": "flame",
       "type": "one-shot",
       "duration_s": 0.906,
-      "sprite": null,
+      "variants": 2,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/fire-hit/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/fire-hit",
+      "event_id": "sfx.magic.fire-hit",
+      "role": "skill",
+      "element": "flame",
       "type": "one-shot",
-      "duration_s": 1.224,
-      "sprite": null,
+      "duration_s": 0.79,
+      "variants": 3,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/ice-cast/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/ice-cast",
+      "event_id": "sfx.magic.ice-cast",
+      "role": "cast",
+      "element": "ice",
       "type": "one-shot",
       "duration_s": 0.975,
-      "sprite": null,
+      "variants": 2,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/ice-hit/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/ice-hit",
+      "event_id": "sfx.magic.ice-hit",
+      "role": "skill",
+      "element": "ice",
       "type": "one-shot",
       "duration_s": 1.024,
-      "sprite": null,
+      "variants": 3,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/light-cast/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/light-cast",
+      "event_id": "sfx.magic.light-cast",
+      "role": "cast",
+      "element": "light",
       "type": "one-shot",
       "duration_s": 1.187,
-      "sprite": null,
+      "variants": 2,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/light-hit/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/light-hit",
+      "event_id": "sfx.magic.light-hit",
+      "role": "skill",
+      "element": "light",
       "type": "one-shot",
-      "duration_s": 1.224,
-      "sprite": null,
+      "duration_s": 1.124,
+      "variants": 3,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/lightning-cast/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/lightning-cast",
+      "event_id": "sfx.magic.lightning-cast",
+      "role": "cast",
+      "element": "storm",
       "type": "one-shot",
       "duration_s": 0.703,
-      "sprite": null,
+      "variants": 2,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/lightning-hit/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/lightning-hit",
+      "event_id": "sfx.magic.lightning-hit",
+      "role": "skill",
+      "element": "storm",
       "type": "one-shot",
       "duration_s": 0.85,
-      "sprite": null,
+      "variants": 3,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/nature-cast/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/nature-cast",
+      "event_id": "sfx.magic.nature-cast",
+      "role": "cast",
+      "element": "bloom",
       "type": "one-shot",
       "duration_s": 1.011,
-      "sprite": null,
+      "variants": 2,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/nature-hit/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/nature-hit",
+      "event_id": "sfx.magic.nature-hit",
+      "role": "skill",
+      "element": "bloom",
       "type": "one-shot",
-      "duration_s": 0.776,
-      "sprite": null,
+      "duration_s": 0.824,
+      "variants": 3,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/void-cast/sound.ogg",
-      "category": "elemental",
+      "sound": "magic/tide-cast",
+      "event_id": "sfx.magic.tide-cast",
+      "role": "cast",
+      "element": "tide",
       "type": "one-shot",
-      "duration_s": 1.107,
-      "sprite": null,
+      "duration_s": 1.022,
+      "variants": 2,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "magic/void-hit/sound.ogg",
-      "category": "elemental",
-      "type": "one-shot",
-      "duration_s": 1.224,
-      "sprite": null,
-      "status": "library (no sprite yet)"
-    },
-    {
-      "sound": "projectiles/arrow-whoosh/sound.ogg",
-      "category": "projectile",
-      "type": "one-shot",
-      "duration_s": 0.449,
-      "sprite": null,
-      "status": "library (no sprite yet)"
-    },
-    {
-      "sound": "ui/reveal-blaze/sound.ogg",
-      "category": "ui",
-      "type": "one-shot",
-      "duration_s": 1.524,
-      "sprite": null,
-      "status": "library (no sprite yet)"
-    },
-    {
-      "sound": "ui/reveal-eclipse/sound.ogg",
-      "category": "ui",
-      "type": "one-shot",
-      "duration_s": 3.424,
-      "sprite": null,
-      "status": "library (no sprite yet)"
-    },
-    {
-      "sound": "ui/reveal-nova/sound.ogg",
-      "category": "ui",
-      "type": "one-shot",
-      "duration_s": 2.207,
-      "sprite": null,
-      "status": "library (no sprite yet)"
-    },
-    {
-      "sound": "ui/reveal-spark/sound.ogg",
-      "category": "ui",
+      "sound": "magic/tide-hit",
+      "event_id": "sfx.magic.tide-hit",
+      "role": "skill",
+      "element": "tide",
       "type": "one-shot",
       "duration_s": 1.024,
-      "sprite": null,
+      "variants": 3,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "ui/summon-portal/sound.ogg",
-      "category": "ui",
+      "sound": "magic/void-cast",
+      "event_id": "sfx.magic.void-cast",
+      "role": "cast",
+      "element": "void",
+      "type": "one-shot",
+      "duration_s": 1.107,
+      "variants": 2,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "magic/void-hit",
+      "event_id": "sfx.magic.void-hit",
+      "role": "skill",
+      "element": "void",
+      "type": "one-shot",
+      "duration_s": 1.124,
+      "variants": 3,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "projectiles/arrow-whoosh",
+      "event_id": "sfx.projectiles.arrow-whoosh",
+      "role": "flight",
+      "element": "neutral",
+      "type": "one-shot",
+      "duration_s": 0.449,
+      "variants": 2,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ui/reveal-blaze",
+      "event_id": "sfx.ui.reveal-blaze",
+      "role": "gacha",
+      "element": "neutral",
+      "type": "one-shot",
+      "duration_s": 1.524,
+      "variants": 1,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ui/reveal-eclipse",
+      "event_id": "sfx.ui.reveal-eclipse",
+      "role": "gacha",
+      "element": "neutral",
+      "type": "one-shot",
+      "duration_s": 3.496,
+      "variants": 1,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ui/reveal-nova",
+      "event_id": "sfx.ui.reveal-nova",
+      "role": "gacha",
+      "element": "neutral",
+      "type": "one-shot",
+      "duration_s": 2.214,
+      "variants": 1,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ui/reveal-spark",
+      "event_id": "sfx.ui.reveal-spark",
+      "role": "gacha",
+      "element": "neutral",
+      "type": "one-shot",
+      "duration_s": 1.024,
+      "variants": 1,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "ui/summon-portal",
+      "event_id": "sfx.ui.summon-portal",
+      "role": "gacha",
+      "element": "neutral",
       "type": "one-shot",
       "duration_s": 2.582,
-      "sprite": null,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "ults/crescent-ultimate/aftermath/sound.ogg",
-      "category": "ultimate",
+      "sound": "ults/crescent-ultimate/aftermath",
+      "event_id": "sfx.ults.crescent-ultimate.aftermath",
+      "role": "ult_stem",
+      "element": "neutral",
       "type": "one-shot",
       "duration_s": 2.624,
-      "sprite": null,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "ults/crescent-ultimate/chant-bed/sound.ogg",
-      "category": "ultimate",
+      "sound": "ults/crescent-ultimate/chant-bed",
+      "event_id": "sfx.ults.crescent-ultimate.chant-bed",
+      "role": "ult_stem",
+      "element": "neutral",
       "type": "one-shot",
-      "duration_s": 2.618,
-      "sprite": null,
+      "duration_s": 2.611,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "ults/crescent-ultimate/charge/sound.ogg",
-      "category": "ultimate",
+      "sound": "ults/crescent-ultimate/charge",
+      "event_id": "sfx.ults.crescent-ultimate.charge",
+      "role": "ult_stem",
+      "element": "neutral",
       "type": "one-shot",
       "duration_s": 2.41,
-      "sprite": null,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "ults/crescent-ultimate/cutin-sting/sound.ogg",
-      "category": "ultimate",
+      "sound": "ults/crescent-ultimate/cutin-sting",
+      "event_id": "sfx.ults.crescent-ultimate.cutin-sting",
+      "role": "ult_stem",
+      "element": "neutral",
       "type": "one-shot",
       "duration_s": 1.472,
-      "sprite": null,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "ults/crescent-ultimate/full-mix/sound.ogg",
-      "category": "ultimate",
+      "sound": "ults/crescent-ultimate/full-mix",
+      "event_id": "sfx.ults.crescent-ultimate.full-mix",
+      "role": "ultimate",
+      "element": "neutral",
       "type": "one-shot",
       "duration_s": 8.157,
-      "sprite": null,
+      "variants": 1,
       "status": "library (no sprite yet)"
     },
     {
-      "sound": "ults/crescent-ultimate/release/sound.ogg",
-      "category": "ultimate",
+      "sound": "ults/crescent-ultimate/release",
+      "event_id": "sfx.ults.crescent-ultimate.release",
+      "role": "ultimate",
+      "element": "neutral",
       "type": "one-shot",
-      "duration_s": 2.207,
-      "sprite": null,
+      "duration_s": 2.316,
+      "variants": 1,
       "status": "library (no sprite yet)"
     }
   ]

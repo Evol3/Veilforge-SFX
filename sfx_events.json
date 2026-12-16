@@ -1,0 +1,2226 @@
+{
+  "generated_by": "tools/make_manifest.py",
+  "schema_version": 2,
+  "for": "Claude (game wiring). Echo SFX does not edit game code.",
+  "loudness": "Role ladder is baked into the files; gain_db is a runtime trim (0 everywhere). Reference: basic attack is about 4-9 LU under heavy/crit, ultimate release on top, loops 6-10 LU under combat.",
+  "randomisation": "For kind=random pick a file by weight, avoid repeating the last file, then apply random.pitch_pct and random.gain_db ranges.",
+  "loops": "kind=loop: play intro (one-shot) then loop file between loop.loop_start_sample and loop.loop_end_sample; play outro when the effect ends.",
+  "voice": "voice_slot entries are empty placeholders; no voice audio is shipped.",
+  "buses": {
+    "music": {
+      "parent": "master",
+      "gain_db": 0
+    },
+    "sfx": {
+      "parent": "master",
+      "gain_db": 0
+    },
+    "sfx_combat": {
+      "parent": "sfx",
+      "gain_db": 0,
+      "max_voices": 8
+    },
+    "sfx_magic": {
+      "parent": "sfx",
+      "gain_db": 0,
+      "max_voices": 6
+    },
+    "sfx_signature": {
+      "parent": "sfx",
+      "gain_db": 0,
+      "max_voices": 2
+    },
+    "sfx_ultimate": {
+      "parent": "sfx",
+      "gain_db": 0,
+      "max_voices": 3
+    },
+    "sfx_loops": {
+      "parent": "sfx",
+      "gain_db": 0,
+      "max_voices": 4
+    },
+    "voice": {
+      "parent": "master",
+      "gain_db": 0,
+      "max_voices": 2
+    },
+    "ui": {
+      "parent": "master",
+      "gain_db": 0
+    },
+    "ui_general": {
+      "parent": "ui",
+      "gain_db": 0,
+      "max_voices": 3
+    },
+    "ui_gacha": {
+      "parent": "ui",
+      "gain_db": 0,
+      "max_voices": 2
+    }
+  },
+  "ducking": [
+    {
+      "trigger_bus": "sfx_ultimate",
+      "target_bus": "music",
+      "amount_db": -8,
+      "attack_ms": 50,
+      "release_ms": 600
+    },
+    {
+      "trigger_bus": "sfx_ultimate",
+      "target_bus": "sfx_loops",
+      "amount_db": -6,
+      "attack_ms": 50,
+      "release_ms": 600
+    },
+    {
+      "trigger_bus": "ui_gacha",
+      "target_bus": "music",
+      "amount_db": -10,
+      "attack_ms": 30,
+      "release_ms": 800
+    },
+    {
+      "trigger_bus": "voice",
+      "target_bus": "sfx",
+      "amount_db": -4,
+      "attack_ms": 20,
+      "release_ms": 400
+    }
+  ],
+  "events": [
+    {
+      "event_id": "sfx.abilities.buff-power-up",
+      "path": "abilities/buff-power-up",
+      "kind": "single",
+      "files": [
+        {
+          "file": "abilities/buff-power-up/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "status",
+      "element": "light",
+      "priority": 4,
+      "max_voices": 2,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "abilities/buff-power-up"
+    },
+    {
+      "event_id": "sfx.abilities.charge-up",
+      "path": "abilities/charge-up",
+      "kind": "single",
+      "files": [
+        {
+          "file": "abilities/charge-up/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "status",
+      "element": "neutral",
+      "priority": 4,
+      "max_voices": 2,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "abilities/charge-up"
+    },
+    {
+      "event_id": "sfx.abilities.debuff-curse",
+      "path": "abilities/debuff-curse",
+      "kind": "single",
+      "files": [
+        {
+          "file": "abilities/debuff-curse/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "status",
+      "element": "void",
+      "priority": 4,
+      "max_voices": 2,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "abilities/debuff-curse"
+    },
+    {
+      "event_id": "sfx.auras.aura-flame",
+      "path": "auras/aura-flame",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "auras/aura-flame/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_loops",
+      "role": "loop",
+      "element": "flame",
+      "priority": 6,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 3.0,
+        "loop_start_sample": 0,
+        "loop_end_sample": 144000,
+        "intro": "auras/aura-flame/intro/sound.ogg",
+        "outro": "auras/aura-flame/outro/sound.ogg"
+      }
+    },
+    {
+      "event_id": "sfx.auras.aura-holy",
+      "path": "auras/aura-holy",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "auras/aura-holy/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_loops",
+      "role": "loop",
+      "element": "light",
+      "priority": 6,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 4.0,
+        "loop_start_sample": 0,
+        "loop_end_sample": 192000,
+        "intro": "auras/aura-holy/intro/sound.ogg",
+        "outro": "auras/aura-holy/outro/sound.ogg"
+      }
+    },
+    {
+      "event_id": "sfx.auras.aura-tide",
+      "path": "auras/aura-tide",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "auras/aura-tide/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_loops",
+      "role": "loop",
+      "element": "tide",
+      "priority": 6,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 4.0,
+        "loop_start_sample": 0,
+        "loop_end_sample": 192000,
+        "intro": "auras/aura-tide/intro/sound.ogg",
+        "outro": "auras/aura-tide/outro/sound.ogg"
+      }
+    },
+    {
+      "event_id": "sfx.auras.aura-void",
+      "path": "auras/aura-void",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "auras/aura-void/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_loops",
+      "role": "loop",
+      "element": "void",
+      "priority": 6,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 4.0,
+        "loop_start_sample": 0,
+        "loop_end_sample": 192000,
+        "intro": "auras/aura-void/intro/sound.ogg",
+        "outro": "auras/aura-void/outro/sound.ogg"
+      }
+    },
+    {
+      "event_id": "sfx.auras.battle-aura-gold",
+      "path": "auras/battle-aura-gold",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "auras/battle-aura-gold/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_loops",
+      "role": "loop",
+      "element": "flame",
+      "priority": 6,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 1.6,
+        "loop_start_sample": 0,
+        "loop_end_sample": 76800,
+        "intro": "auras/battle-aura-gold/intro/sound.ogg",
+        "outro": "auras/battle-aura-gold/outro/sound.ogg"
+      },
+      "sprite": "auras/battle-aura-gold"
+    },
+    {
+      "event_id": "sfx.beams.beam-charge",
+      "path": "beams/beam-charge",
+      "kind": "single",
+      "files": [
+        {
+          "file": "beams/beam-charge/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "cast",
+      "element": "neutral",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.beams.beam-end",
+      "path": "beams/beam-end",
+      "kind": "single",
+      "files": [
+        {
+          "file": "beams/beam-end/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.beams.beam-sustain",
+      "path": "beams/beam-sustain",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "beams/beam-sustain/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_loops",
+      "role": "loop",
+      "element": "neutral",
+      "priority": 6,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 2.0,
+        "loop_start_sample": 0,
+        "loop_end_sample": 96000,
+        "intro": "beams/beam-charge/sound.ogg",
+        "outro": "beams/beam-end/sound.ogg"
+      }
+    },
+    {
+      "event_id": "sfx.beams.radiant-beam",
+      "path": "beams/radiant-beam",
+      "kind": "single",
+      "files": [
+        {
+          "file": "beams/radiant-beam/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "light",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "beams/radiant-beam"
+    },
+    {
+      "event_id": "sfx.beams.radiant-beam.sustain-loop",
+      "path": "beams/radiant-beam/sustain-loop",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "beams/beam-sustain/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_loops",
+      "role": "loop",
+      "element": "light",
+      "priority": 6,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0,
+      "start_offset_s": 0.0,
+      "alias_of": "beams/beam-sustain",
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 2.0,
+        "loop_start_sample": 0,
+        "loop_end_sample": 96000,
+        "intro": "beams/beam-charge/sound.ogg",
+        "outro": "beams/beam-end/sound.ogg"
+      }
+    },
+    {
+      "event_id": "sfx.impacts.critical-hit-flash",
+      "path": "impacts/critical-hit-flash",
+      "kind": "random",
+      "files": [
+        {
+          "file": "impacts/critical-hit-flash/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "impacts/critical-hit-flash/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_combat",
+      "role": "crit",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -2,
+          2
+        ],
+        "gain_db": [
+          -0.5,
+          0.5
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": true,
+      "sprite": "impacts/critical-hit-flash"
+    },
+    {
+      "event_id": "sfx.impacts.heavy-impact-burst",
+      "path": "impacts/heavy-impact-burst",
+      "kind": "random",
+      "files": [
+        {
+          "file": "impacts/heavy-impact-burst/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "impacts/heavy-impact-burst/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_combat",
+      "role": "heavy",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -2,
+          2
+        ],
+        "gain_db": [
+          -0.5,
+          0.5
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": true,
+      "sprite": "impacts/heavy-impact-burst"
+    },
+    {
+      "event_id": "sfx.impacts.hit-spark",
+      "path": "impacts/hit-spark",
+      "kind": "random",
+      "files": [
+        {
+          "file": "impacts/hit-spark/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "impacts/hit-spark/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "impacts/hit-spark/sound_03.ogg",
+          "weight": 1
+        },
+        {
+          "file": "impacts/hit-spark/sound_04.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_combat",
+      "role": "basic",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 3,
+      "cooldown_ms": 40,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -4,
+          4
+        ],
+        "gain_db": [
+          -1.5,
+          1.5
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "impacts/hit-spark"
+    },
+    {
+      "event_id": "sfx.magic.fire-burst",
+      "path": "magic/fire-burst",
+      "kind": "single",
+      "files": [
+        {
+          "file": "magic/fire-burst/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "flame",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "magic/fire-burst"
+    },
+    {
+      "event_id": "sfx.magic.fire-cast",
+      "path": "magic/fire-cast",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/fire-cast/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/fire-cast/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "cast",
+      "element": "flame",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.fire-hit",
+      "path": "magic/fire-hit",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/fire-hit/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/fire-hit/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/fire-hit/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "flame",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.holy-pillar",
+      "path": "magic/holy-pillar",
+      "kind": "single",
+      "files": [
+        {
+          "file": "magic/holy-pillar/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "light",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "magic/holy-pillar"
+    },
+    {
+      "event_id": "sfx.magic.ice-cast",
+      "path": "magic/ice-cast",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/ice-cast/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/ice-cast/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "cast",
+      "element": "ice",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.ice-hit",
+      "path": "magic/ice-hit",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/ice-hit/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/ice-hit/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/ice-hit/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "ice",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.ice-shard-burst",
+      "path": "magic/ice-shard-burst",
+      "kind": "single",
+      "files": [
+        {
+          "file": "magic/ice-shard-burst/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "ice",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "magic/ice-shard-burst"
+    },
+    {
+      "event_id": "sfx.magic.light-cast",
+      "path": "magic/light-cast",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/light-cast/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/light-cast/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "cast",
+      "element": "light",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.light-hit",
+      "path": "magic/light-hit",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/light-hit/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/light-hit/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/light-hit/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "light",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.lightning-cast",
+      "path": "magic/lightning-cast",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/lightning-cast/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/lightning-cast/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "cast",
+      "element": "storm",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.lightning-hit",
+      "path": "magic/lightning-hit",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/lightning-hit/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/lightning-hit/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/lightning-hit/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "storm",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.lightning-strike",
+      "path": "magic/lightning-strike",
+      "kind": "single",
+      "files": [
+        {
+          "file": "magic/lightning-strike/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "storm",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "magic/lightning-strike"
+    },
+    {
+      "event_id": "sfx.magic.nature-cast",
+      "path": "magic/nature-cast",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/nature-cast/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/nature-cast/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "cast",
+      "element": "bloom",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.nature-hit",
+      "path": "magic/nature-hit",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/nature-hit/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/nature-hit/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/nature-hit/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "bloom",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.nature-thorn-bloom",
+      "path": "magic/nature-thorn-bloom",
+      "kind": "single",
+      "files": [
+        {
+          "file": "magic/nature-thorn-bloom/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "bloom",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "magic/nature-thorn-bloom"
+    },
+    {
+      "event_id": "sfx.magic.tide-cast",
+      "path": "magic/tide-cast",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/tide-cast/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/tide-cast/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "cast",
+      "element": "tide",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.tide-hit",
+      "path": "magic/tide-hit",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/tide-hit/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/tide-hit/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/tide-hit/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "tide",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.void-cast",
+      "path": "magic/void-cast",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/void-cast/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/void-cast/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "cast",
+      "element": "void",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.void-hit",
+      "path": "magic/void-hit",
+      "kind": "random",
+      "files": [
+        {
+          "file": "magic/void-hit/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/void-hit/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "magic/void-hit/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "void",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.magic.void-rift",
+      "path": "magic/void-rift",
+      "kind": "single",
+      "files": [
+        {
+          "file": "magic/void-rift/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "skill",
+      "element": "void",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "magic/void-rift"
+    },
+    {
+      "event_id": "sfx.projectiles.arrow-hit",
+      "path": "projectiles/arrow-hit",
+      "kind": "random",
+      "files": [
+        {
+          "file": "projectiles/arrow-hit/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "projectiles/arrow-hit/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "projectiles/arrow-hit/sound_03.ogg",
+          "weight": 1
+        },
+        {
+          "file": "projectiles/arrow-hit/sound_04.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_combat",
+      "role": "basic",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 3,
+      "cooldown_ms": 40,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -4,
+          4
+        ],
+        "gain_db": [
+          -1.5,
+          1.5
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.projectiles.arrow-release",
+      "path": "projectiles/arrow-release",
+      "kind": "random",
+      "files": [
+        {
+          "file": "projectiles/arrow-release/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "projectiles/arrow-release/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "projectiles/arrow-release/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_combat",
+      "role": "basic",
+      "element": "neutral",
+      "priority": 5,
+      "max_voices": 3,
+      "cooldown_ms": 40,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -4,
+          4
+        ],
+        "gain_db": [
+          -1.5,
+          1.5
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.projectiles.arrow-whoosh",
+      "path": "projectiles/arrow-whoosh",
+      "kind": "random",
+      "files": [
+        {
+          "file": "projectiles/arrow-whoosh/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "projectiles/arrow-whoosh/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_combat",
+      "role": "flight",
+      "element": "neutral",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -4,
+          4
+        ],
+        "gain_db": [
+          -1.5,
+          1.5
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.projectiles.spirit-arrow",
+      "path": "projectiles/spirit-arrow",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "projectiles/spirit-arrow/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_loops",
+      "role": "loop",
+      "element": "neutral",
+      "priority": 6,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 0.666667,
+        "loop_start_sample": 0,
+        "loop_end_sample": 32000,
+        "intro": "projectiles/arrow-release/sound.ogg",
+        "outro": "projectiles/arrow-hit/sound.ogg"
+      },
+      "sprite": "projectiles/spirit-arrow"
+    },
+    {
+      "event_id": "sfx.signature.beniko-ran.crimson-phoenix-ascension",
+      "path": "signature/beniko-ran/crimson-phoenix-ascension",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/beniko-ran/crimson-phoenix-ascension/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "flame",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Rise from the ashes, crimson phoenix!",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/beniko-ran/crimson-phoenix-ascension"
+    },
+    {
+      "event_id": "sfx.signature.emiri-hisui.jade-tempest-cleave",
+      "path": "signature/emiri-hisui/jade-tempest-cleave",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/emiri-hisui/jade-tempest-cleave/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "bloom",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Wind of the jade grove, carry my blade!",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/emiri-hisui/jade-tempest-cleave"
+    },
+    {
+      "event_id": "sfx.signature.garan.planet-bead",
+      "path": "signature/garan/planet-bead",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/garan/planet-bead/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "bloom",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Small worlds, turn for them. Heal what the rift tore.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/garan/planet-bead"
+    },
+    {
+      "event_id": "sfx.signature.homura-infernum.dragonwake",
+      "path": "signature/homura-infernum/dragonwake",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/homura-infernum/dragonwake/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "flame",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Burn, crown of the ember throne. Dragon, wake!",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/homura-infernum/dragonwake"
+    },
+    {
+      "event_id": "sfx.signature.hotaru-ame.firefly-rain",
+      "path": "signature/hotaru-ame/firefly-rain",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/hotaru-ame/firefly-rain/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "light",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Glow in the rain, little lights. Show me the way to their heart.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/hotaru-ame/firefly-rain"
+    },
+    {
+      "event_id": "sfx.signature.jin-kurogane.rain-cut",
+      "path": "signature/jin-kurogane/rain-cut",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/jin-kurogane/rain-cut/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "flame",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "The rain has not stopped. Neither have I.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/jin-kurogane/rain-cut"
+    },
+    {
+      "event_id": "sfx.signature.kohaku.ribbon-theft",
+      "path": "signature/kohaku/ribbon-theft",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/kohaku/ribbon-theft/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "bloom",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Nine ribbons, one little theft. I will take that, thank you!",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/kohaku/ribbon-theft"
+    },
+    {
+      "event_id": "sfx.signature.kuroha.mute-hook",
+      "path": "signature/kuroha/mute-hook",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/kuroha/mute-hook/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "void",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Hush. The gate hears only me.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/kuroha/mute-hook"
+    },
+    {
+      "event_id": "sfx.signature.mao-enka.enka-ranbu",
+      "path": "signature/mao-enka/enka-ranbu",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/mao-enka/enka-ranbu/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Dance, flame flower! Scatter them all!",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/mao-enka/enka-ranbu"
+    },
+    {
+      "event_id": "sfx.signature.mio-aoba.verdant-tide",
+      "path": "signature/mio-aoba/verdant-tide",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/mio-aoba/verdant-tide/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "tide",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Green leaves upon the waves, break upon my foe!",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/mio-aoba/verdant-tide"
+    },
+    {
+      "event_id": "sfx.signature.mizuki.third-tide",
+      "path": "signature/mizuki/third-tide",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/mizuki/third-tide/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_ultimate",
+      "role": "ultimate",
+      "element": "tide",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": true,
+      "voice_slot": {
+        "text": "First tide, second tide... the third one drowns you.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/mizuki/third-tide"
+    },
+    {
+      "event_id": "sfx.signature.nyxara-mikazuki.moonfall",
+      "path": "signature/nyxara-mikazuki/moonfall",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/nyxara-mikazuki/moonfall/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_ultimate",
+      "role": "ultimate",
+      "element": "void",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": true,
+      "voice_slot": {
+        "text": "Fall, dead moon. Your debt is called.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/nyxara-mikazuki/moonfall"
+    },
+    {
+      "event_id": "sfx.signature.nyxara-mikazuki.moonhunt-eclipse-charge",
+      "path": "signature/nyxara-mikazuki/moonhunt-eclipse-charge",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/nyxara-mikazuki/moonhunt-eclipse-charge/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "void",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Dead moon, open your eye. I name my prey.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/nyxara-mikazuki/moonhunt-eclipse-charge"
+    },
+    {
+      "event_id": "sfx.signature.renka-kuro.ruby-lotus-severance",
+      "path": "signature/renka-kuro/ruby-lotus-severance",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/renka-kuro/ruby-lotus-severance/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Bloom, red lotus. Every petal is a blade.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/renka-kuro/ruby-lotus-severance"
+    },
+    {
+      "event_id": "sfx.signature.seraphine-shion.unwritten-end",
+      "path": "signature/seraphine-shion/unwritten-end",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/seraphine-shion/unwritten-end/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "bloom",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "This ending is struck from the record.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/seraphine-shion/unwritten-end"
+    },
+    {
+      "event_id": "sfx.signature.shiden.ash-line",
+      "path": "signature/shiden/ash-line",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/shiden/ash-line/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "storm",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "One line. One breath. Ash.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/shiden/ash-line"
+    },
+    {
+      "event_id": "sfx.signature.shirase-kuren.crimson-requiem",
+      "path": "signature/shirase-kuren/crimson-requiem",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/shirase-kuren/crimson-requiem/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Sing, crimson blade. Let the white streak be your last sight.",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/shirase-kuren/crimson-requiem"
+    },
+    {
+      "event_id": "sfx.signature.vorr.star-chain",
+      "path": "signature/vorr/star-chain",
+      "kind": "single",
+      "files": [
+        {
+          "file": "signature/vorr/star-chain/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_signature",
+      "role": "signature",
+      "element": "storm",
+      "priority": 3,
+      "max_voices": 1,
+      "cooldown_ms": 120,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "voice_slot": {
+        "text": "Storm that ate my name, come down in chains!",
+        "start_s": 0.0,
+        "file": null,
+        "note": "Chant/callout slot. Needs an original or licensed voice; never imitate a real voice actor. Not generated."
+      },
+      "sprite": "signature/vorr/star-chain"
+    },
+    {
+      "event_id": "sfx.slashes.double-x-slash",
+      "path": "slashes/double-x-slash",
+      "kind": "random",
+      "files": [
+        {
+          "file": "slashes/double-x-slash/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "slashes/double-x-slash/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "slashes/double-x-slash/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_combat",
+      "role": "skill",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "slashes/double-x-slash"
+    },
+    {
+      "event_id": "sfx.slashes.heavy-crescent-slash",
+      "path": "slashes/heavy-crescent-slash",
+      "kind": "random",
+      "files": [
+        {
+          "file": "slashes/heavy-crescent-slash/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "slashes/heavy-crescent-slash/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "slashes/heavy-crescent-slash/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_combat",
+      "role": "skill",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 2,
+      "cooldown_ms": 60,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "slashes/heavy-crescent-slash"
+    },
+    {
+      "event_id": "sfx.slashes.sword-slash-arc",
+      "path": "slashes/sword-slash-arc",
+      "kind": "random",
+      "files": [
+        {
+          "file": "slashes/sword-slash-arc/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "slashes/sword-slash-arc/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "slashes/sword-slash-arc/sound_03.ogg",
+          "weight": 1
+        },
+        {
+          "file": "slashes/sword-slash-arc/sound_04.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_combat",
+      "role": "basic",
+      "element": "neutral",
+      "priority": 3,
+      "max_voices": 3,
+      "cooldown_ms": 40,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -4,
+          4
+        ],
+        "gain_db": [
+          -1.5,
+          1.5
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "slashes/sword-slash-arc"
+    },
+    {
+      "event_id": "sfx.ui.reveal-blaze",
+      "path": "ui/reveal-blaze",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ui/reveal-blaze/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "gacha",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.ui.reveal-eclipse",
+      "path": "ui/reveal-eclipse",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ui/reveal-eclipse/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "gacha",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.ui.reveal-nova",
+      "path": "ui/reveal-nova",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ui/reveal-nova/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "gacha",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.ui.reveal-spark",
+      "path": "ui/reveal-spark",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ui/reveal-spark/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "gacha",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.ui.summon-portal",
+      "path": "ui/summon-portal",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ui/summon-portal/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "gacha",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.ults.crescent-ultimate.aftermath",
+      "path": "ults/crescent-ultimate/aftermath",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ults/crescent-ultimate/aftermath/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_ultimate",
+      "role": "ult_stem",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.ults.crescent-ultimate.chant-bed",
+      "path": "ults/crescent-ultimate/chant-bed",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ults/crescent-ultimate/chant-bed/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_ultimate",
+      "role": "ult_stem",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.ults.crescent-ultimate.charge",
+      "path": "ults/crescent-ultimate/charge",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ults/crescent-ultimate/charge/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_ultimate",
+      "role": "ult_stem",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.ults.crescent-ultimate.cutin-sting",
+      "path": "ults/crescent-ultimate/cutin-sting",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ults/crescent-ultimate/cutin-sting/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_ultimate",
+      "role": "ult_stem",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false
+    },
+    {
+      "event_id": "sfx.ults.crescent-ultimate.full-mix",
+      "path": "ults/crescent-ultimate/full-mix",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ults/crescent-ultimate/full-mix/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_ultimate",
+      "role": "ultimate",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": true
+    },
+    {
+      "event_id": "sfx.ults.crescent-ultimate.release",
+      "path": "ults/crescent-ultimate/release",
+      "kind": "single",
+      "files": [
+        {
+          "file": "ults/crescent-ultimate/release/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_ultimate",
+      "role": "ultimate",
+      "element": "neutral",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": true
+    }
+  ],
+  "timelines": [
+    {
+      "event_id": "tl.ults.crescent-ultimate",
+      "kind": "timeline",
+      "bus": "sfx_ultimate",
+      "steps": [
+        {
+          "event_id": "sfx.ults.crescent-ultimate.charge",
+          "start_s": 0.0
+        },
+        {
+          "event_id": "sfx.ults.crescent-ultimate.chant-bed",
+          "start_s": 0.2
+        },
+        {
+          "event_id": "sfx.ults.crescent-ultimate.cutin-sting",
+          "start_s": 2.5
+        },
+        {
+          "event_id": "sfx.ults.crescent-ultimate.release",
+          "start_s": 3.75
+        },
+        {
+          "event_id": "sfx.ults.crescent-ultimate.aftermath",
+          "start_s": 5.55
+        }
+      ],
+      "premix": "ults/crescent-ultimate/full-mix/sound.ogg",
+      "note": "Generic ultimate. Play the stems on these offsets (or the premix). The cut-in sting should land on the cut-in art's first frame."
+    },
+    {
+      "event_id": "tl.signature.nyxara-mikazuki.ultimate",
+      "kind": "timeline",
+      "bus": "sfx_ultimate",
+      "steps": [
+        {
+          "event_id": "sfx.signature.nyxara-mikazuki.moonhunt-eclipse-charge",
+          "start_s": 0.0
+        },
+        {
+          "event_id": "sfx.ults.crescent-ultimate.chant-bed",
+          "start_s": 1.0,
+          "note": "under the chant voice slot"
+        },
+        {
+          "event_id": "sfx.ults.crescent-ultimate.cutin-sting",
+          "start_s": 3.4
+        },
+        {
+          "event_id": "sfx.signature.nyxara-mikazuki.moonfall",
+          "start_s": 4.6,
+          "note": "start together with the Moonfall sprite frame 0"
+        }
+      ],
+      "note": "Suggested order only; align the offsets to the real cut-in animation when it is wired. Moonfall and the crescent release share the 'ah' minor choir stab."
+    }
+  ],
+  "switches": [
+    {
+      "event_id": "sw.ui.gacha-reveal",
+      "kind": "switch",
+      "bus": "ui_gacha",
+      "switch_on": "rarity",
+      "cases": {
+        "spark": "sfx.ui.reveal-spark",
+        "blaze": "sfx.ui.reveal-blaze",
+        "nova": "sfx.ui.reveal-nova",
+        "eclipse": "sfx.ui.reveal-eclipse"
+      },
+      "rarity_mapping": null,
+      "rarity_mapping_note": "Leave open: the game's rarity ids (sprites use lr/sr/ssr/ur) are mapped to tiers later.",
+      "multi_pull_rule": "On a 10-pull play sfx.ui.summon-portal once, then only the highest tier's reveal sting once; other cards get no sting (card-flip sound to come with batch 3)."
+    }
+  ]
+}
