@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.auras.aura-void.outro",
+  "name": "outro",
+  "parent_loop": "auras/aura-void",
+  "role": "loop_edge",
+  "bus": "sfx_loops",
+  "element": "void",
+  "description": "Release that follows the loop end of auras/aura-void",
+  "duration_s": 0.7,
+  "channels": 2,
+  "sample_rate": 48000,
+  "loudness": {
+    "max400_lufs": -22.97,
+    "note": "same gain as the mastered loop"
+  },
+  "true_peak_dbtp": -10.61,
+  "phone_loss_db": -6.26,
+  "type": "one-shot",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material"
+}

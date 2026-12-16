@@ -21,16 +21,58 @@
       "anticipation": 0.0,
       "peak": 0.25,
       "end": 0.5833
-    }
+    },
+    "sprite_version": null
   },
   "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
-  "duration_s": 1.224,
-  "sample_rate": 48000,
-  "channels": 2,
-  "type": "one-shot",
-  "loudness_lufs": -14.0,
-  "true_peak_dbtp": -3.1,
   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
   "license": "Original procedural work, no third-party material",
-  "generator": "tools/build_sprites.py::buff_power_up"
+  "generator": "tools/build_sprites.py::buff_power_up",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.abilities.buff-power-up",
+  "element": "light",
+  "role": "status",
+  "bus": "sfx_magic",
+  "priority": 4,
+  "max_voices": 2,
+  "cooldown_ms": 120,
+  "role_offset_db": -1.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -13.02,
+    "integrated_lufs": -15.78,
+    "target_max400_lufs": -13.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -2.18,
+  "phone_loss_db": -1.57,
+  "phone_retained_pct": 44.9,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -1.56
+  },
+  "mono_fold_loss_db": -1.32,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 1.224,
+  "type": "one-shot",
+  "transient_s": [
+    0.25
+  ],
+  "tail_s": 0.57,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null
 }

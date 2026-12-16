@@ -3,15 +3,51 @@
   "category": "ui",
   "description": "Gacha summon: swirling portal charge and opening burst",
   "sprite": null,
-  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
-  "duration_s": 2.582,
-  "sample_rate": 48000,
-  "channels": 2,
-  "type": "one-shot",
-  "peak_at_s": 1.8,
-  "loudness_lufs": -18.0,
-  "true_peak_dbtp": -6.6,
+  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; transient_s says where the hit is inside the file.",
   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
   "license": "Original procedural work, no third-party material",
-  "generator": "tools/build_core.py::ui_summon_portal"
+  "generator": "tools/build_core.py::ui_summon_portal",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.ui.summon-portal",
+  "element": "neutral",
+  "role": "gacha",
+  "bus": "ui_gacha",
+  "priority": 2,
+  "max_voices": 1,
+  "cooldown_ms": 100,
+  "role_offset_db": -2.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -14.0,
+    "integrated_lufs": -18.06,
+    "target_max400_lufs": -14.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -5.92,
+  "phone_loss_db": -0.19,
+  "phone_retained_pct": 91.4,
+  "phone_fix": null,
+  "mono_fold_loss_db": -1.69,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 2.582,
+  "type": "one-shot",
+  "transient_s": [
+    1.8
+  ],
+  "tail_s": 0.84,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "peak_at_s": 1.8
 }

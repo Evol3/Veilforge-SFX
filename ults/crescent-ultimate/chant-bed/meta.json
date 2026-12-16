@@ -1,17 +1,63 @@
 {
   "name": "crescent-ultimate/chant-bed",
   "category": "ultimate",
-  "description": "Musical bed under a chanted spell call (no voice)",
+  "description": "Voice-like choir bed with ritual drum pulses under a chanted spell call (no real voice)",
   "sprite": null,
-  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
-  "duration_s": 2.618,
-  "sample_rate": 48000,
-  "channels": 2,
-  "type": "one-shot",
-  "peak_at_s": null,
-  "loudness_lufs": -14.0,
-  "true_peak_dbtp": -3.9,
+  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; transient_s says where the hit is inside the file.",
   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
   "license": "Original procedural work, no third-party material",
-  "generator": "tools/build_core.py::ult_chant_bed"
+  "generator": "tools/build_core.py::ult_chant_bed",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.ults.crescent-ultimate.chant-bed",
+  "element": "neutral",
+  "role": "ult_stem",
+  "bus": "sfx_ultimate",
+  "priority": 2,
+  "max_voices": 1,
+  "cooldown_ms": 0,
+  "role_offset_db": -5.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -17.0,
+    "integrated_lufs": -19.91,
+    "target_max400_lufs": -17.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -6.15,
+  "phone_loss_db": -2.93,
+  "phone_retained_pct": 28.3,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -2.93
+  },
+  "mono_fold_loss_db": -1.14,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 2.611,
+  "type": "one-shot",
+  "transient_s": [
+    0.285,
+    0.34,
+    0.74,
+    0.79,
+    1.69,
+    2.135,
+    2.455
+  ],
+  "tail_s": 0.425,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null
 }

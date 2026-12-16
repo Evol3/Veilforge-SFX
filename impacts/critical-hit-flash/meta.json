@@ -1,7 +1,7 @@
 {
   "name": "critical-hit-flash",
   "category": "impact",
-  "description": "Critical hit flash: heavy boom and low body with one short glint",
+  "description": "Critical hit: inhale, whip-crack, heavy body, double-tap thump, air streak and one short glint",
   "sprite": {
     "repo": "Evol3/Veilforge-Attacks",
     "path": "impacts/critical-hit-flash",
@@ -27,16 +27,83 @@
       "hits": [
         0.1111
       ]
-    }
+    },
+    "sprite_version": null
   },
   "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
-  "duration_s": 1.168,
-  "sample_rate": 48000,
-  "channels": 2,
-  "type": "one-shot",
-  "loudness_lufs": -14.0,
-  "true_peak_dbtp": -2.8,
   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
   "license": "Original procedural work, no third-party material",
-  "generator": "tools/build_sprites.py::critical_hit_flash"
+  "generator": "tools/build_sprites.py::critical_hit_flash",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.impacts.critical-hit-flash",
+  "element": "neutral",
+  "role": "crit",
+  "bus": "sfx_combat",
+  "priority": 3,
+  "max_voices": 2,
+  "cooldown_ms": 60,
+  "role_offset_db": 2.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -10.0,
+    "integrated_lufs": -12.37,
+    "target_max400_lufs": -10.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -1.51,
+  "phone_loss_db": -4.74,
+  "phone_retained_pct": 21.5,
+  "phone_fix": {
+    "applied": true,
+    "implied_bass_gain": 1.1,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -6.55
+  },
+  "mono_fold_loss_db": -1.42,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 1.163,
+  "type": "one-shot",
+  "transient_s": [
+    0.1111
+  ],
+  "tail_s": 0.555,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": true,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    },
+    {
+      "file": "sound_02.ogg",
+      "weight": 1
+    }
+  ],
+  "random": {
+    "pitch_pct": [
+      -2,
+      2
+    ],
+    "gain_db": [
+      -0.5,
+      0.5
+    ],
+    "no_repeat": true
+  },
+  "variant_metrics": [
+    {
+      "file": "sound.ogg",
+      "max400_lufs": -10.0,
+      "true_peak_dbtp": -1.51
+    },
+    {
+      "file": "sound_02.ogg",
+      "max400_lufs": -10.23,
+      "true_peak_dbtp": -1.68
+    }
+  ]
 }

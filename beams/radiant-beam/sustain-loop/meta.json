@@ -1,48 +1,22 @@
 {
+  "schema_version": 2,
   "name": "sustain-loop",
-  "category": "beam",
-  "description": "Loopable beam body for holding the sustain frames longer",
-  "sprite": {
-    "repo": "Evol3/Veilforge-Attacks",
-    "path": "beams/radiant-beam",
-    "skill_name": "Solaris Ray",
-    "chant": "Gather, light of a thousand suns!",
-    "frames": 8,
-    "fps": 14,
-    "frame_ms": 71.43,
-    "sprite_duration_ms": 571,
-    "loop": false,
-    "sync_frames": {
-      "anticipation": 0,
-      "peak": 2,
-      "end": 7,
-      "hits": [
-        2,
-        3,
-        4
-      ]
-    },
-    "sync_seconds": {
-      "anticipation": 0.0,
-      "peak": 0.1429,
-      "end": 0.5,
-      "hits": [
-        0.1429,
-        0.2143,
-        0.2857
-      ]
-    }
-  },
-  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
-  "duration_s": 2.0,
-  "sample_rate": 48000,
-  "channels": 2,
+  "alias_of": "beams/beam-sustain",
+  "event_id": "sfx.beams.radiant-beam.sustain-loop",
+  "file": "beams/beam-sustain/sound.ogg",
   "type": "loop",
-  "loudness_lufs": -16.0,
-  "true_peak_dbtp": -6.1,
-  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "loop": {
+    "loop_start_s": 0.0,
+    "loop_end_s": 2.0,
+    "loop_start_sample": 0,
+    "loop_end_sample": 96000,
+    "intro": "beams/beam-charge/sound.ogg",
+    "outro": "beams/beam-end/sound.ogg"
+  },
+  "role": "loop",
+  "bus": "sfx_loops",
+  "element": "light",
+  "description": "Sustain loop for holding beams/radiant-beam (ping-pong frames 03-04). Same audio as beams/beam-sustain; no duplicate file is stored.",
   "license": "Original procedural work, no third-party material",
-  "generator": "tools/build_sprites.py::radiant_beam_sustain",
-  "loop_start_s": 0.0,
-  "loop_end_s": 2.0
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples"
 }

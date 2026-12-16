@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.auras.battle-aura-gold.outro",
+  "name": "outro",
+  "parent_loop": "auras/battle-aura-gold",
+  "role": "loop_edge",
+  "bus": "sfx_loops",
+  "element": "flame",
+  "description": "Release that follows the loop end of auras/battle-aura-gold",
+  "duration_s": 0.7,
+  "channels": 2,
+  "sample_rate": 48000,
+  "loudness": {
+    "max400_lufs": -25.3,
+    "note": "same gain as the mastered loop"
+  },
+  "true_peak_dbtp": -12.64,
+  "phone_loss_db": -1.88,
+  "type": "one-shot",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material"
+}

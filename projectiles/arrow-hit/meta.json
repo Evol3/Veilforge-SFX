@@ -1,17 +1,101 @@
 {
   "name": "arrow-hit",
   "category": "projectile",
-  "description": "Arrow impact: wooden thunk and low thud into the target",
+  "description": "Arrow impact: tip crack, dull wooden knock and small thud (no shaft ring)",
   "sprite": null,
-  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
-  "duration_s": 0.36,
-  "sample_rate": 48000,
-  "channels": 2,
-  "type": "one-shot",
-  "peak_at_s": 0.0,
-  "loudness_lufs": -14.0,
-  "true_peak_dbtp": -2.4,
+  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; transient_s says where the hit is inside the file.",
   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
   "license": "Original procedural work, no third-party material",
-  "generator": "tools/build_core.py::arrow_hit"
+  "generator": "tools/build_core.py::arrow_hit",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.projectiles.arrow-hit",
+  "element": "neutral",
+  "role": "basic",
+  "bus": "sfx_combat",
+  "priority": 3,
+  "max_voices": 3,
+  "cooldown_ms": 40,
+  "role_offset_db": -3.5,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -15.78,
+    "integrated_lufs": -15.79,
+    "target_max400_lufs": -15.5,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -2.68,
+  "phone_loss_db": -3.75,
+  "phone_retained_pct": 30.5,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -3.69
+  },
+  "mono_fold_loss_db": 0.0,
+  "mono_ok": true,
+  "channels": 1,
+  "sample_rate": 48000,
+  "duration_s": 0.19,
+  "type": "one-shot",
+  "transient_s": [
+    0.0
+  ],
+  "tail_s": 0.15,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    },
+    {
+      "file": "sound_02.ogg",
+      "weight": 1
+    },
+    {
+      "file": "sound_03.ogg",
+      "weight": 1
+    },
+    {
+      "file": "sound_04.ogg",
+      "weight": 1
+    }
+  ],
+  "random": {
+    "pitch_pct": [
+      -4,
+      4
+    ],
+    "gain_db": [
+      -1.5,
+      1.5
+    ],
+    "no_repeat": true
+  },
+  "variant_metrics": [
+    {
+      "file": "sound.ogg",
+      "max400_lufs": -15.78,
+      "true_peak_dbtp": -2.68
+    },
+    {
+      "file": "sound_02.ogg",
+      "max400_lufs": -15.91,
+      "true_peak_dbtp": -2.68
+    },
+    {
+      "file": "sound_03.ogg",
+      "max400_lufs": -15.78,
+      "true_peak_dbtp": -2.68
+    },
+    {
+      "file": "sound_04.ogg",
+      "max400_lufs": -15.72,
+      "true_peak_dbtp": -2.68
+    }
+  ],
+  "peak_at_s": 0.0
 }

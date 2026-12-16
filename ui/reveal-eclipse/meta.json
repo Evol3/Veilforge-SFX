@@ -1,17 +1,53 @@
 {
   "name": "reveal-eclipse",
   "category": "ui",
-  "description": "Rarity reveal sting: Eclipse (highest)",
+  "description": "Rarity reveal sting: Eclipse (rung 4, dark swell, held breath, sub-drop burst and choir)",
   "sprite": null,
-  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
-  "duration_s": 3.424,
-  "sample_rate": 48000,
-  "channels": 2,
-  "type": "one-shot",
-  "peak_at_s": 0.95,
-  "loudness_lufs": -18.0,
-  "true_peak_dbtp": -3.3,
+  "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; transient_s says where the hit is inside the file.",
   "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
   "license": "Original procedural work, no third-party material",
-  "generator": "tools/build_core.py::reveal_eclipse"
+  "generator": "tools/build_core.py::reveal_eclipse",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.ui.reveal-eclipse",
+  "element": "neutral",
+  "role": "gacha",
+  "bus": "ui_gacha",
+  "priority": 2,
+  "max_voices": 1,
+  "cooldown_ms": 100,
+  "role_offset_db": 2.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -10.14,
+    "integrated_lufs": -14.4,
+    "target_max400_lufs": -10.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -1.62,
+  "phone_loss_db": -2.66,
+  "phone_retained_pct": 33.6,
+  "phone_fix": null,
+  "mono_fold_loss_db": -1.75,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 3.496,
+  "type": "one-shot",
+  "transient_s": [
+    1.05
+  ],
+  "tail_s": 1.675,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "peak_at_s": 1.05
 }

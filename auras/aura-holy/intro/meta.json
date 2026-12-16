@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.auras.aura-holy.intro",
+  "name": "intro",
+  "parent_loop": "auras/aura-holy",
+  "role": "loop_edge",
+  "bus": "sfx_loops",
+  "element": "light",
+  "description": "Onset that flows into loop sample 0 of auras/aura-holy",
+  "duration_s": 0.8,
+  "channels": 2,
+  "sample_rate": 48000,
+  "loudness": {
+    "max400_lufs": -22.76,
+    "note": "same gain as the mastered loop"
+  },
+  "true_peak_dbtp": -13.26,
+  "phone_loss_db": -1.15,
+  "type": "one-shot",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material"
+}

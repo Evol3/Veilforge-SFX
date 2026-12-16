@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.auras.aura-tide.intro",
+  "name": "intro",
+  "parent_loop": "auras/aura-tide",
+  "role": "loop_edge",
+  "bus": "sfx_loops",
+  "element": "tide",
+  "description": "Onset that flows into loop sample 0 of auras/aura-tide",
+  "duration_s": 0.7,
+  "channels": 2,
+  "sample_rate": 48000,
+  "loudness": {
+    "max400_lufs": -23.8,
+    "note": "same gain as the mastered loop"
+  },
+  "true_peak_dbtp": -13.62,
+  "phone_loss_db": -0.54,
+  "type": "one-shot",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material"
+}
