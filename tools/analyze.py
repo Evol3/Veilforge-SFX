@@ -1,4 +1,4 @@
-"""Analyse rendered sounds: levels, band balance, clicks, loop seams; write spectrogram sheets to review/."""
+"""Analyse rendered sounds (lufs column = max400, see tools/audiometrics.py): levels, band balance, clicks, loop seams; write spectrogram sheets to review/."""
 import glob, json, os, sys
 import numpy as np
 from scipy.io import wavfile
@@ -15,7 +15,7 @@ for f in files:
     key = os.path.relpath(os.path.dirname(f), ROOT)
     sr, x = wavfile.read(f)
     x = x.astype(float) / 32768
-    m = x.mean(axis=1)
+    m = x.mean(axis=1) if x.ndim == 2 else x
     meta = json.load(open(os.path.join(os.path.dirname(f), "meta.json")))
     fr, t, S = signal.spectrogram(m, sr, nperseg=1024, noverlap=768)
     P = S.mean(axis=1) + 1e-20
@@ -32,7 +32,7 @@ for f in files:
         seam = float(jump / (typ + 1e-9))
         # also compare looped copies spectra: fine if periodic
     dc = float(np.mean(m))
-    rows.append(dict(key=key, dur=round(len(m)/sr, 2), lufs=meta["loudness_lufs"], tp=meta["true_peak_dbtp"],
+    rows.append(dict(key=key, dur=round(len(m)/sr, 2), lufs=(meta.get("loudness") or {}).get("max400_lufs", meta.get("loudness_lufs")), tp=meta.get("true_peak_dbtp"),
                      low=round(b(20, 150), 1), mid=round(b(150, 2000), 1), hi=round(b(2000, 5000), 1), top=round(b(5000, 24000), 1),
                      centroid=int(centroid), click=round(click, 2), seam=None if seam is None else round(seam, 2), dc=round(dc, 5),
                      start=round(float(np.abs(m[:4]).max()), 4), enddb=round(20*np.log10(np.sqrt(np.mean(m[-480:]**2))+1e-9), 1)))

@@ -163,16 +163,18 @@ def fire_cast():
 
 
 def fire_hit():
+    """Flame spell hit (frequent): a tight 'fwump-snap' flare with a bright sizzle spatter, deliberately smaller and
+    brighter than the Crimson Nova burst (which owns the big rolling roar)."""
     r = rng_for(302)
-    d = 1.2
-    b = impact_body(1.0, r, 130, 38, 0.3, crack=0.8, crack_band=(500, 3500), drive=2.5)
-    b = b + 1.0 * noise_burst(1.0, r, 300, 3000, 0.12) + 0.5 * band(white(1.0, r), 1500, 7000) * env_exp(1.0, 0.05)
-    boom = band(pink(1.0, r), 60, 600) * env_exp(1.0, 0.3)
-    fl = crackle(0.9, r, 90, 900, 6000) * env_exp(0.9, 0.3)
-    c = place(silence(d), b, 0)
-    c = place(c, boom, 0, 0.8)
-    c = place(c, fl, 0.08, 0.45)
-    return reverb(c, r, decay=0.9, mix=0.2), dict(peak_at=0.0, kind="one-shot")
+    d = 0.85
+    c = silence(d)
+    c = place(c, impact_body(0.5, r, 170, 70, 0.12, crack=1.0, crack_band=(1200, 6000), drive=2.0), 0, 0.8)
+    c = place(c, band(pink(0.35, r), 250, 2200) * env_exp(0.35, 0.07, 0.002), 0, 0.9)
+    c = place(c, band(white(0.12, r), 2500, 9000) * env_exp(0.12, 0.02, 0.0005), 0, 0.5)
+    c = place(c, sub_drop(110, 60, 0.18, 0.05), 0, 0.3)
+    c = place(c, crackle(0.7, r, 160, 2500, 10000) * env_exp(0.7, 0.18), 0.03, 0.55)
+    c = place(c, band(white(0.6, r), 3000, 9000) * env_exp(0.6, 0.2, 0.02), 0.05, 0.12)
+    return reverb(c, r, decay=0.6, mix=0.15), dict(peak_at=0.0, kind="one-shot")
 
 
 def ice_cast():
@@ -278,18 +280,6 @@ def light_cast():
     return reverb(c, r, decay=1.2, mix=0.3), dict(peak_at=0.7, kind="one-shot")
 
 
-def light_hit():
-    r = rng_for(308)
-    d = 1.2
-    burst = band(white(0.3, r), 2000, 12000) * env_exp(0.3, 0.05)
-    chord = choir_pad(1.0, [523, 659, 784, 1046, 1318], r, 0.01) * env_exp(1.0, 0.35, attack=0.003)
-    c = place(silence(d), burst, 0, 0.45)
-    c = place(c, chord, 0, 0.55)
-    c = place(c, sub_drop(150, 60, 0.5, 0.1), 0, 0.5)
-    c = place(c, air_shimmer(1.0, r, 2500, 7500, 7) * env_exp(1.0, 0.3, 0.01), 0.02, 0.16)
-    return reverb(c, r, decay=1.3, mix=0.3), dict(peak_at=0.0, kind="one-shot")
-
-
 def void_cast():
     r = rng_for(309)
     d = 1.1
@@ -302,23 +292,6 @@ def void_cast():
     c = place(c, drone, 0.05, 0.6)
     c = place(c, cluster, 0.05, 0.12)
     return reverb(c, r, decay=1.0, mix=0.3), dict(peak_at=0.8, kind="one-shot")
-
-
-def void_hit():
-    r = rng_for(310)
-    d = 1.2
-    suck = reverse(noise_burst(0.18, r, 200, 4000, 0.06))
-    boom = sub_drop(110, 28, 1.0, 0.35, 3.0)
-    boom = boom + 0.8 * noise_burst(1.0, r, 150, 1800, 0.12)
-    dark = band(pink(0.9, r), 40, 400) * env_exp(0.9, 0.3)
-    ring = fm(glide(420, 180, 0.8), 1.41, 4.0, 0.8, index_env=env_exp(0.8, 0.2)) * env_exp(0.8, 0.3)
-    tail = reverse(band(white(0.6, r), 300, 3000) * env_exp(0.6, 0.2))
-    c = place(silence(d), suck, 0.0, 0.5)
-    c = place(c, boom, 0.16, 1.0)
-    c = place(c, dark, 0.16, 0.7)
-    c = place(c, filt(ring, "low", 500), 0.16, 0.3)
-    c = place(c, tail, 0.2, 0.15)
-    return reverb(c, r, decay=1.2, mix=0.28), dict(peak_at=0.16, kind="one-shot")
 
 
 def nature_cast():
@@ -337,20 +310,6 @@ def nature_cast():
     wind = band(pink(0.8, r), 300, 1500) * env_swell(0.8, 0.5)
     c = place(c, wind, 0.0, 0.35)
     return reverb(c, r, decay=0.7, mix=0.2), dict(peak_at=0.5, kind="one-shot")
-
-
-def nature_hit():
-    r = rng_for(312)
-    d = 0.9
-    thud = sub_drop(170, 70, 0.5, 0.1, 1.8)
-    wood = wood_thunk(0.3, r, 170, 0.05)
-    burst = band(white(0.5, r), 1500, 8000) * env_exp(0.5, 0.12)
-    rustle = crackle(0.6, r, 120, 2000, 9000) * env_exp(0.6, 0.18)
-    c = place(silence(d), thud, 0, 0.9)
-    c = place(c, wood, 0, 0.5)
-    c = place(c, burst, 0, 0.4)
-    c = place(c, rustle, 0.03, 0.35)
-    return reverb(c, r, decay=0.6, mix=0.18), dict(peak_at=0.0, kind="one-shot")
 
 
 # ---------------------------------------------------------------- projectiles
@@ -376,20 +335,6 @@ def arrow_whoosh():
     c = place(silence(d), w, 0, 1.0)
     c = place(c, whistle, 0, 0.12)
     return mix((c, 1)), dict(peak_at=0.22, kind="one-shot")
-
-
-def arrow_hit():
-    r = rng_for(403)
-    d = 0.45
-    thunk = sub_drop(190, 80, 0.35, 0.06, 1.6)
-    wood = wood_thunk(0.3, r, 210, 0.045)
-    tip = noise_burst(0.1, r, 1200, 5000, 0.012)
-    shaft = pluck(140, 0.3, r, damp=0.985, bright=0.3)
-    c = place(silence(d), thunk, 0, 1.0)
-    c = place(c, wood, 0, 0.6)
-    c = place(c, tip, 0, 0.4)
-    c = place(c, shaft, 0.01, 0.25)
-    return mix((c, 1)), dict(peak_at=0.0, kind="one-shot")
 
 
 # ---------------------------------------------------------------- beam
@@ -427,7 +372,7 @@ def beam_sustain():
     sub = np.sin(2 * np.pi * per(55) * t)
     hiss = periodic_noise(n, r, 2000, 10000) * periodic_env_mod(n, 9, 0.4, 1.0)
     pulse = np.sin(2 * np.pi * per(660) * t + 2 * np.sin(2 * np.pi * per(11) * t)) * periodic_env_mod(n, 6, 0.5)
-    y = 0.55 * core / 3 + 0.5 * sub + 0.18 * hiss + 0.15 * pulse
+    y = 0.8 * core / 3 + 0.1 * sub + 0.18 * hiss + 0.15 * pulse
     # circular filtering keeps the loop seamless: filter twice around
     y = np.tile(y, 3)
     y = filt(y, "high", 35)
@@ -474,37 +419,6 @@ def aura_flame():
     y = np.tile(y, 3)
     y = filt(y, "high", 35)[n:2 * n]
     return mix((y, 1)), dict(kind="loop", loop=(0.0, L))
-
-
-def aura_holy():
-    r = rng_for(602)
-    L = 4.0
-    n = loop_len(L)
-    t = np.arange(n) / SR
-    def per(f):
-        return round(f * L) / L
-    pad = np.zeros(n)
-    chans = []
-    for side in (0, 1):
-        pad = np.zeros(n)
-        for j, (f, cyc) in enumerate(zip([261.6, 329.6, 392.0, 523.3, 784.0], [1, 2, 1, 3, 2])):
-            # gentle chorus: one steady voice + one quiet detuned voice (no deep cancellation dips)
-            ph = side * (0.8 + 0.5 * j)
-            pad += np.sin(2 * np.pi * per(f) * t + ph) * periodic_env_mod(n, cyc, 0.15, side) / 5
-            pad += 0.35 * np.sin(2 * np.pi * (per(f) + 1 / L) * t + 1.3 * ph + j) * periodic_env_mod(n, cyc, 0.15, side + 1) / 5
-        chans.append(pad)
-    shimmer_ = np.zeros(n)
-    for f, cyc in zip([2093, 2637, 3136, 4186], [3, 5, 4, 7]):
-        shimmer_ += np.sin(2 * np.pi * per(f) * t) * periodic_env_mod(n, cyc, 0.9) ** 3 / 4
-    air = periodic_noise(n, r, 5000, 12000) * periodic_env_mod(n, 2, 0.5) * 0.05
-    bells = np.zeros(n)
-    out = []
-    for side in (0, 1):
-        sh = shimmer_ if side == 0 else np.roll(shimmer_, n // 7)
-        y = 0.7 * chans[side] + 0.06 * sh + air + 0.0 * bells
-        y = cfilt(y, "high", 40)
-        out.append(y)
-    return np.stack(out, axis=1), dict(kind="loop", loop=(0.0, L))
 
 
 def aura_void():
@@ -554,26 +468,6 @@ def ult_charge():
     return reverb(c, r, decay=0.8, mix=0.18), dict(peak_at=T, kind="one-shot")
 
 
-def ult_chant_bed():
-    r = rng_for(702)
-    d = 2.6
-    T = 2.4
-    # mystic harmonic bed under a future chant: choir-like pad, ritual pulse, shimmer. No voice.
-    pad = choir_pad(T, [220, 261.6, 329.6, 440], r, 0.4)
-    pad2 = choir_pad(T, [110, 164.8], r, 0.6)
-    env = env_swell(T, 0.75, 1.0)
-    t = t_axis(T)
-    pulse = (0.7 + 0.3 * np.sin(2 * np.pi * 2.0 * t - np.pi / 2))
-    drone = osc(55, T, "tri") * env
-    bells = silence(T)
-    c = place(silence(d), pad * env * pulse, 0, 0.35)
-    c = place(c, pad2 * env, 0, 0.3)
-    c = place(c, drone, 0, 0.35)
-    c = place(c, bells, 0, 1.0)
-    c = place(c, air_shimmer(T, r, 2000, 6000, 4) * env, 0, 0.08)
-    return reverb(c, r, decay=1.6, mix=0.35), dict(peak_at=None, kind="one-shot")
-
-
 def ult_cutin_sting():
     r = rng_for(703)
     d = 1.6
@@ -591,37 +485,6 @@ def ult_cutin_sting():
     return reverb(c, r, decay=1.1, mix=0.3), dict(peak_at=0.0, kind="one-shot")
 
 
-def ult_release():
-    r = rng_for(704)
-    d = 2.2
-    w = whoosh(0.6, r, 250, 3000, 900, peak=0.7, width=1.8, colour="pink")
-    s = shing(1.0, r, 1900, 1.5, 0.35)
-    boom = impact_body(1.6, r, 140, 32, 0.45, crack=1.0, crack_band=(700, 5000), drive=3.0)
-    beamy = detuned_saw(glide(600, 120, 1.0, 0.6), 1.0) 
-    beamy = filt(beamy, "low", 2500) * env_exp(1.0, 0.3)
-    c = place(silence(d), w, 0.0, 0.9)
-    c = place(c, s, 0.32, 0.7)  # crescent blade edge
-    c = place(c, boom, 0.34, 1.0)
-    c = place(c, boom + 0.6 * noise_burst(1.6, r, 150, 1500, 0.2), 0.34, 0.4)
-    c = place(c, beamy, 0.34, 0.35)
-    c = place(c, rubble(1.2, r, 22, 120, 1500, 0.05), 0.4, 0.3)
-    c = place(c, air_tail(1.0, r, 1500, 6000, 0.25), 0.36, 0.2)
-    return reverb(c, r, decay=1.4, mix=0.28), dict(peak_at=0.34, kind="one-shot")
-
-
-def ult_aftermath():
-    r = rng_for(705)
-    d = 2.6
-    rumble = band(pink(2.2, r), 30, 250) * env_exp(2.2, 0.7, 0.05)
-    debris = crackle(2.2, r, 35, 800, 6000) * env_exp(2.2, 0.6)
-    wind = band(pink(2.2, r), 300, 1500) * env_exp(2.2, 0.8, 0.2)
-    c = place(silence(d), rumble, 0, 0.8)
-    c = place(c, debris, 0.05, 0.3)
-    c = place(c, wind, 0, 0.3)
-    c = place(c, rubble(2.0, r, 26, 150, 1800, 0.05, seed_decay=2.0), 0.1, 0.25)
-    return reverb(c, r, decay=1.6, mix=0.3), dict(peak_at=0.0, kind="one-shot")
-
-
 ULT_TIMELINE = [  # (stem, start seconds)
     ("charge", 0.0),
     ("chant-bed", 0.2),
@@ -629,23 +492,6 @@ ULT_TIMELINE = [  # (stem, start seconds)
     ("release", 3.75),
     ("aftermath", 5.55),
 ]
-
-
-def ult_full_mix():
-    stems = {"charge": ult_charge()[0], "chant-bed": ult_chant_bed()[0], "cutin-sting": ult_cutin_sting()[0],
-             "release": ult_release()[0], "aftermath": ult_aftermath()[0]}
-    gains = {"charge": 0.8, "chant-bed": 0.55, "cutin-sting": 0.9, "release": 1.0, "aftermath": 0.75}
-    total = 8.2
-    c = np.zeros((n_samples(total), 2))
-    for name, st in ULT_TIMELINE:
-        x = to_stereo(stems[name])
-        p = n_samples(st)
-        m = min(len(x), len(c) - p)
-        c[p:p + m] += gains[name] * x[:m]
-    # short dip/silence before release for the anime "held breath"
-    a, b = n_samples(3.6), n_samples(3.75)
-    c[a:b] *= np.linspace(1, 0.25, b - a)[:, None]
-    return c, dict(peak_at=3.75 + 0.34, kind="one-shot")
 
 
 # ---------------------------------------------------------------- UI / gacha
@@ -677,60 +523,294 @@ def _arp(c, freqs, start, step, gain, decay=0.3, length=0.8, bright=0.4):
     return c
 
 
-def reveal_spark():
-    r = rng_for(802)
+# ---------------------------------------------------------------- registry
+# ---------------------------------------------------------------- phase-3 recipes (study/03-06)
+
+def light_hit():
+    r = rng_for(308)
+    d = 1.1
+    burst = band(white(0.3, r), 1500, 9000) * env_exp(0.3, 0.04)
+    chord = formant_choir(0.9, [261.6, 329.6, 392.0], r, "ah", 0.004) * env_exp(0.9, 0.3, attack=0.003)
+    warm = band(pink(0.6, r), 400, 2500) * env_exp(0.6, 0.12, 0.002)
+    c = place(silence(d), burst, 0, 0.5)
+    c = place(c, chord, 0, 0.9)
+    c = place(c, warm, 0, 0.45)
+    c = place(c, sub_drop(160, 80, 0.3, 0.06), 0, 0.15)
+    c = place(c, air_shimmer(0.8, r, 2500, 7000, 7) * env_exp(0.8, 0.25, 0.01), 0.02, 0.12)
+    return reverb(c, r, decay=1.2, mix=0.28), dict(peak_at=0.0, kind="one-shot")
+
+
+def void_hit():
+    """Transient at 0 (fixes the late 0.16 s hit). Tear + boom on the hit, inward suck after it, no stray late peak."""
+    r = rng_for(310)
+    d = 1.1
+    tear = band(white(0.12, r), 500, 3500) * env_exp(0.12, 0.022, 0.0005)
+    boom = sub_drop(110, 32, 0.9, 0.28, 3.0) + 0.7 * noise_burst(0.9, r, 150, 1500, 0.09)
+    rip = growl(0.55, 75, 46, r, rough=34, formant=(300, 1000)) * env_exp(0.55, 0.14, 0.002)
+    suck = reverse(band(white(0.3, r), 300, 2500) * env_exp(0.3, 0.12)) * np.linspace(1, 0.4, n_samples(0.3))
+    dark = band(pink(0.9, r), 50, 400) * env_exp(0.9, 0.25)
+    c = place(silence(d), tear, 0, 0.8)
+    c = place(c, boom, 0, 1.0)
+    c = place(c, rip, 0.004, 0.7)
+    c = place(c, dark, 0, 0.45)
+    c = place(c, suck, 0.12, 0.18)
+    return reverb(c, r, decay=1.1, mix=0.25), dict(peak_at=0.0, kind="one-shot")
+
+
+def nature_hit():
+    r = rng_for(312)
+    d = 0.8
+    knock = wood_thunk(0.4, r, 240, 0.04)
+    crack = band(white(0.08, r), 900, 5000) * env_exp(0.08, 0.012, 0.0005)
+    leaves = cloth_flutter(0.6, r, 30, 1200, 6500) * env_exp(0.6, 0.18, 0.005)
+    earth = sub_drop(130, 60, 0.35, 0.07, 1.4) + 0.6 * noise_burst(0.35, r, 120, 700, 0.05)
+    c = place(silence(d), knock, 0, 0.9)
+    c = place(c, crack, 0, 0.6)
+    c = place(c, earth, 0, 0.35)
+    c = place(c, leaves, 0.02, 0.4)
+    c = place(c, creak(0.3, r, 260, 180) * env_exp(0.3, 0.1), 0.05, 0.15)
+    return reverb(c, r, decay=0.7, mix=0.18), dict(peak_at=0.0, kind="one-shot")
+
+
+def arrow_hit():
+    """Arrowhead bites wood/flesh: short tip crack, dull wooden knock, small thud. No pitched shaft ring."""
+    r = rng_for(403)
+    d = 0.32
+    tip = band(white(0.06, r), 1500, 6000) * env_exp(0.06, 0.008, 0.0003)
+    knock = band(white(0.2, r), 350, 2200) * env_exp(0.2, 0.03, 0.0005)
+    wood = wood_thunk(0.2, r, 300, 0.022)
+    thud = sub_drop(170, 90, 0.18, 0.04, 1.3)
+    c = place(silence(d), tip, 0, 0.6)
+    c = place(c, knock, 0, 0.7)
+    c = place(c, wood, 0, 0.5)
+    c = place(c, thud, 0, 0.35)
+    c = place(c, cloth_flutter(0.12, r, 45, 600, 3000) * env_exp(0.12, 0.04), 0.01, 0.12)  # fletching shiver
+    return mix((c, 1)), dict(peak_at=0.0, kind="one-shot")
+
+
+def tide_cast():
+    r = rng_for(314)
     d = 1.0
-    c = silence(d)
-    c = place(c, noise_burst(0.1, r, 1500, 5000, 0.02), 0, 0.15)
-    c = _arp(c, [659, 880], 0.0, 0.09, 0.6, decay=0.2, length=0.6)
-    c = place(c, choir_pad(0.7, [330, 440], r, 0.01) * env_exp(0.7, 0.25, 0.006), 0.0, 0.2)
-    return reverb(c, r, decay=0.6, mix=0.2), dict(peak_at=0.0, kind="one-shot")
+    surge = wave_surge(0.9, r, 150, 1400, 900, peak=0.85)
+    swirl = bubbles(0.85, r, 22, 250, 900, spread=0.8, decay=-1.0)
+    low = band(pink(0.9, r), 70, 300) * env_swell(0.9, 0.85)
+    c = place(silence(d), surge, 0, 1.0)
+    c = place(c, swirl, 0.0, 0.3)
+    c = place(c, low, 0, 0.35)
+    c = place(c, splash(0.22, r, 0.05), 0.78, 0.35)
+    return reverb(c, r, decay=0.8, mix=0.2), dict(peak_at=0.8, kind="one-shot")
+
+
+def tide_hit():
+    r = rng_for(315)
+    d = 1.0
+    crash = splash(0.9, r, 0.15, 300, 7000)
+    thump = sub_drop(130, 55, 0.45, 0.09, 1.8)
+    body = band(pink(0.9, r), 150, 1400) * env_exp(0.9, 0.22, 0.003)
+    drops = bubbles(0.8, r, 26, 400, 1800, spread=0.6, decay=2.5)
+    c = place(silence(d), crash, 0, 1.0)
+    c = place(c, thump, 0, 0.45)
+    c = place(c, body, 0, 0.6)
+    c = place(c, drops, 0.08, 0.3)
+    return reverb(c, r, decay=0.8, mix=0.2), dict(peak_at=0.0, kind="one-shot")
+
+
+def aura_tide():
+    r = rng_for(604)
+    L = 4.0
+    n = loop_len(L)
+    t = np.arange(n) / SR
+    waves = periodic_noise(n, r, 120, 1400, tilt=0.4) * periodic_env_mod(n, 2, 0.55)
+    hiss = periodic_noise(n, r, 1500, 6000, tilt=0.2) * periodic_env_mod(n, 2, 0.6, 0.6)
+    low = periodic_noise(n, r, 60, 250, tilt=0.5) * periodic_env_mod(n, 2, 0.4, 0.3)
+    bub = np.zeros(n)
+    for _ in range(int(12 * L)):
+        p = int(r.integers(0, n))
+        b = bubble(r.uniform(300, 1100), 0.1, r.uniform(0.008, 0.025), r.uniform(0.3, 0.8)) * r.uniform(0.2, 1)
+        bub[(p + np.arange(len(b))) % n] += b
+    y = 0.75 * waves + 0.18 * hiss + 0.25 * bub + 0.35 * low
+    y = cfilt(y, "high", 40)
+    R = rng_for(6041)
+    edges = {"intro": (lambda dur: wave_surge(dur, R, 150, 1200, 700, peak=0.9) * 0.8, 0.7),
+             "outro": (lambda dur: wave_surge(dur, R, 900, 300, 150, peak=0.12) * 0.5 + 0.2 * bubbles(dur, R, 10, 300, 900, decay=3), 0.8)}
+    return mix((y, 1)), dict(kind="loop", loop=(0.0, L), edges=edges)
+
+
+def aura_holy():
+    """Mono-safe holy loop: the warm pad is identical in both channels; only a quiet air layer is decorrelated."""
+    r = rng_for(602)
+    L = 4.0
+    n = loop_len(L)
+    t = np.arange(n) / SR
+    per = lambda f: round(f * L) / L
+    pad = np.zeros(n)
+    for f, g in ((220, 1.0), (277.2, 0.6), (329.6, 0.7), (440, 0.45)):
+        for h, hg in ((1, 1.0), (2, 0.35), (3, 0.15)):
+            pad += g * hg * np.sin(2 * np.pi * per(f * h) * t + f)
+    pad *= periodic_env_mod(n, 2, 0.25)
+    pad = cfilt(pad, "low", 2500)
+    breath = periodic_noise(n, r, 400, 2000, tilt=0.3) * periodic_env_mod(n, 4, 0.5)
+    airL = periodic_noise(n, r, 2500, 7000) * periodic_env_mod(n, 3, 0.5)
+    airR = periodic_noise(n, r, 2500, 7000) * periodic_env_mod(n, 3, 0.5, 1.5)
+    core = 0.6 * pad / 3 + 0.25 * breath
+    y = np.stack([core + 0.06 * airL, core + 0.06 * airR], axis=1)
+    R = rng_for(6021)
+    edges = {"intro": (lambda dur: formant_choir(dur, [220, 329.6], R, "oo", dur * 0.7) * env_swell(dur, 0.95, 1.5) + 0.3 * band(white(dur, R), 1500, 6000) * env_swell(dur, 0.9), 0.8),
+             "outro": (lambda dur: band(pink(dur, R), 400, 3000) * env_exp(dur, 0.2, 0.01) * 0.6, 0.8)}
+    return y, dict(kind="loop", loop=(0.0, L), edges=edges)
+
+
+def ult_chant_bed():
+    """Mid-range, voice-like choir bed (no voice) so it survives phone speakers; low drone kept small."""
+    r = rng_for(702)
+    d = 2.6
+    T = 2.4
+    env = env_swell(T, 0.75, 1.0)
+    t = t_axis(T)
+    pulse = 0.75 + 0.25 * np.sin(2 * np.pi * 2.0 * t - np.pi / 2)
+    choir = formant_choir(T, [220, 261.6, 329.6], r, "ah", 0.5)
+    low = formant_choir(T, [110, 164.8], r, "oo", 0.6)
+    drone = osc(55, T, "tri") * env
+    c = place(silence(d), choir * env * pulse, 0, 1.0)
+    c = place(c, low * env, 0, 0.6)
+    c = place(c, drone, 0, 0.06)
+    for k in range(5):
+        c = place(c, drum(0.4, 95, 62, 0.1, r, 0.5), 0.3 + 0.45 * k, 0.12 + 0.03 * k)
+    c = place(c, air_shimmer(T, r, 2000, 6000, 4) * env, 0, 0.05)
+    return reverb(c, r, decay=1.6, mix=0.3), dict(peak_at=None, kind="one-shot")
+
+
+def ult_release():
+    """Crescent release: descending moon-blade sweep, one blade shing, minor choir stab, deep boom. Identity is the
+    choir stab and descending crescent tone, not a fire-like noise body."""
+    r = rng_for(704)
+    d = 2.3
+    hit = 0.34
+    sweep = whoosh(0.45, r, 3500, 500, peak=0.85, width=1.6)
+    s = shing(0.8, r, 1900, 1.3, 0.3)
+    boom = impact_body(1.6, r, 120, 30, 0.45, crack=1.0, crack_band=(900, 5000), drive=3.0)
+    stab = formant_choir(1.3, [146.8, 220, 293.7, 349.2], r, "ah", 0.004) * env_exp(1.3, 0.4, 0.003)
+    cres = filt(detuned_saw(glide(880, 220, 0.8, 0.5), 0.8), "low", 2500) * env_exp(0.8, 0.25)
+    c = place(silence(d), sweep, 0.0, 0.8)
+    c = place(c, s, hit - 0.01, 0.55)
+    c = place(c, boom, hit, 1.0)
+    c = place(c, stab, hit, 1.1)
+    c = place(c, cres, hit, 0.3)
+    c = place(c, rubble(1.2, r, 22, 200, 1800, 0.05), hit + 0.06, 0.3)
+    c = place(c, air_tail(1.0, r, 1500, 6000, 0.25), hit + 0.02, 0.18)
+    return reverb(c, r, decay=1.5, mix=0.3), dict(peak_at=hit, kind="one-shot")
+
+
+def ult_aftermath():
+    r = rng_for(705)
+    d = 2.6
+    rumble = band(pink(2.2, r), 35, 250) * env_exp(2.2, 0.7, 0.05)
+    wind = band(pink(2.2, r), 300, 1800) * env_exp(2.2, 0.8, 0.2)
+    debris = crackle(2.2, r, 35, 800, 5000) * env_exp(2.2, 0.6)
+    hum = formant_choir(2.2, [146.8, 220], r, "oo", 0.3) * env_exp(2.2, 0.7, 0.1)
+    c = place(silence(d), rumble, 0, 0.6)
+    c = place(c, wind, 0, 0.55)
+    c = place(c, debris, 0.05, 0.25)
+    c = place(c, hum, 0.0, 0.35)
+    c = place(c, rubble(2.0, r, 26, 250, 2200, 0.05, seed_decay=2.0), 0.1, 0.35)
+    return reverb(c, r, decay=1.6, mix=0.3), dict(peak_at=0.0, kind="one-shot")
+
+
+def ult_full_mix():
+    """Premix built from the *mastered* stems on disk, so it matches the per-stem balance."""
+    from scipy.io import wavfile as _wf
+    total = 8.3
+    c = np.zeros((n_samples(total), 2))
+    for name, st in ULT_TIMELINE:
+        sr_, x = _wf.read(os.path.join(ROOT, "ults/crescent-ultimate", name, "sound.wav"))
+        x = to_stereo(x.astype(float) / 32768)
+        p = n_samples(st)
+        m = min(len(x), len(c) - p)
+        c[p:p + m] += x[:m]
+    a, b = n_samples(3.6), n_samples(3.75)
+    c[a:b] *= np.linspace(1, 0.2, b - a)[:, None]
+    return c, dict(peak_at=3.75 + 0.34, kind="one-shot", timeline=[{"stem": s, "start_s": t} for s, t in ULT_TIMELINE])
+
+
+def reveal_spark():
+    """Rung 1: two soft notes, ~1 s, no low end, little air."""
+    r = rng_for(801)
+    c = silence(1.0)
+    c = place(c, soft_note(659.3, 0.7, decay=0.22), 0.0, 0.6)
+    c = place(c, soft_note(880.0, 0.7, decay=0.25), 0.12, 0.6)
+    c = filt(c, "high", 300)
+    return reverb(c, r, decay=0.6, mix=0.15), dict(peak_at=0.12, kind="one-shot")
 
 
 def reveal_blaze():
-    r = rng_for(803)
-    d = 1.5
-    c = silence(d)
-    c = place(c, noise_burst(0.15, r, 1000, 5000, 0.03), 0, 0.2)
-    c = place(c, sub_drop(160, 80, 0.3, 0.08), 0, 0.35)
-    c = _arp(c, [523, 659, 784, 1046], 0.0, 0.08, 0.55, decay=0.3, length=0.9)
-    c = place(c, choir_pad(1.2, [262, 330, 392, 523], r, 0.01) * env_exp(1.2, 0.4, 0.008), 0.0, 0.25)
-    return reverb(c, r, decay=0.9, mix=0.25), dict(peak_at=0.0, kind="one-shot")
+    """Rung 2: 4-note rise, light low thump, warm pad, a little air."""
+    r = rng_for(802)
+    c = silence(1.5)
+    c = _arp(c, [523.3, 659.3, 784.0, 1046.5], 0.0, 0.1, 0.5, decay=0.3, length=0.8)
+    c = place(c, sub_drop(130, 75, 0.3, 0.07, 1.2), 0.32, 0.35)
+    c = place(c, formant_choir(1.0, [261.6, 392.0], r, "oo", 0.15) * env_swell(1.0, 0.3, 1.2), 0.3, 0.35)
+    c = place(c, air_shimmer(0.9, r, 2000, 7000, 6) * env_exp(0.9, 0.3, 0.01), 0.3, 0.3)
+    return reverb(c, r, decay=1.0, mix=0.22), dict(peak_at=0.32, kind="one-shot")
 
 
 def reveal_nova():
-    r = rng_for(804)
-    d = 2.2
-    c = silence(d)
-    c = place(c, whoosh(0.35, r, 500, 4000, peak=0.8), 0.0, 0.4)
-    c = place(c, impact_body(0.6, r, 150, 60, 0.12, crack=0.6), 0.3, 0.6)
-    c = _arp(c, [392, 494, 587, 784, 988, 1175], 0.3, 0.07, 0.45, decay=0.45, length=1.2)
-    chord = choir_pad(1.6, [392, 494, 587, 784, 988], r, 0.02) * env_exp(1.6, 0.6, 0.01)
-    c = place(c, chord, 0.32, 0.35)
-    c = place(c, air_shimmer(1.6, r, 2500, 7000, 6) * env_exp(1.6, 0.5, 0.01), 0.35, 0.1)
-    return reverb(c, r, decay=1.3, mix=0.3), dict(peak_at=0.3, kind="one-shot")
+    """Rung 3: whoosh in, a real hit, 6-note rise, choir pad, more air and more low end."""
+    r = rng_for(803)
+    c = silence(2.2)
+    c = place(c, whoosh(0.3, r, 400, 3000, peak=0.9), 0.0, 0.5)
+    c = place(c, impact_body(0.5, r, 150, 55, 0.12, crack=0.5, crack_band=(1500, 6000)), 0.3, 0.6)
+    c = _arp(c, [587.3, 740.0, 880.0, 1174.7, 1480.0, 1760.0], 0.32, 0.07, 0.4, decay=0.3, length=0.8)
+    c = place(c, formant_choir(1.6, [293.7, 440.0, 587.3], r, "ah", 0.05) * env_exp(1.6, 0.6, 0.01), 0.3, 0.5)
+    c = place(c, air_shimmer(1.4, r, 2000, 8000, 7) * env_exp(1.4, 0.45, 0.01), 0.3, 0.45)
+    return reverb(c, r, decay=1.3, mix=0.28), dict(peak_at=0.3, kind="one-shot")
 
 
 def reveal_eclipse():
-    r = rng_for(805)
-    d = 3.4
-    c = silence(d)
-    # dark swell, drop to silence-ish, then radiant burst + choir + bells
-    dark = choir_pad(0.9, [110, 116.5, 220], r, 0.5) * env_swell(0.9, 0.85)
-    c = place(c, dark, 0, 0.3)
-    c = place(c, reverse(band(white(0.9, r), 300, 5000) * env_exp(0.9, 0.3)), 0.0, 0.35)
+    """Rung 4: dark swell, held breath, then the biggest burst: sub drop, choir chord, rising notes, bright air."""
+    r = rng_for(804)
+    c = silence(3.5)
     T = 0.95
-    c = place(c, impact_body(1.2, r, 130, 35, 0.35, crack=0.9, crack_band=(800, 6000), drive=3), T, 0.9)
-    c = place(c, air_tail(0.8, r, 1200, 6000, 0.2), T, 0.35)
-    chord = choir_pad(2.2, [110, 164.8, 220, 261.6, 329.6, 440, 523.3], r, 0.03) * env_exp(2.2, 0.9, 0.01)
-    c = place(c, chord, T, 0.5)
-    c = place(c, sub_drop(90, 30, 1.2, 0.45, 2.5), T, 0.5)
-    c = _arp(c, [440, 523, 659, 880], T + 0.05, 0.09, 0.25, decay=0.6, length=1.6)
-    c = place(c, air_shimmer(2.2, r, 2500, 7000, 5) * env_exp(2.2, 0.7, 0.02), T + 0.05, 0.1)
-    return reverb(c, r, decay=2.0, mix=0.35), dict(peak_at=T, kind="one-shot")
+    t = t_axis(T)
+    swell = formant_choir(T, [73.4, 110.0], r, "oo", 0.3) * (t / T) ** 1.5
+    c = place(c, swell, 0.0, 0.7)
+    c = place(c, reverse(whoosh(T, r, 3000, 300, peak=0.2, colour="pink")), 0.0, 0.5)
+    hit = 1.05
+    c = place(c, sub_drop(90, 28, 1.6, 0.5, 3.0), hit, 1.0)
+    c = place(c, impact_body(0.8, r, 140, 45, 0.2, crack=0.7, crack_band=(1200, 6000)), hit, 0.6)
+    c = place(c, formant_choir(2.3, [146.8, 220, 293.7, 440, 587.3], r, "ah", 0.01) * env_exp(2.3, 0.8, 0.003), hit, 0.8)
+    c = _arp(c, [587.3, 740.0, 880.0, 1174.7, 1480.0, 1760.0], hit + 0.05, 0.08, 0.3, decay=0.35, length=0.9)
+    c = place(c, air_shimmer(2.2, r, 2000, 9000, 7) * env_exp(2.2, 0.7, 0.01), hit, 1.0)
+    c = place(c, band(white(0.5, r), 2500, 9000) * env_exp(0.5, 0.12, 0.002), hit, 0.5)
+    return reverb(c, r, decay=1.8, mix=0.32), dict(peak_at=hit, kind="one-shot")
 
 
-# ---------------------------------------------------------------- registry
+# ---------------------------------------------------------------- loop intro/outro layers (phase 3)
+_aura_flame_loop = aura_flame
+
+
+def aura_flame():
+    x, info = _aura_flame_loop()
+    R = rng_for(6011)
+    info["edges"] = {
+        "intro": (lambda dur: band(pink(dur, R), 100, 2000) * env_swell(dur, 0.85, 1.5) + 0.5 * osc(glide(55, 80, dur), dur) * env_swell(dur, 0.9), 0.6),
+        "outro": (lambda dur: band(pink(dur, R), 80, 1200) * env_exp(dur, 0.15, 0.002) * 0.8 + 0.4 * crackle(dur, R, 30, 1200, 6000) * env_exp(dur, 0.25), 0.7),
+    }
+    return x, info
+
+
+_aura_void_loop = aura_void
+
+
+def aura_void():
+    x, info = _aura_void_loop()
+    R = rng_for(6031)
+    info["edges"] = {
+        "intro": (lambda dur: reverse(band(pink(dur, R), 150, 2500) * env_exp(dur, dur * 0.3)) + 0.5 * growl(dur, 40, 55, R, 20, (250, 800)) * env_swell(dur, 0.95), 0.7),
+        "outro": (lambda dur: (sub_drop(90, 35, dur, 0.15, 1.5) + 0.6 * growl(dur, 55, 35, R, 20, (250, 800))) * env_exp(dur, 0.2, 0.002), 0.7),
+    }
+    return x, info
+
+
 SOUNDS = {
     "magic/fire-cast": (fire_cast, "elemental", "Fire spell cast: ignition, roar and flame whoosh"),
     "magic/fire-hit": (fire_hit, "elemental", "Fire spell hit: explosion boom with crackle"),
@@ -739,31 +819,34 @@ SOUNDS = {
     "magic/lightning-cast": (lightning_cast, "elemental", "Lightning spell cast: crackling electric charge-up"),
     "magic/lightning-hit": (lightning_hit, "elemental", "Lightning spell hit: sharp thunder crack and zap"),
     "magic/light-cast": (light_cast, "elemental", "Light spell cast: warm choir-like pad swell and soft air"),
-    "magic/light-hit": (light_hit, "elemental", "Light spell hit: warm radiant burst, soft choir chord and air"),
+    "magic/light-hit": (light_hit, "elemental", "Light spell hit: warm radiant burst and voice-like choir chord, light low end"),
     "magic/void-cast": (void_cast, "elemental", "Void spell cast: reversed whoosh into a dark drone"),
-    "magic/void-hit": (void_hit, "elemental", "Void spell hit: inward suck then deep implosion boom"),
+    "magic/void-hit": (void_hit, "elemental", "Void spell hit: tearing boom on the transient (t=0), growl body, inward suck after"),
     "magic/nature-cast": (nature_cast, "elemental", "Nature spell cast: leaf rustle, wood creak and earthy low tones"),
-    "magic/nature-hit": (nature_hit, "elemental", "Nature spell hit: woody thunk, earth thud and leaf burst"),
+    "magic/nature-hit": (nature_hit, "elemental", "Nature spell hit: wooden knock, crack, leaf burst and small earth thud"),
+    "magic/tide-cast": (tide_cast, "elemental", "Tide spell cast: water gathers in a rising surge with swirling bubbles"),
+    "magic/tide-hit": (tide_hit, "elemental", "Tide spell hit: wave crash, wet thump and droplets"),
     "projectiles/arrow-release": (arrow_release, "projectile", "Bowstring release twang with a short launch whoosh"),
     "projectiles/arrow-whoosh": (arrow_whoosh, "projectile", "Arrow flight whoosh with doppler-like pitch pass"),
-    "projectiles/arrow-hit": (arrow_hit, "projectile", "Arrow impact: wooden thunk and low thud into the target"),
+    "projectiles/arrow-hit": (arrow_hit, "projectile", "Arrow impact: tip crack, dull wooden knock and small thud (no shaft ring)"),
     "beams/beam-charge": (beam_charge, "beam", "Beam charge-up riser"),
     "beams/beam-sustain": (beam_sustain, "beam", "Seamless looping beam sustain"),
     "beams/beam-end": (beam_end, "beam", "Beam cutoff and dissipation"),
     "auras/aura-flame": (aura_flame, "aura", "Seamless looping flame aura: roar, crackle and low rumble"),
-    "auras/aura-holy": (aura_holy, "aura", "Seamless looping holy/buff aura: warm pad and soft breathy air"),
+    "auras/aura-holy": (aura_holy, "aura", "Seamless looping holy aura: warm mono-safe pad, breath and soft air"),
+    "auras/aura-tide": (aura_tide, "aura", "Seamless looping tide aura: slow waves, bubbles and a low swell"),
     "auras/aura-void": (aura_void, "aura", "Seamless looping void/dark aura: detuned drone and swirl"),
     "ults/crescent-ultimate/charge": (ult_charge, "ultimate", "Ultimate charge-up: rising air and energy with soft warm pulses"),
-    "ults/crescent-ultimate/chant-bed": (ult_chant_bed, "ultimate", "Musical bed under a chanted spell call (no voice)"),
+    "ults/crescent-ultimate/chant-bed": (ult_chant_bed, "ultimate", "Voice-like choir bed with ritual drum pulses under a chanted spell call (no real voice)"),
     "ults/crescent-ultimate/cutin-sting": (ult_cutin_sting, "ultimate", "Cut-in sting: hit, brass-like stab and shimmer"),
-    "ults/crescent-ultimate/release": (ult_release, "ultimate", "Ultimate release: huge crescent slash and boom"),
-    "ults/crescent-ultimate/aftermath": (ult_aftermath, "ultimate", "Aftermath rumble, rubble debris and fading low tail"),
+    "ults/crescent-ultimate/release": (ult_release, "ultimate", "Ultimate release: descending crescent sweep, blade shing, minor choir stab and deep boom"),
+    "ults/crescent-ultimate/aftermath": (ult_aftermath, "ultimate", "Aftermath: rumble, wind, rubble and a fading low choir hum"),
     "ults/crescent-ultimate/full-mix": (ult_full_mix, "ultimate", "Full ultimate sequence mix of all stems"),
     "ui/summon-portal": (ui_summon_portal, "ui", "Gacha summon: swirling portal charge and opening burst"),
-    "ui/reveal-spark": (reveal_spark, "ui", "Rarity reveal sting: Spark (lowest)"),
-    "ui/reveal-blaze": (reveal_blaze, "ui", "Rarity reveal sting: Blaze"),
-    "ui/reveal-nova": (reveal_nova, "ui", "Rarity reveal sting: Nova"),
-    "ui/reveal-eclipse": (reveal_eclipse, "ui", "Rarity reveal sting: Eclipse (highest)"),
+    "ui/reveal-spark": (reveal_spark, "ui", "Rarity reveal sting: Spark (rung 1, two soft notes)"),
+    "ui/reveal-blaze": (reveal_blaze, "ui", "Rarity reveal sting: Blaze (rung 2, four-note rise and light thump)"),
+    "ui/reveal-nova": (reveal_nova, "ui", "Rarity reveal sting: Nova (rung 3, whoosh, hit, six-note rise, choir)"),
+    "ui/reveal-eclipse": (reveal_eclipse, "ui", "Rarity reveal sting: Eclipse (rung 4, dark swell, held breath, sub-drop burst and choir)"),
 }
 
 
@@ -849,43 +932,30 @@ def write_sound(path, x):
 
 
 def build(key):
+    import pipeline
     fn, cat, desc = SOUNDS[key]
-    x, info = fn()
-    loop = info.get("kind") == "loop"
-    target = -18.0 if cat == "ui" else (-16.0 if loop else -14.0)
-    x = master(x, loop, target)
-    folder = os.path.join(ROOT, key)
-    wav = write_sound(folder, x)
-    meter = pyln.Meter(SR)
-    src = x if len(x) >= n_samples(0.45) else np.tile(x, (int(np.ceil(n_samples(0.6) / len(x))), 1))
-    lufs = float(meter.integrated_loudness(src))
-    dur = len(x) / SR
-    tp = true_peak_db(wav)
-    meta = {
+
+    def render():
+        x, info = fn()
+        info = dict(info)
+        if info.get("peak_at") is not None:
+            info["peak_at_s"] = info["peak_at"]
+            if info.get("kind") != "loop" and not isinstance(info["peak_at"], list):
+                info["transient_s"] = [round(float(info["peak_at"]), 3)]
+        return x, info
+
+    base = {
         "name": key.split("/")[-1] if not key.startswith("ults/") else "/".join(key.split("/")[1:]),
         "category": cat,
         "description": desc,
         "sprite": None,
-        "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; timing is free and will be resynced if a sprite is added.",
-        "duration_s": round(dur, 3),
-        "sample_rate": SR,
-        "channels": 2,
-        "type": "loop" if loop else "one-shot",
-        "peak_at_s": info.get("peak_at"),
-        "loudness_lufs": round(lufs, 2),
-        "true_peak_dbtp": tp,
+        "sprite_note": "Library sound with no matching sprite in Veilforge-Attacks yet; transient_s says where the hit is inside the file.",
         "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
         "license": "Original procedural work, no third-party material",
         "generator": "tools/build_core.py::" + fn.__name__,
     }
-    if loop:
-        meta["loop_start_s"], meta["loop_end_s"] = info["loop"]
-    if key.endswith("full-mix"):
-        meta["timeline"] = [{"stem": s, "start_s": t} for s, t in ULT_TIMELINE]
-    with open(os.path.join(folder, "meta.json"), "w") as f:
-        json.dump(meta, f, indent=2)
-        f.write("\n")
-    return key, dur, lufs, tp
+    k, m, nv = pipeline.render_event(key, render, base)
+    return k, m["duration_s"], m["max400_lufs"], m["true_peak_dbtp"], m["phone_loss_db"], nv
 
 
 if __name__ == "__main__":
@@ -896,4 +966,4 @@ if __name__ == "__main__":
         else:
             ks = [k]
         for kk in ks:
-            print("%-40s dur=%.2fs lufs=%.1f tp=%s" % build(kk))
+            print("%-40s dur=%.2fs max400=%.1f tp=%.1f phone=%.1f variants=%d" % build(kk))

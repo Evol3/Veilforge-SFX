@@ -10,8 +10,11 @@ from scipy.io import wavfile
 SR = 48000
 
 
+VARIANT_SALT = 0  # set by tools/pipeline.py when rendering variants
+
+
 def rng_for(seed):
-    return np.random.default_rng(seed)
+    return np.random.default_rng(seed + 7919 * VARIANT_SALT)
 
 
 def n_samples(dur):
@@ -410,3 +413,158 @@ def air_shimmer(dur, rng, lo=2500, hi=8000, rate=7.0):
     t = t_axis(dur)
     n = band(white(dur, rng), lo, hi)
     return n * (0.55 + 0.45 * np.sin(2 * np.pi * rate * t + 1.3 * np.sin(2 * np.pi * 1.7 * t)))
+
+
+
+# ---------------------------------------------------------------- phase-3 palette helpers (water, voice-like pads, textures)
+def bubble(f, dur, tau=0.02, rise=0.6):
+    """Single water bubble (Minnaert-style): sine whose pitch rises as it decays. Water, not metal."""
+    t = t_axis(dur)
+    ff = f * (1 + rise * (1 - np.exp(-t / (tau * 2))))
+    y = np.sin(2 * np.pi * np.cumsum(ff) / SR) * np.exp(-t / tau)
+    a = max(n_samples(0.001), 1)
+    y[:a] *= np.linspace(0, 1, a)
+    return y
+
+
+def bubbles(dur, rng, count=20, f_lo=300, f_hi=1400, tau=(0.008, 0.03), spread=None, decay=2.0):
+    n = n_samples(dur)
+    y = np.zeros(n)
+    spread = dur if spread is None else spread
+    for _ in range(count):
+        u = rng.uniform(0, 1)
+        p = n_samples(spread * u)
+        b = bubble(rng.uniform(f_lo, f_hi), 0.12, rng.uniform(*tau), rng.uniform(0.3, 0.9))
+        m = min(len(b), n - p)
+        if m > 0:
+            y[p:p + m] += rng.uniform(0.3, 1.0) * np.exp(-decay * u) * b[:m]
+    return y
+
+
+def splash(dur, rng, tau=0.12, lo=350, hi=7000):
+    """Water splash: fast broadband wash with a wet low-mid body and droplet bubbles."""
+    wash = band(white(dur, rng), lo, hi) * env_exp(dur, tau, attack=0.002)
+    body = band(pink(dur, rng), 150, 1500) * env_exp(dur, tau * 1.4, attack=0.004)
+    drops = bubbles(dur, rng, int(30 * dur) + 6, 500, 2200, spread=dur * 0.7, decay=2.5)
+    return wash + 0.8 * body + 0.35 * drops
+
+
+def wave_surge(dur, rng, f0=200, f1=1800, f2=500, peak=0.7):
+    """Moving water: pink noise through a band that rises then falls, with a slow swell."""
+    src = pink(dur, rng)
+    a = sweep_band(src, f0, f1, 1.6)
+    b = sweep_band(src, f1, f2, 1.6)
+    t = np.linspace(0, 1, len(src))
+    y = a * (1 - t) + b * t
+    return y * env_swell(dur, peak, 1.4)
+
+
+def formant_choir(dur, freqs, rng, vowel="ah", attack=0.2, bright=1.0):
+    """Voice-like choir pad (no real voice): detuned saws through vowel formant band-passes.
+    Puts body in 300 Hz-3 kHz, where phones play it."""
+    F = {"ah": [(700, 1.0), (1150, 0.6), (2600, 0.25)], "oo": [(320, 1.0), (800, 0.45), (2300, 0.12)],
+         "oh": [(500, 1.0), (900, 0.55), (2500, 0.18)], "ee": [(300, 0.8), (2200, 0.5), (3000, 0.3)]}[vowel]
+    t = t_axis(dur)
+    src = np.zeros(len(t))
+    for f in freqs:
+        for det in (-0.007, 0.0, 0.006):
+            vib = 1 + 0.005 * np.sin(2 * np.pi * rng.uniform(4.6, 5.8) * t + rng.uniform(0, 6))
+            ph = np.cumsum(f * (1 + det) * vib) / SR
+            src += 2 * (ph % 1.0) - 1
+    y = np.zeros(len(t))
+    for fc, g in F:
+        y += g * band(src, fc / 1.25, fc * 1.25, 2)
+    y += 0.15 * filt(src, "low", 400)
+    a = np.clip(t / max(attack, 1e-3), 0, 1)
+    return y * a / (len(freqs) * 3) * bright
+
+
+def growl(dur, f0, f1, rng, rough=28.0, formant=(400, 1100)):
+    """Low animal-like growl/roar made from a saw (no recording): pitch glide, roughness AM, formant band."""
+    t = t_axis(dur)
+    f = glide(f0, f1, dur, 0.8) * (1 + 0.02 * np.sin(2 * np.pi * 6 * t))
+    ph = np.cumsum(f) / SR
+    s = 2 * (ph % 1.0) - 1
+    am = 0.6 + 0.4 * np.abs(np.sin(2 * np.pi * rough * t + rng.uniform(0, 6)))
+    y = band(s * am, formant[0], formant[1], 2) + 0.5 * filt(s * am, "low", 300)
+    return y
+
+
+def cloth_flutter(dur, rng, rate=24.0, lo=500, hi=4000):
+    """Fabric/ribbon/paper flutter: band noise with fast irregular AM."""
+    t = t_axis(dur)
+    am = np.abs(np.sin(2 * np.pi * rate * t * (1 + 0.2 * np.sin(2 * np.pi * 3 * t)))) ** 2
+    return band(white(dur, rng), lo, hi) * am
+
+
+def rain_patter(dur, rng, density=180, lo=1200, hi=7000):
+    """Light rain: dense tiny droplet ticks (noise grains) plus a soft hiss bed."""
+    n = n_samples(dur)
+    y = np.zeros(n)
+    k = int(density * dur)
+    pos = rng.integers(0, n, k)
+    for p in pos:
+        ln = int(rng.integers(40, 160))
+        g = rng.uniform(0.1, 1.0) ** 2
+        m = min(ln, n - p)
+        y[p:p + m] += g * rng.standard_normal(m) * np.exp(-np.arange(m) / (ln / 5))
+    return band(y, lo, hi) + 0.25 * band(white(dur, rng), 2000, 9000)
+
+
+def scratch(dur, rng, rate=40.0, lo=1800, hi=7000):
+    """Pen/quill on paper: jittery friction noise."""
+    t = t_axis(dur)
+    jit = (rng.uniform(0, 1, len(t)) > 0.5).astype(float)
+    jit = filt(jit, "low", rate * 3, 2)
+    am = 0.3 + 0.7 * np.clip(jit, 0, 1) * (0.6 + 0.4 * np.sin(2 * np.pi * rate * t))
+    return band(white(dur, rng), lo, hi) * am
+
+
+def drum(dur, f0=120, f1=55, tau=0.18, rng=None, skin=0.4):
+    """Taiko-like membrane hit (skin and wood, not metal)."""
+    t = t_axis(dur)
+    f = f1 + (f0 - f1) * np.exp(-t / 0.03)
+    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / tau)
+    if rng is not None:
+        y += skin * band(white(dur, rng), 150, 1200) * np.exp(-t / 0.02)
+    return y
+
+
+def chain_rattle(dur, rng, count=26, spread=None):
+    """Real chain links (metal is correct here): short, low-mid, quickly damped clinks."""
+    n = n_samples(dur)
+    y = np.zeros(n)
+    spread = dur if spread is None else spread
+    for _ in range(count):
+        p = n_samples(rng.uniform(0, spread))
+        f = rng.uniform(900, 2600)
+        g = metal_hit([f, f * 1.47, f * 2.11], 0.06, rng, decay=0.012)
+        g = g + 0.6 * band(white(0.06, rng), 800, 5000) * env_exp(0.06, 0.006)
+        m = min(len(g), n - p)
+        if m > 0:
+            y[p:p + m] += rng.uniform(0.3, 1.0) * g[:m]
+    return band(y, 400, 7000)
+
+
+def soar_cry(dur, f0, f_peak, f_end, rng):
+    """Stylised phoenix cry: a gliding, vibrato'd synth voice band-limited to 600 Hz-3.5 kHz (no animal recording)."""
+    t = t_axis(dur)
+    half = len(t) // 3
+    f = np.concatenate([np.linspace(f0, f_peak, half), np.linspace(f_peak, f_end, len(t) - half)])
+    f = f * (1 + 0.025 * np.sin(2 * np.pi * 7 * t))
+    ph = np.cumsum(f) / SR
+    s = 0.6 * np.sin(2 * np.pi * ph) + 0.3 * (2 * (ph % 1.0) - 1)
+    s = band(s, 600, 3500, 2)
+    return s * env_swell(dur, 0.25, 1.3)
+
+
+def wind_whistle(dur, rng, f0=900, f1=1600, q_oct=0.25):
+    """Wind/cyclone whistle: narrow resonant band of noise whose centre wanders (air, not a tone generator)."""
+    return sweep_band(white(dur, rng), f0, f1, q_oct, blocks=96, order=2) * 3.0
+
+
+def pan(x, pos):
+    """Equal-power pan of a mono signal; pos -1..1 (array or scalar). Returns stereo."""
+    pos = np.clip(pos, -1, 1)
+    a = (pos + 1) * np.pi / 4
+    return np.stack([x * np.cos(a), x * np.sin(a)], axis=1)
