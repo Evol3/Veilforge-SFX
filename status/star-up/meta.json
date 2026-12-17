@@ -1,0 +1,86 @@
+{
+  "name": "star-up",
+  "category": "status",
+  "description": "Pact Star Awakening: rising shimmer, star accent on frame 4, five twinkles",
+  "sfx_hint": "glassy rising shimmer into a bright star-ping on frame 4, five small twinkles as the mini-stars fly out (8-10)",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "status/star-up",
+    "skill_name": "Pact Star Awakening",
+    "chant": null,
+    "frames": 12,
+    "fps": 16,
+    "frame_ms": 62.5,
+    "sprite_duration_ms": 750,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 4,
+      "hits": [
+        4
+      ],
+      "end": 11
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.25,
+      "hits": [
+        0.25
+      ],
+      "end": 0.6875
+    },
+    "sprite_version": null
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_batch3.py::star_up",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.status.star-up",
+  "element": "light",
+  "role": "ui_cue",
+  "bus": "ui_general",
+  "priority": 6,
+  "max_voices": 3,
+  "cooldown_ms": 40,
+  "role_offset_db": -4.5,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -16.5,
+    "integrated_lufs": -19.95,
+    "target_max400_lufs": -16.5,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -9.23,
+  "phone_loss_db": -0.09,
+  "phone_retained_pct": 97.0,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -0.09
+  },
+  "mono_fold_loss_db": -1.04,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 1.274,
+  "type": "one-shot",
+  "transient_s": [
+    0.25
+  ],
+  "tail_s": 0.81,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "design": "Hint asked for a glassy shimmer and star-ping; used airy shimmer and warm soft notes (no ringing glass)."
+}

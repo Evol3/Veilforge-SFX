@@ -33,7 +33,8 @@ ehits = [k for k in rows if k.startswith("magic/") and (k.endswith("-hit") or k 
 emax = max(M(k) for k in ehits)
 combat = [k for k in rows if k.split("/")[0] in ("slashes", "impacts", "projectiles", "magic") and rows[k]["type"] == "one-shot"]
 cmed = float(np.median([M(k) for k in combat]))
-loops = [k for k in rows if rows[k]["type"] == "loop"]
+loops = [k for k in rows if rows[k]["type"] == "loop" and rows[k].get("role") != "ambience"
+         and not k.startswith(("stage/", "status/"))]  # stage ambience beds are meant to sit further under combat (checked in check_batch3.py)
 lgap = [cmed - M(k) for k in loops]
 res("1 ladder", bmax <= hmin - 4 and hmax <= rel - 2 and emax <= rel and all(6 <= g <= 10 for g in lgap),
     "basics max %.2f, heavy/crit %.2f..%.2f (gap %.2f), release %.2f (gap %.2f), loudest element hit %.2f, loops %.1f-%.1f LU under combat median %.2f"

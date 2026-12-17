@@ -1,0 +1,86 @@
+{
+  "name": "reveal-sr",
+  "category": "gacha",
+  "description": "SR reveal (Spark tier): two soft notes, second on the peak frame 3",
+  "sfx_hint": "bright two-note chime peaking on frame 3 (matches sfx.nova triad)",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "gacha/reveal-sr",
+    "skill_name": "Nova Flare",
+    "chant": null,
+    "frames": 10,
+    "fps": 20,
+    "frame_ms": 50.0,
+    "sprite_duration_ms": 500,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 1,
+      "peak": 3,
+      "hits": [
+        3
+      ],
+      "end": 9
+    },
+    "sync_seconds": {
+      "anticipation": 0.05,
+      "peak": 0.15,
+      "hits": [
+        0.15
+      ],
+      "end": 0.45
+    },
+    "sprite_version": null
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_batch3.py::reveal_sr",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.gacha.reveal-sr",
+  "element": "light",
+  "role": "gacha_reveal",
+  "bus": "ui_gacha",
+  "priority": 2,
+  "max_voices": 1,
+  "cooldown_ms": 100,
+  "role_offset_db": -3.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -15.0,
+    "integrated_lufs": -17.78,
+    "target_max400_lufs": -15.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -6.21,
+  "phone_loss_db": -0.01,
+  "phone_retained_pct": 99.8,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -0.01
+  },
+  "mono_fold_loss_db": -0.87,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 0.874,
+  "type": "one-shot",
+  "transient_s": [
+    0.15
+  ],
+  "tail_s": 0.615,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "design": "Grown from ui/reveal-spark (two soft notes). Hint said 'matches sfx.nova triad' but the agreed mapping is sr=spark."
+}

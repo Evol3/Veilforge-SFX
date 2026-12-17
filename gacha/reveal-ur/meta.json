@@ -1,0 +1,86 @@
+{
+  "name": "reveal-ur",
+  "category": "gacha",
+  "description": "UR reveal (Nova tier): whoosh and ember crackle, hit and six-note rise on frame 5, choir tail",
+  "sfx_hint": "tearing crack (0-4), huge boom on frame 5, crackling ember glitter tail",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "gacha/reveal-ur",
+    "skill_name": "Crimson Rift Ascension",
+    "chant": null,
+    "frames": 16,
+    "fps": 18,
+    "frame_ms": 55.56,
+    "sprite_duration_ms": 889,
+    "loop": false,
+    "sync_frames": {
+      "anticipation": 0,
+      "peak": 5,
+      "hits": [
+        5
+      ],
+      "end": 15
+    },
+    "sync_seconds": {
+      "anticipation": 0.0,
+      "peak": 0.2778,
+      "hits": [
+        0.2778
+      ],
+      "end": 0.8333
+    },
+    "sprite_version": null
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_batch3.py::reveal_ur",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.gacha.reveal-ur",
+  "element": "flame",
+  "role": "gacha_reveal",
+  "bus": "ui_gacha",
+  "priority": 2,
+  "max_voices": 1,
+  "cooldown_ms": 100,
+  "role_offset_db": 0.5,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -11.5,
+    "integrated_lufs": -14.75,
+    "target_max400_lufs": -11.5,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -3.85,
+  "phone_loss_db": -0.86,
+  "phone_retained_pct": 73.8,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -0.86
+  },
+  "mono_fold_loss_db": -1.11,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 1.65,
+  "type": "one-shot",
+  "transient_s": [
+    0.2778
+  ],
+  "tail_s": 0.95,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "design": "Grown from ui/reveal-nova, with ember crackle for the crimson rift."
+}

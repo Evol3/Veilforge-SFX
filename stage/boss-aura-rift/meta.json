@@ -1,0 +1,108 @@
+{
+  "name": "boss-aura-rift",
+  "category": "stage",
+  "description": "Riftborn Dread loop: deep rumble with a heartbeat swell every 0.8 s sprite loop",
+  "sfx_hint": "loop: deep ominous rumble with a heartbeat-like swell every loop",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "stage/boss-aura-rift",
+    "skill_name": "Riftborn Dread",
+    "chant": null,
+    "frames": 8,
+    "fps": 10,
+    "frame_ms": 100.0,
+    "sprite_duration_ms": 800,
+    "loop": true,
+    "sync_frames": {
+      "loop_start": 0,
+      "pulse": 4,
+      "end": 7
+    },
+    "sync_seconds": {
+      "loop_start": 0.0,
+      "pulse": 0.4,
+      "end": 0.7
+    },
+    "sprite_version": null
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_batch3.py::boss_aura_rift",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.stage.boss-aura-rift",
+  "element": "void",
+  "role": "status_loop",
+  "bus": "sfx_magic",
+  "priority": 6,
+  "max_voices": 2,
+  "cooldown_ms": 0,
+  "role_offset_db": -17.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -29.0,
+    "integrated_lufs": -30.68,
+    "target_max400_lufs": -29.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -17.0,
+  "phone_loss_db": -4.31,
+  "phone_retained_pct": 24.8,
+  "phone_fix": {
+    "applied": true,
+    "implied_bass_gain": 1.8,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -12.8
+  },
+  "mono_fold_loss_db": -2.6,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 3.2,
+  "type": "loop",
+  "transient_s": [
+    0.21,
+    0.38,
+    0.495,
+    0.92,
+    1.025,
+    1.14,
+    1.32,
+    1.51,
+    1.55,
+    1.605,
+    2.01,
+    2.15,
+    2.22,
+    2.295,
+    2.405,
+    3.085
+  ],
+  "tail_s": 2.815,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "pulse_times_s": [
+    0.0,
+    0.8,
+    1.6,
+    2.4
+  ],
+  "loop": {
+    "loop_start_s": 0.0,
+    "loop_end_s": 3.2,
+    "loop_start_sample": 0,
+    "loop_end_sample": 153600,
+    "intro": null,
+    "outro": null
+  }
+}

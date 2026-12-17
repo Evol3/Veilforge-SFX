@@ -1,0 +1,87 @@
+{
+  "name": "burn",
+  "category": "status",
+  "description": "Cinder Brand loop: soft flame crackle",
+  "sfx_hint": "loop: soft crackle; tick: short sizzle on each damage tick (game timing)",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "status/burn",
+    "skill_name": "Cinder Brand",
+    "chant": null,
+    "frames": 8,
+    "fps": 12,
+    "frame_ms": 83.33,
+    "sprite_duration_ms": 667,
+    "loop": true,
+    "sync_frames": {
+      "loop_start": 0,
+      "pulse": 0,
+      "end": 7
+    },
+    "sync_seconds": {
+      "loop_start": 0.0,
+      "pulse": 0.0,
+      "end": 0.5833
+    },
+    "sprite_version": null
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_batch3.py::burn",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.status.burn",
+  "element": "flame",
+  "role": "status_loop",
+  "bus": "sfx_status",
+  "priority": 6,
+  "max_voices": 2,
+  "cooldown_ms": 0,
+  "role_offset_db": -15.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -27.0,
+    "integrated_lufs": -28.58,
+    "target_max400_lufs": -27.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -17.88,
+  "phone_loss_db": -1.36,
+  "phone_retained_pct": 72.6,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -1.36
+  },
+  "mono_fold_loss_db": -2.97,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 2.667,
+  "type": "loop",
+  "transient_s": [
+    1.265
+  ],
+  "tail_s": 1.395,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "loop": {
+    "loop_start_s": 0.0,
+    "loop_end_s": 2.667,
+    "loop_start_sample": 0,
+    "loop_end_sample": 128016,
+    "intro": null,
+    "outro": null
+  }
+}

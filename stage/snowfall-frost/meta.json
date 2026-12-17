@@ -1,0 +1,87 @@
+{
+  "name": "snowfall-frost",
+  "category": "stage",
+  "description": "Hoarfrost ambience loop: soft cold wind, rare tiny frost glints",
+  "sfx_hint": "loop: soft cold wind, occasional tiny glass-chime on a frost glint",
+  "sprite": {
+    "repo": "Evol3/Veilforge-Attacks",
+    "path": "stage/snowfall-frost",
+    "skill_name": "Hoarfrost Drift",
+    "chant": null,
+    "frames": 32,
+    "fps": 10,
+    "frame_ms": 100.0,
+    "sprite_duration_ms": 3200,
+    "loop": true,
+    "sync_frames": {
+      "loop_start": 0,
+      "pulse": 0,
+      "end": 31
+    },
+    "sync_seconds": {
+      "loop_start": 0.0,
+      "pulse": 0.0,
+      "end": 3.1
+    },
+    "sprite_version": null
+  },
+  "playback": "Start sound at sprite frame 0; transients are placed on the sprite's hit/peak frames.",
+  "source": "Procedural synthesis (numpy/scipy) by Echo SFX; no recorded samples",
+  "license": "Original procedural work, no third-party material",
+  "generator": "tools/build_batch3.py::snowfall_frost",
+  "schema_version": 2,
+  "version": 2,
+  "event_id": "sfx.stage.snowfall-frost",
+  "element": "ice",
+  "role": "ambience",
+  "bus": "ambience",
+  "priority": 7,
+  "max_voices": 1,
+  "cooldown_ms": 0,
+  "role_offset_db": -19.0,
+  "gain_db": 0.0,
+  "loudness": {
+    "max400_lufs": -31.01,
+    "integrated_lufs": -33.66,
+    "target_max400_lufs": -31.0,
+    "reference_max400_lufs": -12.0,
+    "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
+  },
+  "true_peak_dbtp": -21.18,
+  "phone_loss_db": -0.72,
+  "phone_retained_pct": 80.4,
+  "phone_fix": {
+    "applied": false,
+    "implied_bass_gain": 0.0,
+    "sub_shelf_db": 0.0,
+    "phone_loss_before_db": -0.72
+  },
+  "mono_fold_loss_db": -2.96,
+  "mono_ok": true,
+  "channels": 2,
+  "sample_rate": 48000,
+  "duration_s": 6.4,
+  "type": "loop",
+  "transient_s": [
+    0.48
+  ],
+  "tail_s": 5.915,
+  "start_offset_s": 0.0,
+  "hitstop_worthy": false,
+  "variants": [
+    {
+      "file": "sound.ogg",
+      "weight": 1
+    }
+  ],
+  "random": null,
+  "variant_metrics": null,
+  "loop": {
+    "loop_start_s": 0.0,
+    "loop_end_s": 6.4,
+    "loop_start_sample": 0,
+    "loop_end_sample": 307200,
+    "intro": null,
+    "outro": null
+  }
+}

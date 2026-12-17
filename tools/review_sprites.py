@@ -10,7 +10,8 @@ import build_sprites as bs
 import build_signature as bsig
 
 ROOT = bs.ROOT
-groups = [("sprites", list(bs.SPRITES)), ("signature", list(bsig.SIG))]
+import build_batch3 as bb3
+groups = [("sprites", list(bs.SPRITES)), ("signature", list(bsig.SIG)), ("batch3", list(bb3.B3))]
 per = 7
 for prefix, keys in groups:
   for page in range(0, len(keys), per):
