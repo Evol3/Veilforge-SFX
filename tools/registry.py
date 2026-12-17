@@ -24,6 +24,13 @@ ROLES = {
     "loop_edge":  (-8.0, -3.0, 6, 1, 0),
     "ui":         (-5.0, -3.0, 7, 2, 50),
     "gacha":      (0.0, -1.5, 2, 1, 100),
+    # batch 3
+    "gacha_reveal": (0.0, -1.5, 2, 1, 100),   # sprite-synced reveal bursts (sr..lr), offsets per tier
+    "ambience":   (-19.0, -6.0, 7, 1, 0),     # stage biome beds, far under combat
+    "status_loop": (-15.0, -4.0, 6, 2, 0),    # status / boss-aura loops on sprites
+    "status_cue": (-5.0, -3.0, 5, 2, 80),     # short status cues (apply / tick)
+    "stage_event": (-1.0, -2.0, 4, 2, 100),   # stage-entry rift, enemy dissolve
+    "ui_cue":     (-6.0, -3.0, 6, 3, 40),     # small UI cues: card flip, shard pickup, level/star up
 }
 
 BUS_TREE = {
@@ -38,6 +45,8 @@ BUS_TREE = {
     "ui": {"parent": "master", "gain_db": 0},
     "ui_general": {"parent": "ui", "gain_db": 0, "max_voices": 3},
     "ui_gacha": {"parent": "ui", "gain_db": 0, "max_voices": 2},
+    "ambience": {"parent": "sfx", "gain_db": -6, "max_voices": 1},
+    "sfx_status": {"parent": "sfx", "gain_db": 0, "max_voices": 4},
 }
 DUCKING = [
     {"trigger_bus": "sfx_ultimate", "target_bus": "music", "amount_db": -8, "attack_ms": 50, "release_ms": 600},
@@ -97,7 +106,7 @@ E = {
     # beams
     "beams/beam-charge": dict(role="cast", offset=1.0),
     "beams/beam-sustain": dict(role="loop", offset=0.0, loop_intro="beams/beam-charge", loop_outro="beams/beam-end"),
-    "beams/beam-end": dict(role="skill", offset=-2.0),
+    "beams/beam-end": dict(role="skill", offset=-10.5),  # starts at the sustain loop level (batch-02 handoff)
     "beams/radiant-beam": dict(role="skill", offset=1.0, phone_fix=True),
     # auras (loops get their own intro/outro files built from the loop)
     "auras/aura-flame": dict(role="loop", edges=True),
@@ -124,6 +133,35 @@ E = {
     "ui/reveal-eclipse": dict(role="gacha", offset=2.0, element="neutral"),
 }
 
+
+# batch 3 (Forge FX): sr=spark, ssr=blaze, ur=nova, lr=eclipse (Raf's mapping)
+E.update({
+    "gacha/reveal-sr": dict(role="gacha_reveal", offset=-3.0, element="light"),
+    "gacha/reveal-ssr": dict(role="gacha_reveal", offset=-1.5, element="light"),
+    "gacha/reveal-ur": dict(role="gacha_reveal", offset=0.5, element="flame"),
+    "gacha/reveal-lr": dict(role="gacha_reveal", offset=2.0, element="void", keep_lead=True),
+    "gacha/card-flip-shine": dict(role="ui_cue", element="light", variants=2, random="hit"),
+    "gacha/summon-circle": dict(role="loop", offset=-1.0, element="light", bus="ui_gacha"),
+    "particles/shard-pickup": dict(role="ui_cue", element="void", variants=3, random="basic"),
+    "stage/ash-fall": dict(role="ambience", element="flame"),
+    "stage/snowfall-frost": dict(role="ambience", element="ice"),
+    "stage/festival-lantern-sparks": dict(role="ambience", element="light"),
+    "stage/void-wisps": dict(role="ambience", element="void", phone_fix=True),
+    "stage/rain": dict(role="ambience", element="tide"),
+    "stage/boss-aura-rift": dict(role="status_loop", offset=-2.0, element="void", phone_fix=True),
+    "stage/stage-entry-rift": dict(role="stage_event", offset=1.5, element="void", phone_fix=True),
+    "stage/enemy-dissolve-ash": dict(role="stage_event", offset=-2.0, element="neutral", variants=2, random="hit"),
+    "status/atk-up": dict(role="status_cue", offset=0.0, element="flame"),
+    "status/guard-break": dict(role="status_cue", offset=0.5, element="neutral"),
+    "status/riptide-mark": dict(role="status_cue", offset=-1.0, element="tide"),
+    "status/frozen": dict(role="status_cue", offset=-0.5, element="ice"),
+    "status/burn": dict(role="status_loop", element="flame"),
+    "status/burn/tick": dict(role="status_cue", offset=-3.0, element="flame", variants=3, random="basic"),
+    "status/heal-sparkle": dict(role="ui_cue", offset=1.0, element="bloom"),
+    "status/level-up": dict(role="ui_cue", offset=2.0, element="light"),
+    "status/star-up": dict(role="ui_cue", offset=1.5, element="light"),
+})
+
 # byte-identical reuse: alias -> real sound (no audio files in the alias folder)
 ALIASES = {"beams/radiant-beam/sustain-loop": "beams/beam-sustain"}
 
@@ -137,6 +175,12 @@ def element_of(key):
 
 
 def bus_of(key, role):
+    if role == "ambience":
+        return "ambience"
+    if key.startswith("gacha/"):
+        return "ui_gacha"
+    if key.startswith("status/") or key.startswith("particles/"):
+        return "ui_general" if key.startswith("particles/") or key in ("status/level-up", "status/star-up") else "sfx_status"
     if key.startswith("ui/"):
         return "ui_gacha" if role == "gacha" else "ui_general"
     if role in ("loop", "loop_edge"):
@@ -174,6 +218,7 @@ def spec(key, extra=None):
         "phone_fix": d.get("phone_fix", role not in ("ui", "gacha", "loop_edge")),
         "hitstop_worthy": d.get("hitstop", role in ("heavy", "crit", "ultimate")),
         "edges": d.get("edges", False),
+        "keep_lead": d.get("keep_lead", False),
         "loop_intro": d.get("loop_intro"),
         "loop_outro": d.get("loop_outro"),
     }

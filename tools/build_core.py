@@ -300,15 +300,20 @@ def nature_cast():
     leaves = band(white(0.8, r), 2500, 9000)
     flutter = 0.5 + 0.5 * np.sin(2 * np.pi * 11 * t_axis(0.8) + 2 * np.sin(2 * np.pi * 3 * t_axis(0.8)))
     leaves *= flutter * env_swell(0.8, 0.55)
-    c = place(silence(d), leaves, 0, 0.5)
+    c = place(silence(d), leaves, 0, 0.9)
     # vine creaks and leaf rustle instead of pitched tones
     for i in range(3):
         c = place(c, creak(0.22, r, 150 + 30 * i, 280 + 40 * i), 0.08 + i * 0.16, 0.25)
-    c = place(c, crackle(0.7, r, 60, 1500, 6000) * env_swell(0.7, 0.6), 0.15, 0.2)
+    c = place(c, crackle(0.7, r, 80, 2500, 9000) * env_swell(0.7, 0.6), 0.15, 0.4)
+    for i in range(4):  # growing leafy rustle grains and twig creaks through the swell (batch-02)
+        at = 0.05 + i * 0.17
+        c = place(c, cloth_flutter(0.2, r, 26 + 4 * i, 2500, 9000) * env_swell(0.2, 0.8), at, 0.25 + 0.12 * i)
+        c = place(c, creak(0.16, r, 320 + 40 * i, 520 + 50 * i), at + 0.07, 0.18 + 0.06 * i)
     low = sum(np.sin(2 * np.pi * f * t_axis(0.8)) for f in (147, 220)) * env_swell(0.8, 0.5)
-    c = place(c, low, 0.0, 0.25)
-    wind = band(pink(0.8, r), 300, 1500) * env_swell(0.8, 0.5)
-    c = place(c, wind, 0.0, 0.35)
+    c = place(c, low, 0.0, 0.08)
+    wind = band(pink(0.8, r), 400, 2000) * env_swell(0.8, 0.5)
+    c = place(c, wind, 0.0, 0.3)
+    c = filt(c, "high", 120)
     return reverb(c, r, decay=0.7, mix=0.2), dict(peak_at=0.5, kind="one-shot")
 
 
@@ -351,9 +356,13 @@ def beam_charge():
     c = place(c, shimmer_r, 0, 0.2)
     c = place(c, air, 0, 0.35)
     c = place(c, hum, 0, 0.5)
-    zap_ = noise_burst(0.3, r, 1500, 9000, 0.06)
-    c = place(c, zap_, 1.28, 0.5)
-    return reverb(c, r, decay=0.6, mix=0.15), dict(peak_at=1.3, kind="one-shot")
+    # handoff (batch-02): carry the beam body through to the end at the sustain's level instead of a zap + fade
+    body = detuned_saw(np.full(n_samples(0.14), 880.0), 0.14, 0.015)
+    body = filt(body, "low", 3500) * periodic_env_mod(n_samples(0.14), 2, 0.25)
+    c = place(c, body, 1.27, 0.9)
+    c = place(c, osc(np.full(n_samples(0.14), 110.0), 0.14), 1.27, 0.5)
+    c = place(c, band(white(0.14, r), 2000, 9000), 1.27, 0.15)
+    return reverb(c, r, decay=0.6, mix=0.15), dict(peak_at=1.3, kind="one-shot", no_tail_fade=True)
 
 
 def beam_sustain():
@@ -389,11 +398,14 @@ def beam_end():
     pop = noise_burst(0.2, r, 1000, 8000, 0.03)
     down = osc(glide(3000, 600, 0.5, 0.6), 0.5) * env_exp(0.5, 0.15, 0.004)
     diss = air_shimmer(0.7, r, 2000, 7000, 9) * env_exp(0.7, 0.2, 0.01)
-    c = place(silence(d), pop, 0, 0.5)
+    c = place(silence(d), pop, 0, 0.2)
     c = place(c, tail, 0, 0.6)
     c = place(c, down, 0, 0.25)
     c = place(c, diss, 0.1, 0.25)
-    c = place(c, sub_drop(120, 50, 0.4, 0.1), 0, 0.4)
+    c = place(c, sub_drop(120, 50, 0.4, 0.1), 0, 0.15)
+    # handoff (batch-02): the outro starts from the sustain's body at the sustain's level
+    lead = detuned_saw(np.full(n_samples(0.08), 220.0), 0.08, 0.015)
+    c = place(c, filt(lead, "low", 3500), 0.0, 0.5)
     return reverb(c, r, decay=0.7, mix=0.2), dict(peak_at=0.0, kind="one-shot")
 
 
@@ -564,11 +576,18 @@ def nature_hit():
     crack = band(white(0.08, r), 900, 5000) * env_exp(0.08, 0.012, 0.0005)
     leaves = cloth_flutter(0.6, r, 30, 1200, 6500) * env_exp(0.6, 0.18, 0.005)
     earth = sub_drop(130, 60, 0.35, 0.07, 1.4) + 0.6 * noise_burst(0.35, r, 120, 700, 0.05)
-    c = place(silence(d), knock, 0, 0.9)
-    c = place(c, crack, 0, 0.6)
-    c = place(c, earth, 0, 0.35)
-    c = place(c, leaves, 0.02, 0.4)
-    c = place(c, creak(0.3, r, 260, 180) * env_exp(0.3, 0.1), 0.05, 0.15)
+    knock = wood_thunk(0.4, r, 420, 0.035) + 0.6 * pad_to(wood_thunk(0.3, r, 680, 0.02), n_samples(0.4))  # woody body 300-800 Hz
+    snap = band(white(0.05, r), 1500, 7000) * env_exp(0.05, 0.006, 0.0003)
+    leaves = cloth_flutter(0.6, r, 34, 3000, 9000) * env_exp(0.6, 0.16, 0.003)
+    c = place(silence(d), knock, 0, 1.0)
+    c = place(c, crack, 0, 0.7)
+    c = place(c, snap, 0.0, 0.6)
+    c = place(c, snap * 0.7, 0.035, 0.5)
+    c = place(c, earth, 0, 0.12)
+    c = place(c, leaves, 0.01, 0.8)
+    c = place(c, rubble(0.3, r, 12, 1500, 6000, 0.012), 0.02, 0.35)  # twig/leaf scatter
+    c = place(c, creak(0.3, r, 420, 300) * env_exp(0.3, 0.1), 0.05, 0.3)
+    c = filt(c, "high", 110)
     return reverb(c, r, decay=0.7, mix=0.18), dict(peak_at=0.0, kind="one-shot")
 
 
@@ -733,12 +752,21 @@ def ult_full_mix():
 
 
 def reveal_spark():
-    """Rung 1: two soft notes, ~1 s, no low end, little air."""
+    """Rung 1 (batch-02 redo): a crisp airy attack, two plucked-string notes (E5 then A5) with a quick decay
+    instead of a flat sustain, and a light rising airy sparkle tail so it reads as 'something appeared'.
+    Kept small: ~1.0 s, clearly below blaze. No bells or metal."""
     r = rng_for(801)
     c = silence(1.0)
-    c = place(c, soft_note(659.3, 0.7, decay=0.22), 0.0, 0.6)
-    c = place(c, soft_note(880.0, 0.7, decay=0.25), 0.12, 0.6)
-    c = filt(c, "high", 300)
+    c = place(c, noise_burst(0.04, r, 2500, 10000, 0.008, attack=0.0004), 0.0, 0.45)
+    c = place(c, pluck(659.3, 0.6, r, damp=0.996, bright=0.55), 0.0, 0.7)
+    c = place(c, noise_burst(0.03, r, 3000, 11000, 0.006, attack=0.0004), 0.12, 0.35)
+    c = place(c, pluck(880.0, 0.8, r, damp=0.9965, bright=0.6), 0.12, 0.75)
+    c = place(c, pluck(1318.5, 0.5, r, damp=0.995, bright=0.4), 0.12, 0.15)
+    rise = air_shimmer(0.7, r, 3500, 11000, 9) * env_swell(0.7, 0.8, 1.4) * np.linspace(1, 0.2, n_samples(0.7))
+    c = place(c, rise, 0.2, 0.22)
+    for i in range(7):
+        c = place(c, noise_burst(0.025, r, 4500, 12000, 0.006, attack=0.0004) * (1 - i / 9), 0.22 + i * 0.07 + r.uniform(0, 0.02), 0.16)
+    c = filt(c, "high", 250)
     return reverb(c, r, decay=0.6, mix=0.15), dict(peak_at=0.12, kind="one-shot")
 
 

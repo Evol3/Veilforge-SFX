@@ -16,6 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PITCH_STEPS = [1.0, 0.97, 1.03, 0.985, 1.015]  # variant pitch offsets baked into variant files
 SPRITE_PITCH_STEPS = [1.0, 0.985, 1.015, 0.99, 1.01]
 VERSION = 2
+OGG_TP_CEILING = -1.3  # decoded OGG true peak ceiling, leaves margin under the -1.0 dBTP limit
 
 
 def stereo(x):
@@ -112,6 +113,16 @@ def master(x, sp, loop):
     x = stereo(x)
     if loop:
         x = _filt_any(x, "high", 28, True)
+    elif sp.get("no_tail_fade"):
+        # sounds that hand straight into a loop (beam-charge -> beam-sustain): keep the end at full level
+        x = trim(x)
+        x = _filt_any(x, "high", 30, False)
+        x = fades(x, 0.004, 0.002)
+    elif sp.get("keep_lead"):
+        # sprite-synced one-shots whose sprite opens quietly (e.g. LR reveal): never trim the start,
+        # or every later sync point moves early.
+        x = _filt_any(x, "high", 30, False)
+        x = fades(x, 0.001, 0.04)
     else:
         x = trim(x)
         x = _filt_any(x, "high", 30, False)
@@ -140,8 +151,21 @@ def write_audio(folder, x, base, mono):
     data = x[:, 0] if mono else x
     wavfile.write(wav, SR, (np.clip(data, -1, 1) * 32767).astype(np.int16))
     q = "4" if mono else "5"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-c:a", "libvorbis", "-q:a", q,
-                    os.path.join(folder, base + ".ogg")], check=True)
+    ogg = os.path.join(folder, base + ".ogg")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-c:a", "libvorbis", "-q:a", q, ogg], check=True)
+    # Vorbis can overshoot the WAV true peak on decode. Keep the decoded OGG (8x oversampled) at or below
+    # OGG_TP_CEILING; if it is over, lower the WAV master by the overshoot and encode again (batch-02 fix).
+    import soundfile as sf
+    from scipy.signal import resample_poly
+    for _ in range(4):
+        d, _sr = sf.read(ogg, always_2d=True)
+        tp = 20 * np.log10(np.abs(resample_poly(d, 8, 1, axis=0)).max() + 1e-12)
+        if tp <= OGG_TP_CEILING:
+            break
+        w, sr_ = sf.read(wav, always_2d=True, dtype="int16")
+        g = 10 ** ((OGG_TP_CEILING - 0.05 - tp) / 20)
+        wavfile.write(wav, sr_, (w.astype(float) * g).astype(np.int16))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-c:a", "libvorbis", "-q:a", q, ogg], check=True)
     for old in ("sound.ogg", "sound.wav"):
         pass
     return wav
@@ -180,13 +204,17 @@ def render_event(key, render, base_meta, extra_spec=None, sprite=False):
         if v:
             x = _vary(x, v, sprite)
         raw_peak = None
-        y, gph, pb = master(x, sp, loop)
+        spv = dict(sp, no_tail_fade=bool(info.get("no_tail_fade")))
+        y, gph, pb = master(x, spv, loop)
         base = "sound" if v == 0 else "sound_%02d" % (v + 1)
         write_audio(folder, y, base, sp["mono"])
         files.append(base + ".ogg")
-        metrics.append(am.summary(y[:, 0] if sp["mono"] else y))
+        # measure what was actually written (the OGG true-peak guard may have lowered the master)
+        import soundfile as _sf
+        yw, _ = _sf.read(os.path.join(folder, base + ".wav"), always_2d=True, dtype="float64")
+        metrics.append(am.summary(yw[:, 0] if sp["mono"] else yw))
         if v == 0:
-            info0, phone_info, y0, loop0 = info, (gph, pb), y, loop
+            info0, phone_info, y0, loop0 = info, (gph, pb), yw, loop
     m0 = metrics[0]
     meta = dict(base_meta)
     meta.update({

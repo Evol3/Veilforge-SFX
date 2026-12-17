@@ -58,13 +58,13 @@
   "role_offset_db": 2.0,
   "gain_db": 0.0,
   "loudness": {
-    "max400_lufs": -10.1,
-    "integrated_lufs": -13.53,
+    "max400_lufs": -10.46,
+    "integrated_lufs": -13.89,
     "target_max400_lufs": -10.0,
     "reference_max400_lufs": -12.0,
     "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
   },
-  "true_peak_dbtp": -1.55,
+  "true_peak_dbtp": -1.91,
   "phone_loss_db": -0.75,
   "phone_retained_pct": 75.7,
   "phone_fix": {

@@ -102,8 +102,8 @@
     },
     {
       "file": "sound_02.ogg",
-      "max400_lufs": -10.5,
-      "true_peak_dbtp": -1.51
+      "max400_lufs": -10.6,
+      "true_peak_dbtp": -1.62
     }
   ]
 }

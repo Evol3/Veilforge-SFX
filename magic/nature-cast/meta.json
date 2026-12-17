@@ -20,30 +20,30 @@
   "gain_db": 0.0,
   "loudness": {
     "max400_lufs": -16.0,
-    "integrated_lufs": -18.71,
+    "integrated_lufs": -18.73,
     "target_max400_lufs": -16.0,
     "reference_max400_lufs": -12.0,
     "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
   },
-  "true_peak_dbtp": -6.9,
-  "phone_loss_db": -3.64,
-  "phone_retained_pct": 32.0,
+  "true_peak_dbtp": -5.6,
+  "phone_loss_db": -1.34,
+  "phone_retained_pct": 71.4,
   "phone_fix": {
     "applied": false,
     "implied_bass_gain": 0.0,
     "sub_shelf_db": 0.0,
-    "phone_loss_before_db": -3.42
+    "phone_loss_before_db": -1.25
   },
   "mono_fold_loss_db": 0.0,
   "mono_ok": true,
   "channels": 1,
   "sample_rate": 48000,
-  "duration_s": 1.011,
+  "duration_s": 1.007,
   "type": "one-shot",
   "transient_s": [
     0.5
   ],
-  "tail_s": 0.44,
+  "tail_s": 0.51,
   "start_offset_s": 0.0,
   "hitstop_worthy": false,
   "variants": [
@@ -71,12 +71,12 @@
     {
       "file": "sound.ogg",
       "max400_lufs": -16.0,
-      "true_peak_dbtp": -6.9
+      "true_peak_dbtp": -5.6
     },
     {
       "file": "sound_02.ogg",
       "max400_lufs": -16.0,
-      "true_peak_dbtp": -6.48
+      "true_peak_dbtp": -5.24
     }
   ],
   "peak_at_s": 0.5
