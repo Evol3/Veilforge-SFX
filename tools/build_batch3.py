@@ -288,16 +288,24 @@ def summon_circle(m, ft, s):
 
 
 def reveal_sr(m, ft, s):
-    """SR = Spark: two soft rising notes, the second landing on the peak (frame 3), short tail."""
+    """SR = Spark, rebuilt from the fixed ui/reveal-spark (batch-03 fix): crisp airy attack tick, plucked E5 then
+    plucked A5 landing on the peak (frame 3), both decaying quickly, and a light airy sparkle tail."""
     r = rng_for(3202)
     pk = s["peak"] * ft
     total = m["frames"] * ft + 0.35
     c = canvas(total)
-    c = place(c, soft_note(659.3, 0.5, decay=0.18), 0.0, 0.6)
-    c = place(c, soft_note(880.0, 0.6, decay=0.22), pk, 0.7)
-    c = place(c, tick(0.02, r, 3000, 9000, 0.004), pk, 0.15)
-    c = filt(c, "high", 300)
-    return reverb(c, r, decay=0.5, mix=0.15), {"design": "Grown from ui/reveal-spark (two soft notes). Hint said 'matches sfx.nova triad' but the agreed mapping is sr=spark."}
+    c = place(c, noise_burst(0.04, r, 2500, 10000, 0.008, attack=0.0004), 0.0, 0.45)
+    c = place(c, pluck(659.3, min(0.6, total), r, damp=0.996, bright=0.55), 0.0, 0.7)
+    c = place(c, noise_burst(0.03, r, 3000, 11000, 0.006, attack=0.0004), pk, 0.35)
+    c = place(c, pluck(880.0, total - pk, r, damp=0.9965, bright=0.6), pk, 0.75)
+    c = place(c, pluck(1318.5, total - pk, r, damp=0.995, bright=0.4), pk, 0.15)
+    tail = total - pk - 0.08
+    rise = air_shimmer(tail, r, 3500, 11000, 9) * env_swell(tail, 0.8, 1.4) * np.linspace(1, 0.2, n_samples(tail))
+    c = place(c, rise, pk + 0.08, 0.22)
+    for i in range(7):
+        c = place(c, noise_burst(0.025, r, 4500, 12000, 0.006, attack=0.0004) * (1 - i / 9), pk + 0.1 + i * 0.07 + r.uniform(0, 0.02), 0.16)
+    c = filt(c, "high", 250)
+    return reverb(c, r, decay=0.6, mix=0.15), {"design": "Batch-03 fix: rebuilt from the fixed ui/reveal-spark (the earlier version came from the old, rejected spark). Mapping sr=spark held until Raf decides."}
 
 
 def reveal_ssr(m, ft, s):
