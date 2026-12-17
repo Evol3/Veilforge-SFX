@@ -771,7 +771,7 @@ def reveal_spark():
 
 
 BLAZE_SHIMMER = 0.85
-NOVA_SHIMMER = 0.35
+NOVA_SHIMMER = 0.63
 
 
 def reveal_blaze():

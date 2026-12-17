@@ -85,16 +85,52 @@ res("variants", not novar, "shard-pickup %d, burn/tick %d, card-flip %d, dissolv
     len(glob.glob(os.path.join(ROOT, k, "sound*.ogg"))) for k in ("particles/shard-pickup", "status/burn/tick", "gacha/card-flip-shine", "stage/enemy-dissolve-ash")))
 print("\n".join(out))
 
-# HF-abs ladder (Sound Check batch-03 recheck): loudest 400 ms of the signal high-passed at 2 kHz (K-weighted,
-# same windowing as max400), each rung >= the rung below within 1 dB. Air band share (5-20 kHz) is reported too.
-from scipy.signal import butter, sosfiltfilt
-import audiometrics as am
+# HF-abs ladder (Sound Check batch-03 recheck): loudest 400 ms (K-weighted, 50 ms hop) of the mono sum
+# ((L+R)/sqrt2), zero-phase high-passed at 2 kHz (4th-order Butterworth). Each rung >= the rung below within 1 dB.
+# Uses review/tools/sc_analyze.py's own load() and momentary_max() when importable (run with
+# /workspace/soundcheck-venv/bin/python); otherwise an exact copy of momentary_max (sfx-venv lacks librosa).
+# Verified against Sound Check's published HF-abs values in review/batch-03.md (recheck 2).
+from scipy import signal
+sys.path.insert(0, os.path.join(ROOT, "review", "tools"))
+try:
+    import sc_analyze as _sc
+except Exception:
+    _sc = None
+import pyloudnorm as pyln
+
+
+def _sc_load(path):
+    if _sc is not None:
+        return _sc.load(path)
+    x, sr = sf.read(path, always_2d=True)
+    return x.astype(np.float64), sr
+
+
+def _sc_momentary_max(x, sr, win=0.4, hop=0.05):
+    if _sc is not None:
+        return _sc.momentary_max(x, sr, win, hop)
+    meter = pyln.Meter(sr)
+    y = np.array(x, dtype=np.float64, copy=True)
+    if y.ndim == 1:
+        y = y[:, None]
+    for f in meter._filters.values():
+        y = f.passband_gain * signal.lfilter(f.b, f.a, y, axis=0)
+    w, h = int(win * sr), int(hop * sr)
+    if len(y) < w:
+        y = np.pad(y, ((0, w - len(y)), (0, 0)))
+    best = -np.inf
+    for s0 in range(0, len(y) - w + 1, h):
+        seg = y[s0:s0 + w]
+        z = np.sum(np.mean(seg ** 2, axis=0))
+        best = max(best, -0.691 + 10 * np.log10(z + 1e-20))
+    return round(float(best), 2)
 
 
 def hf_abs(k):
-    x, sr = sf.read(os.path.join(ROOT, k, "sound.wav"), always_2d=True)
-    hp = sosfiltfilt(butter(4, 2000, "high", fs=sr, output="sos"), x, axis=0)
-    return am.max400(hp)
+    x, sr = _sc_load(os.path.join(ROOT, k, "sound.wav"))
+    m = x.sum(axis=1) / np.sqrt(x.shape[1])
+    hp = signal.sosfiltfilt(signal.butter(4, 2000, "highpass", fs=sr, output="sos"), m)
+    return _sc_momentary_max(hp, sr)
 
 
 def air_share(k):
@@ -110,6 +146,6 @@ for name, ladder in (("gacha", ["gacha/reveal-sr", "gacha/reveal-ssr", "gacha/re
     hf = [hf_abs(k) for k in ladder]
     drops = [round(b - a, 2) for a, b in zip(hf, hf[1:])]
     res("HF-abs ladder " + name, all(d >= -1.0 for d in drops),
-        "HF-abs %s (steps %s); air 5-20 kHz %s" % ([round(v, 1) for v in hf], drops, [round(air_share(k), 1) for k in ladder]))
+        "HF-abs (sc_analyze method%s) %s (steps %s); air 5-20 kHz %s" % ("" if _sc is not None else ", fallback copy", [round(v, 2) for v in hf], drops, [round(air_share(k), 1) for k in ladder]))
 
 print("\n".join(o for o in out if o.startswith(("PASS HF", "FAIL HF"))))
