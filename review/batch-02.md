@@ -121,3 +121,32 @@ Variants share their parent's verdict unless listed.
 
 ## Metal check
 No sustained metallic ringing on non-metal sounds. Blade shings on slashes, Vorr's chains, Shiden's bolt click and Requiem's short blade ring are real metal. reveal-spark (0.96) and reveal-blaze (0.41) score high on the ring proxy because of sustained musical tones, not metal.
+
+
+## Batch-02 recheck (2026-12-17): APPROVED
+
+**Reviewed state:** commit **a250a590e0f153cc3f93b14bdacfd355b71669e4** (a250a59). The batch-02 fixes are in 88d3b26. `git diff 88d3b26 a250a59 -- '*.wav' '*.ogg'` shows only the new batch-3 files, so the fixed audio is identical at a250a59. The repo was already pulled and clean at a250a59. Measured with the fixed review/tools/sc_analyze.py (metrics in review/sc-batch-03/).
+
+**Result: batch 02 is APPROVED.** All 7 non-PASS items from batch 02 are fixed, all 12 targets pass across the whole library, and there are no regressions. The fixes only touch the files they were meant to.
+
+### Echo's claims, checked
+| Claim | Measured | Verdict |
+|---|---|---|
+| reveal-spark: crisp airy tick, plucked decaying E5 to A5, sparkle tail | Yes. The first 5 ms is 50% energy above 3 kHz (old: 0-1%), so there is a real attack transient. The second note at 0.12 s starts with 71% above 3 kHz. Both notes decay about 12-14 dB within 180 ms instead of holding flat. From about 0.4 s the sparkle tail is 60-94% above 3 kHz. Partials are still harmonic (662, 882, 1324, 1986, 2648 Hz), so it is not metal. Centroid 848 -> 2350 Hz; 2 kHz+ share 0% -> 35%. | Fixed |
+| reveal-spark sits 1.5 LU under blaze | M400 spark -15.04, blaze -13.54: 1.50 LU | True |
+| nature-hit (+2 variants) and nature-cast (+1): woody knocks, snaps, creaks, leafy rustle; below 250 Hz 1-9% | Below 250 Hz: hits 1.1/0.7/1.0%, casts 9.6/8.9%. 2-6 kHz: hits 24-26% (was 6-12%), casts about 32% (was 10-13%). 6-12 kHz: hits 15-20%, casts 22%. Hits attack in 4 ms, with body partials at 410-434 / 668-691 / 820-867 Hz (wood modes) that fall 20 dB by about 150-200 ms. The 250 Hz-1 kHz band is down 20 dB by about 200 ms. The >2 kHz rustle decays over about 320-370 ms, which is noise texture, not ringing. Spectral flatness 1-8 kHz is 0.69-0.85 (noise-like). Phone retention is now 83-84% (hits) and 71% (casts). | Fixed, reads as wood and leaves |
+| Every decoded OGG <= -1.3 dBTP at 8x; highest -1.33 | 150 decoded OGGs checked at 8x: highest -1.33 (crit, holy-pillar). None above -1.3. unwritten-end is now -1.65. | True |
+| Beam handoffs smoothed | 50 ms windows: charge end -23.2 -> sustain start -23.5 dB (step -0.3; was +12.7). Sustain end -25.7 -> beam-end start -23.8 (step +1.9; was +12.8). Echo's "-24/-23" and "-26/-24" are within 1 dB of these. No sample jump at either join. | True |
+
+### Side effects of the OGG guard
+The guard lowered the masters slightly, not only the OGGs: crit -0.19 dB, heavy_02 -0.10, firefly-rain -0.30, mute-hook -0.14, verdant-tide -0.36, unwritten-end -0.36, ash-line -0.22, crimson-requiem -0.18. Each is a uniform gain change (residual < 0.001), so the sound itself is unchanged. The ladder still holds: crit -10.23, heavy_02 -10.65, release -7.97.
+
+beam-end is now about 9-10 dB quieter overall (M400 -14.04 -> -22.54). That is correct: it is the outro of the beam-sustain loop (sfx_events.json), so it should sit at the loop's level.
+
+### All 12 targets at a250a59
+All pass: ladder (basics -18.55, heavy/crit -10.65..-10.23, release -7.97); phone (no failures); chant-bed (centroid 285 Hz); double-x dip 14.6 dB; gacha ladder (spark -15.04 < blaze -13.54 < nova -11.54 < eclipse -10.23, durations rising, still escalating); variants; identity (lowest 4.50); mono (worst -2.97, a new ambience); sync; headroom (max OGG -1.33); coverage.
+
+check_targets.py now leaves stage/ and status/ loops out of the target-1 loop band. That is reasonable, because ambience is meant to sit further under combat, but it is a change to the scoring. I checked those loops separately in batch 03.
+
+### Metal
+Nothing new rings like metal. The nature wood modes decay within about 200 ms, and reveal-spark's partials are harmonic.
