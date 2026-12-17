@@ -58,6 +58,16 @@
       "parent": "ui",
       "gain_db": 0,
       "max_voices": 2
+    },
+    "ambience": {
+      "parent": "sfx",
+      "gain_db": -6,
+      "max_voices": 1
+    },
+    "sfx_status": {
+      "parent": "sfx",
+      "gain_db": 0,
+      "max_voices": 4
     }
   },
   "ducking": [
@@ -411,6 +421,161 @@
         "intro": "beams/beam-charge/sound.ogg",
         "outro": "beams/beam-end/sound.ogg"
       }
+    },
+    {
+      "event_id": "sfx.gacha.card-flip-shine",
+      "path": "gacha/card-flip-shine",
+      "kind": "random",
+      "files": [
+        {
+          "file": "gacha/card-flip-shine/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "gacha/card-flip-shine/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "ui_cue",
+      "element": "light",
+      "priority": 6,
+      "max_voices": 3,
+      "cooldown_ms": 40,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "gacha/card-flip-shine",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.gacha.reveal-lr",
+      "path": "gacha/reveal-lr",
+      "kind": "single",
+      "files": [
+        {
+          "file": "gacha/reveal-lr/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "gacha_reveal",
+      "element": "void",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "gacha/reveal-lr",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.gacha.reveal-sr",
+      "path": "gacha/reveal-sr",
+      "kind": "single",
+      "files": [
+        {
+          "file": "gacha/reveal-sr/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "gacha_reveal",
+      "element": "light",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "gacha/reveal-sr",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.gacha.reveal-ssr",
+      "path": "gacha/reveal-ssr",
+      "kind": "single",
+      "files": [
+        {
+          "file": "gacha/reveal-ssr/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "gacha_reveal",
+      "element": "light",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "gacha/reveal-ssr",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.gacha.reveal-ur",
+      "path": "gacha/reveal-ur",
+      "kind": "single",
+      "files": [
+        {
+          "file": "gacha/reveal-ur/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "gacha_reveal",
+      "element": "flame",
+      "priority": 2,
+      "max_voices": 1,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "gacha/reveal-ur",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.gacha.summon-circle",
+      "path": "gacha/summon-circle",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "gacha/summon-circle/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_gacha",
+      "role": "loop",
+      "element": "light",
+      "priority": 6,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 2.0,
+        "loop_start_sample": 0,
+        "loop_end_sample": 96000,
+        "intro": null,
+        "outro": null
+      },
+      "sprite": "gacha/summon-circle",
+      "batch": 3
     },
     {
       "event_id": "sfx.impacts.critical-hit-flash",
@@ -1173,6 +1338,47 @@
       "sprite": "magic/void-rift"
     },
     {
+      "event_id": "sfx.particles.shard-pickup",
+      "path": "particles/shard-pickup",
+      "kind": "random",
+      "files": [
+        {
+          "file": "particles/shard-pickup/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "particles/shard-pickup/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "particles/shard-pickup/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_general",
+      "role": "ui_cue",
+      "element": "void",
+      "priority": 6,
+      "max_voices": 3,
+      "cooldown_ms": 40,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -4,
+          4
+        ],
+        "gain_db": [
+          -1.5,
+          1.5
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "particles/shard-pickup",
+      "batch": 3
+    },
+    {
       "event_id": "sfx.projectiles.arrow-hit",
       "path": "projectiles/arrow-hit",
       "kind": "random",
@@ -1929,6 +2135,480 @@
       "sprite": "slashes/sword-slash-arc"
     },
     {
+      "event_id": "sfx.stage.ash-fall",
+      "path": "stage/ash-fall",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "stage/ash-fall/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ambience",
+      "role": "ambience",
+      "element": "flame",
+      "priority": 7,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 6.4,
+        "loop_start_sample": 0,
+        "loop_end_sample": 307200,
+        "intro": null,
+        "outro": null
+      },
+      "sprite": "stage/ash-fall",
+      "trigger": "stage ambience bed",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.stage.boss-aura-rift",
+      "path": "stage/boss-aura-rift",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "stage/boss-aura-rift/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "status_loop",
+      "element": "void",
+      "priority": 6,
+      "max_voices": 2,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 3.2,
+        "loop_start_sample": 0,
+        "loop_end_sample": 153600,
+        "intro": null,
+        "outro": null
+      },
+      "sprite": "stage/boss-aura-rift",
+      "trigger": "while a boss is on stage",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.stage.enemy-dissolve-ash",
+      "path": "stage/enemy-dissolve-ash",
+      "kind": "random",
+      "files": [
+        {
+          "file": "stage/enemy-dissolve-ash/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "stage/enemy-dissolve-ash/sound_02.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "stage_event",
+      "element": "neutral",
+      "priority": 4,
+      "max_voices": 2,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -3,
+          3
+        ],
+        "gain_db": [
+          -1.0,
+          1.0
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "stage/enemy-dissolve-ash",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.stage.festival-lantern-sparks",
+      "path": "stage/festival-lantern-sparks",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "stage/festival-lantern-sparks/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ambience",
+      "role": "ambience",
+      "element": "light",
+      "priority": 7,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 6.4,
+        "loop_start_sample": 0,
+        "loop_end_sample": 307200,
+        "intro": null,
+        "outro": null
+      },
+      "sprite": "stage/festival-lantern-sparks",
+      "trigger": "stage ambience bed",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.stage.rain",
+      "path": "stage/rain",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "stage/rain/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ambience",
+      "role": "ambience",
+      "element": "tide",
+      "priority": 7,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 4.0,
+        "loop_start_sample": 0,
+        "loop_end_sample": 192000,
+        "intro": null,
+        "outro": null
+      },
+      "sprite": "stage/rain",
+      "trigger": "stage ambience bed",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.stage.snowfall-frost",
+      "path": "stage/snowfall-frost",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "stage/snowfall-frost/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ambience",
+      "role": "ambience",
+      "element": "ice",
+      "priority": 7,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 6.4,
+        "loop_start_sample": 0,
+        "loop_end_sample": 307200,
+        "intro": null,
+        "outro": null
+      },
+      "sprite": "stage/snowfall-frost",
+      "trigger": "stage ambience bed",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.stage.stage-entry-rift",
+      "path": "stage/stage-entry-rift",
+      "kind": "single",
+      "files": [
+        {
+          "file": "stage/stage-entry-rift/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_magic",
+      "role": "stage_event",
+      "element": "void",
+      "priority": 4,
+      "max_voices": 2,
+      "cooldown_ms": 100,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "stage/stage-entry-rift",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.stage.void-wisps",
+      "path": "stage/void-wisps",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "stage/void-wisps/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ambience",
+      "role": "ambience",
+      "element": "void",
+      "priority": 7,
+      "max_voices": 1,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 6.4,
+        "loop_start_sample": 0,
+        "loop_end_sample": 307200,
+        "intro": null,
+        "outro": null
+      },
+      "sprite": "stage/void-wisps",
+      "trigger": "stage ambience bed",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.status.atk-up",
+      "path": "status/atk-up",
+      "kind": "single",
+      "files": [
+        {
+          "file": "status/atk-up/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_status",
+      "role": "status_cue",
+      "element": "flame",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "status/atk-up",
+      "trigger": "status applied (one-shot cue); the sprite itself loops visually, no loop sound",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.status.burn",
+      "path": "status/burn",
+      "kind": "loop",
+      "files": [
+        {
+          "file": "status/burn/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_status",
+      "role": "status_loop",
+      "element": "flame",
+      "priority": 6,
+      "max_voices": 2,
+      "cooldown_ms": 0,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "loop": {
+        "loop_start_s": 0.0,
+        "loop_end_s": 2.667,
+        "loop_start_sample": 0,
+        "loop_end_sample": 128016,
+        "intro": null,
+        "outro": null
+      },
+      "sprite": "status/burn",
+      "trigger": "while burning (loop)",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.status.burn.tick",
+      "path": "status/burn/tick",
+      "kind": "random",
+      "files": [
+        {
+          "file": "status/burn/tick/sound.ogg",
+          "weight": 1
+        },
+        {
+          "file": "status/burn/tick/sound_02.ogg",
+          "weight": 1
+        },
+        {
+          "file": "status/burn/tick/sound_03.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_status",
+      "role": "status_cue",
+      "element": "flame",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "random": {
+        "pitch_pct": [
+          -4,
+          4
+        ],
+        "gain_db": [
+          -1.5,
+          1.5
+        ],
+        "no_repeat": true
+      },
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "trigger": "each burn damage tick"
+    },
+    {
+      "event_id": "sfx.status.frozen",
+      "path": "status/frozen",
+      "kind": "single",
+      "files": [
+        {
+          "file": "status/frozen/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_status",
+      "role": "status_cue",
+      "element": "ice",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "status/frozen",
+      "trigger": "status applied (one-shot cue); the sprite itself loops visually, no loop sound",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.status.guard-break",
+      "path": "status/guard-break",
+      "kind": "single",
+      "files": [
+        {
+          "file": "status/guard-break/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_status",
+      "role": "status_cue",
+      "element": "neutral",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "status/guard-break",
+      "trigger": "status applied (one-shot cue); the sprite itself loops visually, no loop sound",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.status.heal-sparkle",
+      "path": "status/heal-sparkle",
+      "kind": "single",
+      "files": [
+        {
+          "file": "status/heal-sparkle/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_status",
+      "role": "ui_cue",
+      "element": "bloom",
+      "priority": 6,
+      "max_voices": 3,
+      "cooldown_ms": 40,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "status/heal-sparkle",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.status.level-up",
+      "path": "status/level-up",
+      "kind": "single",
+      "files": [
+        {
+          "file": "status/level-up/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_general",
+      "role": "ui_cue",
+      "element": "light",
+      "priority": 6,
+      "max_voices": 3,
+      "cooldown_ms": 40,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "status/level-up",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.status.riptide-mark",
+      "path": "status/riptide-mark",
+      "kind": "single",
+      "files": [
+        {
+          "file": "status/riptide-mark/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "sfx_status",
+      "role": "status_cue",
+      "element": "tide",
+      "priority": 5,
+      "max_voices": 2,
+      "cooldown_ms": 80,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "status/riptide-mark",
+      "trigger": "status applied (one-shot cue); the sprite itself loops visually, no loop sound",
+      "batch": 3
+    },
+    {
+      "event_id": "sfx.status.star-up",
+      "path": "status/star-up",
+      "kind": "single",
+      "files": [
+        {
+          "file": "status/star-up/sound.ogg",
+          "weight": 1
+        }
+      ],
+      "bus": "ui_general",
+      "role": "ui_cue",
+      "element": "light",
+      "priority": 6,
+      "max_voices": 3,
+      "cooldown_ms": 40,
+      "gain_db": 0.0,
+      "start_offset_s": 0.0,
+      "hitstop_worthy": false,
+      "sprite": "status/star-up",
+      "batch": 3
+    },
+    {
       "event_id": "sfx.ui.reveal-blaze",
       "path": "ui/reveal-blaze",
       "kind": "single",
@@ -2213,14 +2893,29 @@
       "bus": "ui_gacha",
       "switch_on": "rarity",
       "cases": {
+        "sr": "sfx.gacha.reveal-sr",
+        "ssr": "sfx.gacha.reveal-ssr",
+        "ur": "sfx.gacha.reveal-ur",
+        "lr": "sfx.gacha.reveal-lr"
+      },
+      "library_stings": {
         "spark": "sfx.ui.reveal-spark",
         "blaze": "sfx.ui.reveal-blaze",
         "nova": "sfx.ui.reveal-nova",
         "eclipse": "sfx.ui.reveal-eclipse"
       },
-      "rarity_mapping": null,
-      "rarity_mapping_note": "Leave open: the game's rarity ids (sprites use lr/sr/ssr/ur) are mapped to tiers later.",
-      "multi_pull_rule": "On a 10-pull play sfx.ui.summon-portal once, then only the highest tier's reveal sting once; other cards get no sting (card-flip sound to come with batch 3)."
+      "rarity_mapping": {
+        "sr": "spark",
+        "ssr": "blaze",
+        "ur": "nova",
+        "lr": "eclipse"
+      },
+      "rarity_mapping_note": "sr=spark, ssr=blaze, ur=nova, lr=eclipse. Use the sprite-synced gacha/reveal-<rarity> sound in the rarity phase; the ui/reveal-<tier> stings are the longer library versions.",
+      "multi_pull_rule": "On a 10-pull play gacha/summon-circle (loop) during the anticipation; each card plays gacha/card-flip-shine on the flip, and only the highest rarity's reveal plays its reveal burst.",
+      "anticipation": {
+        "loop": "sfx.gacha.summon-circle",
+        "duration_ms": 800
+      }
     }
   ]
 }

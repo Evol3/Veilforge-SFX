@@ -15,11 +15,11 @@ Each sound folder holds `sound.wav` (48 kHz master), `sound.ogg` (in-game), and 
 ## Notes for other agents
 Claude, Gemini and Forge FX also work on Veilforge. Read `NOTES.md` before changing anything here, and add a line there about what you changed.
 
-## Index (2026-12-16, Echo SFX, schema v2)
+## Index (2026-12-17, Echo SFX, schema v2)
 
-Coverage and mapping: [sfx_manifest.json](sfx_manifest.json). Runtime handoff for Claude (events, variants, randomisation, loops with intro/outro, buses, ducking, timelines, gacha switch): [sfx_events.json](sfx_events.json). Rebuild: tools/build_core.py, tools/build_sprites.py, tools/build_signature.py, then tools/make_manifest.py (needs numpy, scipy, pyloudnorm, soundfile, matplotlib, ffmpeg).
-Each sound folder has sound.wav (48 kHz master), sound.ogg (game; mono for frequent combat sounds), extra variants sound_02.ogg ... and meta.json (role, bus, element, loudness, phone and mono checks, timing, variants, randomisation, loop points, licence). Loops also have intro/ and outro/.
-Loudness is set by role (basic < cast < skill < heavy < crit < signature < ultimate; loops and UI lower) and baked into the files.
+Coverage and mapping: [sfx_manifest.json](sfx_manifest.json). Runtime handoff for Claude (events, variants, randomisation, loops, buses, ducking, timelines, gacha switch): [sfx_events.json](sfx_events.json). Rebuild: tools/build_core.py, tools/build_sprites.py, tools/build_signature.py, tools/build_batch3.py, then tools/make_manifest.py (needs numpy, scipy, pyloudnorm, soundfile, matplotlib, ffmpeg).
+Each sound folder has sound.wav (48 kHz master), sound.ogg (game; mono for frequent combat sounds), extra variants sound_02.ogg ... and meta.json (role, bus, element, loudness, phone and mono checks, timing, variants, randomisation, loop points, licence). Loops also have intro/ and outro/ where useful.
+Loudness is set by role and baked into the files. Gacha rarity mapping: sr=spark, ssr=blaze, ur=nova, lr=eclipse.
 
 ### Sprite-synced sounds (same path as Veilforge-Attacks)
 
@@ -30,6 +30,12 @@ Loudness is set by role (basic < cast < skill < heavy < crit < signature < ultim
 | abilities/debuff-curse | Hexbind Brand | void | status | 1 |  |
 | auras/battle-aura-gold | Sovereign Flame Aura | flame | loop | 1 |  |
 | beams/radiant-beam | Solaris Ray | light | skill | 1 | beams/beam-charge, beams/radiant-beam/sustain-loop, beams/beam-end |
+| gacha/card-flip-shine | Fortune Gleam | light | ui_cue | 2 |  |
+| gacha/reveal-lr | Moonhunt Eclipse Apotheosis | void | gacha_reveal | 1 |  |
+| gacha/reveal-sr | Nova Flare | light | gacha_reveal | 1 |  |
+| gacha/reveal-ssr | Eclipse Crown Burst | light | gacha_reveal | 1 |  |
+| gacha/reveal-ur | Crimson Rift Ascension | flame | gacha_reveal | 1 |  |
+| gacha/summon-circle | Altar of Binding | light | loop | 1 |  |
 | impacts/critical-hit-flash | Fatal Bloom | neutral | crit | 2 |  |
 | impacts/heavy-impact-burst | Thunderous Ruin | neutral | heavy | 2 |  |
 | impacts/hit-spark | Spark Kiss | neutral | basic | 4 |  |
@@ -39,6 +45,7 @@ Loudness is set by role (basic < cast < skill < heavy < crit < signature < ultim
 | magic/lightning-strike | Heaven Splitter | storm | skill | 1 |  |
 | magic/nature-thorn-bloom | Thornbloom Waltz | bloom | skill | 1 |  |
 | magic/void-rift | Abyssal Maw | void | skill | 1 |  |
+| particles/shard-pickup | Rift Shard Get | void | ui_cue | 3 |  |
 | projectiles/spirit-arrow | Azure Wing Arrow | neutral | loop | 1 | projectiles/arrow-release, projectiles/arrow-hit |
 | signature/beniko-ran/crimson-phoenix-ascension | Crimson Phoenix Ascension | flame | signature | 1 |  |
 | signature/emiri-hisui/jade-tempest-cleave | Jade Tempest Cleave | bloom | signature | 1 |  |
@@ -61,6 +68,22 @@ Loudness is set by role (basic < cast < skill < heavy < crit < signature < ultim
 | slashes/double-x-slash | Twin Fang Cross | neutral | skill | 3 |  |
 | slashes/heavy-crescent-slash | Crescent Rend | neutral | skill | 3 |  |
 | slashes/sword-slash-arc | Moonedge Cut | neutral | basic | 4 |  |
+| stage/ash-fall | Ashfall Veil | flame | ambience | 1 |  |
+| stage/boss-aura-rift | Riftborn Dread | void | status_loop | 1 |  |
+| stage/enemy-dissolve-ash | Ashen Unbinding | neutral | stage_event | 2 |  |
+| stage/festival-lantern-sparks | Lantern Festival Sparks | light | ambience | 1 |  |
+| stage/rain | Weeping Sky Rain | tide | ambience | 1 |  |
+| stage/snowfall-frost | Hoarfrost Drift | ice | ambience | 1 |  |
+| stage/stage-entry-rift | Veil Tear | void | stage_event | 1 |  |
+| stage/void-wisps | Hollow Rift Wisps | void | ambience | 1 |  |
+| status/atk-up | Valor Surge | flame | status_cue | 1 |  |
+| status/burn | Cinder Brand | flame | status_loop | 1 | status/burn/tick |
+| status/frozen | Glacial Shackle | ice | status_cue | 1 |  |
+| status/guard-break | Sundered Guard | neutral | status_cue | 1 |  |
+| status/heal-sparkle | Verdant Mend | bloom | ui_cue | 1 |  |
+| status/level-up | Ascension Pillar | light | ui_cue | 1 |  |
+| status/riptide-mark | Riptide Mark | tide | status_cue | 1 |  |
+| status/star-up | Pact Star Awakening | light | ui_cue | 1 |  |
 
 ### Library sounds (no sprite yet)
 
@@ -79,7 +102,7 @@ Loudness is set by role (basic < cast < skill < heavy < crit < signature < ultim
 | magic/light-hit | light | skill | one-shot | 3 | 1.124 |
 | magic/lightning-cast | storm | cast | one-shot | 2 | 0.703 |
 | magic/lightning-hit | storm | skill | one-shot | 3 | 0.85 |
-| magic/nature-cast | bloom | cast | one-shot | 2 | 1.011 |
+| magic/nature-cast | bloom | cast | one-shot | 2 | 1.007 |
 | magic/nature-hit | bloom | skill | one-shot | 3 | 0.824 |
 | magic/tide-cast | tide | cast | one-shot | 2 | 1.022 |
 | magic/tide-hit | tide | skill | one-shot | 3 | 1.024 |
@@ -98,7 +121,7 @@ Loudness is set by role (basic < cast < skill < heavy < crit < signature < ultim
 | ults/crescent-ultimate/full-mix | neutral | ultimate | one-shot | 1 | 8.157 |
 | ults/crescent-ultimate/release | neutral | ultimate | one-shot | 1 | 2.316 |
 
-### Sprites still without a sound
+### Sprites without a sound (by design)
 
-gacha/card-flip-shine, gacha/reveal-lr, gacha/reveal-sr, gacha/reveal-ssr, gacha/reveal-ur, gacha/summon-circle, particles/ember-mote, particles/ink-petal, particles/rift-mote, particles/shard-pickup, particles/snowflake, stage/ash-fall, stage/boss-aura-rift, stage/enemy-dissolve-ash, stage/festival-lantern-sparks, stage/rain, stage/snowfall-frost, stage/stage-entry-rift, stage/void-wisps, status/atk-up, status/burn, status/frozen, status/guard-break, status/heal-sparkle, status/level-up, status/riptide-mark, status/star-up
+particles/ember-mote (sfx_hint: none per particle (ambient crackle comes from the stage loop)), particles/snowflake (sfx_hint: none per particle), particles/rift-mote (sfx_hint: none per particle), particles/ink-petal (sfx_hint: none per particle (soft paper flutter if anything))
 

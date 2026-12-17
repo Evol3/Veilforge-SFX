@@ -7,6 +7,7 @@ import glob, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import registry as reg
 import build_core as bc
+import build_batch3 as b3
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 ATT = os.path.abspath(os.path.join(ROOT, "..", "Veilforge-Attacks"))
@@ -17,7 +18,8 @@ EXTRAS = {
     "beams/radiant-beam": ["beams/beam-charge", "beams/radiant-beam/sustain-loop", "beams/beam-end"],
     "projectiles/spirit-arrow": ["projectiles/arrow-release", "projectiles/arrow-hit"],
 }
-# gacha: sprite rarities (Forge FX batch 3) vs. our reveal stings. The mapping is deliberately NOT decided here.
+# gacha: sprite rarities (Forge FX batch 3) -> reveal tiers (Raf's mapping)
+GACHA_RARITY_MAP = {"sr": "spark", "ssr": "blaze", "ur": "nova", "lr": "eclipse"}
 GACHA_TIERS = ["spark", "blaze", "nova", "eclipse"]
 
 
@@ -65,6 +67,8 @@ for sp in sprites:
     if sp in metas:
         e.update(status="sprite-synced", **{"sound_" + a: b for a, b in summary(sp).items() if a != "sound"}, sound=sp)
         mapped.add(sp)
+    elif sp in b3.NO_SOUND:
+        e.update(status="no sound by design", sound=None, reason=b3.NO_SOUND[sp])
     else:
         e.update(status="missing", sound=None)
         missing.append(sp)
@@ -83,12 +87,15 @@ manifest = {
               "Library sounds without a sprite use kebab-case category/effect names. Variants are sound.ogg, sound_02.ogg, ...",
     "playback": "Sprite-synced sounds start at sprite frame 0; transients sit on sync.hits / sync.peak. Runtime rules are in sfx_events.json.",
     "elements": "element uses game ids flame/tide/storm/void/bloom (+ light/ice/neutral); folder names are unchanged (fire-*, lightning-*, nature-*).",
-    "counts": {"sprites": len(sprites), "sprites_with_sound": len(sprites) - len(missing), "sprites_missing_sound": len(missing),
+    "counts": {"sprites": len(sprites), "sprites_with_sound": sum(1 for e in entries if e["sound"]), "sprites_missing_sound": len(missing),
                "sounds_total": len(sounds), "library_sounds_without_sprite": len(library)},
     "sprites_missing_sound": missing,
-    "gacha_rarity_mapping": {"sprite_rarities": rarities, "sound_tiers_low_to_high": GACHA_TIERS, "mapping": None,
-                             "note": "Not decided yet: Forge FX reveal sprites use sr/ssr/ur/lr, the reveal stings use spark/blaze/nova/eclipse. "
-                                     "Fill this in when the gacha sounds for batch 3 are built; nothing here assumes a mapping."},
+    "gacha_rarity_mapping": {"sprite_rarities": rarities, "sound_tiers_low_to_high": GACHA_TIERS, "mapping": GACHA_RARITY_MAP,
+                             "sprite_sounds": {r: "gacha/reveal-" + r + "/sound.ogg" for r in GACHA_RARITY_MAP},
+                             "note": "sr=spark, ssr=blaze, ur=nova, lr=eclipse. The sprite-synced gacha/reveal-<rarity> sounds grow from the "
+                                     "ui/reveal-<tier> stings and share their ladder offsets. Forge FX notes the live game calls SR 'Nova' and SSR 'Eclipse'; "
+                                     "the mapping here follows Raf's instruction, not those sprite skill names."},
+    "sprites_without_sound_by_design": b3.NO_SOUND,
     "sprites": entries,
     "library": library,
 }
@@ -129,10 +136,26 @@ timelines = [
 ]
 switches = [
     {"event_id": "sw.ui.gacha-reveal", "kind": "switch", "bus": "ui_gacha", "switch_on": "rarity",
-     "cases": {t: "sfx.ui.reveal-" + t for t in GACHA_TIERS}, "rarity_mapping": None,
-     "rarity_mapping_note": "Leave open: the game's rarity ids (sprites use " + "/".join(rarities) + ") are mapped to tiers later.",
-     "multi_pull_rule": "On a 10-pull play sfx.ui.summon-portal once, then only the highest tier's reveal sting once; other cards get no sting (card-flip sound to come with batch 3)."},
+     "cases": {r: "sfx.gacha.reveal-" + r for r in GACHA_RARITY_MAP},
+     "library_stings": {t: "sfx.ui.reveal-" + t for t in GACHA_TIERS},
+     "rarity_mapping": GACHA_RARITY_MAP,
+     "rarity_mapping_note": "sr=spark, ssr=blaze, ur=nova, lr=eclipse. Use the sprite-synced gacha/reveal-<rarity> sound in the rarity phase; the ui/reveal-<tier> stings are the longer library versions.",
+     "multi_pull_rule": "On a 10-pull play gacha/summon-circle (loop) during the anticipation; each card plays gacha/card-flip-shine on the flip, and only the highest rarity's reveal plays its reveal burst.",
+     "anticipation": {"loop": "sfx.gacha.summon-circle", "duration_ms": 800}},
 ]
+
+for ev in events:
+    p = ev["path"]
+    if p in ("status/atk-up", "status/guard-break", "status/riptide-mark", "status/frozen"):
+        ev["trigger"] = "status applied (one-shot cue); the sprite itself loops visually, no loop sound"
+    if p == "status/burn":
+        ev["trigger"] = "while burning (loop)"
+    if p == "status/burn/tick":
+        ev["trigger"] = "each burn damage tick"
+    if p.startswith("stage/") and ev.get("kind") == "loop":
+        ev["trigger"] = "stage ambience bed" if ev.get("bus") == "ambience" else "while a boss is on stage"
+    if p in b3.B3 and ev.get("sprite"):
+        ev["batch"] = 3
 
 handoff = {
     "generated_by": "tools/make_manifest.py",

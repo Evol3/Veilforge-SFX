@@ -6,40 +6,12 @@
   "elements": "element uses game ids flame/tide/storm/void/bloom (+ light/ice/neutral); folder names are unchanged (fire-*, lightning-*, nature-*).",
   "counts": {
     "sprites": 63,
-    "sprites_with_sound": 36,
-    "sprites_missing_sound": 27,
-    "sounds_total": 72,
-    "library_sounds_without_sprite": 31
+    "sprites_with_sound": 59,
+    "sprites_missing_sound": 0,
+    "sounds_total": 96,
+    "library_sounds_without_sprite": 32
   },
-  "sprites_missing_sound": [
-    "gacha/card-flip-shine",
-    "gacha/reveal-lr",
-    "gacha/reveal-sr",
-    "gacha/reveal-ssr",
-    "gacha/reveal-ur",
-    "gacha/summon-circle",
-    "particles/ember-mote",
-    "particles/ink-petal",
-    "particles/rift-mote",
-    "particles/shard-pickup",
-    "particles/snowflake",
-    "stage/ash-fall",
-    "stage/boss-aura-rift",
-    "stage/enemy-dissolve-ash",
-    "stage/festival-lantern-sparks",
-    "stage/rain",
-    "stage/snowfall-frost",
-    "stage/stage-entry-rift",
-    "stage/void-wisps",
-    "status/atk-up",
-    "status/burn",
-    "status/frozen",
-    "status/guard-break",
-    "status/heal-sparkle",
-    "status/level-up",
-    "status/riptide-mark",
-    "status/star-up"
-  ],
+  "sprites_missing_sound": [],
   "gacha_rarity_mapping": {
     "sprite_rarities": [
       "lr",
@@ -53,8 +25,25 @@
       "nova",
       "eclipse"
     ],
-    "mapping": null,
-    "note": "Not decided yet: Forge FX reveal sprites use sr/ssr/ur/lr, the reveal stings use spark/blaze/nova/eclipse. Fill this in when the gacha sounds for batch 3 are built; nothing here assumes a mapping."
+    "mapping": {
+      "sr": "spark",
+      "ssr": "blaze",
+      "ur": "nova",
+      "lr": "eclipse"
+    },
+    "sprite_sounds": {
+      "sr": "gacha/reveal-sr/sound.ogg",
+      "ssr": "gacha/reveal-ssr/sound.ogg",
+      "ur": "gacha/reveal-ur/sound.ogg",
+      "lr": "gacha/reveal-lr/sound.ogg"
+    },
+    "note": "sr=spark, ssr=blaze, ur=nova, lr=eclipse. The sprite-synced gacha/reveal-<rarity> sounds grow from the ui/reveal-<tier> stings and share their ladder offsets. Forge FX notes the live game calls SR 'Nova' and SSR 'Eclipse'; the mapping here follows Raf's instruction, not those sprite skill names."
+  },
+  "sprites_without_sound_by_design": {
+    "particles/ember-mote": "sfx_hint: none per particle (ambient crackle comes from the stage loop)",
+    "particles/snowflake": "sfx_hint: none per particle",
+    "particles/rift-mote": "sfx_hint: none per particle",
+    "particles/ink-petal": "sfx_hint: none per particle (soft paper flutter if anything)"
   },
   "sprites": [
     {
@@ -191,7 +180,7 @@
           "role": "cast",
           "element": "neutral",
           "type": "one-shot",
-          "duration_s": 1.415,
+          "duration_s": 1.42,
           "variants": 1
         },
         {
@@ -233,8 +222,14 @@
         "end": 9
       },
       "sfx_hint": "quick glassy swish across frames 1-7 with a tiny ting on the corner sparkle (frame 7)",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.gacha.card-flip-shine",
+      "sound_role": "ui_cue",
+      "sound_element": "light",
+      "sound_type": "one-shot",
+      "sound_duration_s": 0.671,
+      "sound_variants": 2,
+      "sound": "gacha/card-flip-shine"
     },
     {
       "sprite": "gacha/reveal-lr",
@@ -255,8 +250,14 @@
         "end": 19
       },
       "sfx_hint": "silence and a deep heartbeat as the eclipse forms (0-6), a rising shimmer on the diamond-ring bead, a colossal choir-and-bell hit on 7 with a second swell on 8, long sparkling star-shower tail",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.gacha.reveal-lr",
+      "sound_role": "gacha_reveal",
+      "sound_element": "void",
+      "sound_type": "one-shot",
+      "sound_duration_s": 2.524,
+      "sound_variants": 1,
+      "sound": "gacha/reveal-lr"
     },
     {
       "sprite": "gacha/reveal-sr",
@@ -276,8 +277,14 @@
         "end": 9
       },
       "sfx_hint": "bright two-note chime peaking on frame 3 (matches sfx.nova triad)",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.gacha.reveal-sr",
+      "sound_role": "gacha_reveal",
+      "sound_element": "light",
+      "sound_type": "one-shot",
+      "sound_duration_s": 0.874,
+      "sound_variants": 1,
+      "sound": "gacha/reveal-sr"
     },
     {
       "sprite": "gacha/reveal-ssr",
@@ -297,8 +304,14 @@
         "end": 13
       },
       "sfx_hint": "rising shimmer (0-3) into a big bell-like hit on frame 4, glitter tail (matches sfx.eclipse)",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.gacha.reveal-ssr",
+      "sound_role": "gacha_reveal",
+      "sound_element": "light",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.274,
+      "sound_variants": 1,
+      "sound": "gacha/reveal-ssr"
     },
     {
       "sprite": "gacha/reveal-ur",
@@ -318,8 +331,14 @@
         "end": 15
       },
       "sfx_hint": "tearing crack (0-4), huge boom on frame 5, crackling ember glitter tail",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.gacha.reveal-ur",
+      "sound_role": "gacha_reveal",
+      "sound_element": "flame",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.65,
+      "sound_variants": 1,
+      "sound": "gacha/reveal-ur"
     },
     {
       "sprite": "gacha/summon-circle",
@@ -336,8 +355,14 @@
         "end": 11
       },
       "sfx_hint": "loop: low choir hum with a soft heartbeat pulse on frame 0",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.gacha.summon-circle",
+      "sound_role": "loop",
+      "sound_element": "light",
+      "sound_type": "loop",
+      "sound_duration_s": 2.0,
+      "sound_variants": 1,
+      "sound": "gacha/summon-circle"
     },
     {
       "sprite": "impacts/critical-hit-flash",
@@ -599,8 +624,9 @@
         "end": 5
       },
       "sfx_hint": "none per particle (ambient crackle comes from the stage loop)",
-      "status": "missing",
-      "sound": null
+      "status": "no sound by design",
+      "sound": null,
+      "reason": "sfx_hint: none per particle (ambient crackle comes from the stage loop)"
     },
     {
       "sprite": "particles/ink-petal",
@@ -617,8 +643,9 @@
         "end": 7
       },
       "sfx_hint": "none per particle (soft paper flutter if anything)",
-      "status": "missing",
-      "sound": null
+      "status": "no sound by design",
+      "sound": null,
+      "reason": "sfx_hint: none per particle (soft paper flutter if anything)"
     },
     {
       "sprite": "particles/rift-mote",
@@ -635,8 +662,9 @@
         "end": 7
       },
       "sfx_hint": "none per particle",
-      "status": "missing",
-      "sound": null
+      "status": "no sound by design",
+      "sound": null,
+      "reason": "sfx_hint: none per particle"
     },
     {
       "sprite": "particles/shard-pickup",
@@ -656,8 +684,14 @@
         "end": 9
       },
       "sfx_hint": "bright crystalline ping on frame 4 (glint), soft chime sparkle tail",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.particles.shard-pickup",
+      "sound_role": "ui_cue",
+      "sound_element": "void",
+      "sound_type": "one-shot",
+      "sound_duration_s": 0.84,
+      "sound_variants": 3,
+      "sound": "particles/shard-pickup"
     },
     {
       "sprite": "particles/snowflake",
@@ -674,8 +708,9 @@
         "end": 7
       },
       "sfx_hint": "none per particle",
-      "status": "missing",
-      "sound": null
+      "status": "no sound by design",
+      "sound": null,
+      "reason": "sfx_hint: none per particle"
     },
     {
       "sprite": "projectiles/spirit-arrow",
@@ -1318,8 +1353,14 @@
         "end": 31
       },
       "sfx_hint": "loop: low wind with a faint crackle; very quiet, sits under the battle",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.stage.ash-fall",
+      "sound_role": "ambience",
+      "sound_element": "flame",
+      "sound_type": "loop",
+      "sound_duration_s": 6.4,
+      "sound_variants": 1,
+      "sound": "stage/ash-fall"
     },
     {
       "sprite": "stage/boss-aura-rift",
@@ -1336,8 +1377,14 @@
         "end": 7
       },
       "sfx_hint": "loop: deep ominous rumble with a heartbeat-like swell every loop",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.stage.boss-aura-rift",
+      "sound_role": "status_loop",
+      "sound_element": "void",
+      "sound_type": "loop",
+      "sound_duration_s": 3.2,
+      "sound_variants": 1,
+      "sound": "stage/boss-aura-rift"
     },
     {
       "sprite": "stage/enemy-dissolve-ash",
@@ -1357,8 +1404,14 @@
         "end": 13
       },
       "sfx_hint": "soft whump on frame 0, then a dry crumbling hiss rising and fading",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.stage.enemy-dissolve-ash",
+      "sound_role": "stage_event",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.424,
+      "sound_variants": 2,
+      "sound": "stage/enemy-dissolve-ash"
     },
     {
       "sprite": "stage/festival-lantern-sparks",
@@ -1375,8 +1428,14 @@
         "end": 31
       },
       "sfx_hint": "loop: distant festival hum, faint wind chimes on sparkle frames",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.stage.festival-lantern-sparks",
+      "sound_role": "ambience",
+      "sound_element": "light",
+      "sound_type": "loop",
+      "sound_duration_s": 6.4,
+      "sound_variants": 1,
+      "sound": "stage/festival-lantern-sparks"
     },
     {
       "sprite": "stage/rain",
@@ -1393,8 +1452,14 @@
         "end": 15
       },
       "sfx_hint": "loop: steady rain hiss, no thunder (add a separate thunder one-shot if wanted)",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.stage.rain",
+      "sound_role": "ambience",
+      "sound_element": "tide",
+      "sound_type": "loop",
+      "sound_duration_s": 4.0,
+      "sound_variants": 1,
+      "sound": "stage/rain"
     },
     {
       "sprite": "stage/snowfall-frost",
@@ -1411,8 +1476,14 @@
         "end": 31
       },
       "sfx_hint": "loop: soft cold wind, occasional tiny glass-chime on a frost glint",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.stage.snowfall-frost",
+      "sound_role": "ambience",
+      "sound_element": "ice",
+      "sound_type": "loop",
+      "sound_duration_s": 6.4,
+      "sound_variants": 1,
+      "sound": "stage/snowfall-frost"
     },
     {
       "sprite": "stage/stage-entry-rift",
@@ -1432,8 +1503,14 @@
         "end": 13
       },
       "sfx_hint": "rising tearing-cloth shriek (0-6), bright boom on frame 7, glassy sparkle tail",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.stage.stage-entry-rift",
+      "sound_role": "stage_event",
+      "sound_element": "void",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.799,
+      "sound_variants": 1,
+      "sound": "stage/stage-entry-rift"
     },
     {
       "sprite": "stage/void-wisps",
@@ -1450,8 +1527,14 @@
         "end": 31
       },
       "sfx_hint": "loop: low eerie drone with faint whispery shimmers",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.stage.void-wisps",
+      "sound_role": "ambience",
+      "sound_element": "void",
+      "sound_type": "loop",
+      "sound_duration_s": 6.4,
+      "sound_variants": 1,
+      "sound": "stage/void-wisps"
     },
     {
       "sprite": "status/atk-up",
@@ -1468,8 +1551,14 @@
         "end": 7
       },
       "sfx_hint": "one-shot on apply: rising brass swell; loop: none or a very faint warm pulse",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.status.atk-up",
+      "sound_role": "status_cue",
+      "sound_element": "flame",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.022,
+      "sound_variants": 1,
+      "sound": "status/atk-up"
     },
     {
       "sprite": "status/burn",
@@ -1486,8 +1575,14 @@
         "end": 7
       },
       "sfx_hint": "loop: soft crackle; tick: short sizzle on each damage tick (game timing)",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.status.burn",
+      "sound_role": "status_loop",
+      "sound_element": "flame",
+      "sound_type": "loop",
+      "sound_duration_s": 2.667,
+      "sound_variants": 1,
+      "sound": "status/burn"
     },
     {
       "sprite": "status/frozen",
@@ -1504,8 +1599,14 @@
         "end": 7
       },
       "sfx_hint": "one-shot on apply: crackling ice-lock; loop: faint glassy tinkle on the glint",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.status.frozen",
+      "sound_role": "status_cue",
+      "sound_element": "ice",
+      "sound_type": "one-shot",
+      "sound_duration_s": 0.805,
+      "sound_variants": 1,
+      "sound": "status/frozen"
     },
     {
       "sprite": "status/guard-break",
@@ -1522,8 +1623,14 @@
         "end": 7
       },
       "sfx_hint": "one-shot on apply: metallic crack + clank; loop: none",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.status.guard-break",
+      "sound_role": "status_cue",
+      "sound_element": "neutral",
+      "sound_type": "one-shot",
+      "sound_duration_s": 0.824,
+      "sound_variants": 1,
+      "sound": "status/guard-break"
     },
     {
       "sprite": "status/heal-sparkle",
@@ -1543,8 +1650,14 @@
         "end": 11
       },
       "sfx_hint": "soft rising harp/chime glissando, brightest on frame 3",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.status.heal-sparkle",
+      "sound_role": "ui_cue",
+      "sound_element": "bloom",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.301,
+      "sound_variants": 1,
+      "sound": "status/heal-sparkle"
     },
     {
       "sprite": "status/level-up",
@@ -1564,8 +1677,14 @@
         "end": 13
       },
       "sfx_hint": "rising arpeggio (like sfx.win) with a bright sparkle ping on frame 4",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.status.level-up",
+      "sound_role": "ui_cue",
+      "sound_element": "light",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.499,
+      "sound_variants": 1,
+      "sound": "status/level-up"
     },
     {
       "sprite": "status/riptide-mark",
@@ -1582,8 +1701,14 @@
         "end": 7
       },
       "sfx_hint": "one-shot on apply: watery ping + click-lock; loop: none",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.status.riptide-mark",
+      "sound_role": "status_cue",
+      "sound_element": "tide",
+      "sound_type": "one-shot",
+      "sound_duration_s": 0.774,
+      "sound_variants": 1,
+      "sound": "status/riptide-mark"
     },
     {
       "sprite": "status/star-up",
@@ -1603,8 +1728,14 @@
         "end": 11
       },
       "sfx_hint": "glassy rising shimmer into a bright star-ping on frame 4, five small twinkles as the mini-stars fly out (8-10)",
-      "status": "missing",
-      "sound": null
+      "status": "sprite-synced",
+      "sound_event_id": "sfx.status.star-up",
+      "sound_role": "ui_cue",
+      "sound_element": "light",
+      "sound_type": "one-shot",
+      "sound_duration_s": 1.274,
+      "sound_variants": 1,
+      "sound": "status/star-up"
     }
   ],
   "library": [
@@ -1744,7 +1875,7 @@
       "role": "cast",
       "element": "bloom",
       "type": "one-shot",
-      "duration_s": 1.011,
+      "duration_s": 1.007,
       "variants": 2,
       "status": "library (no sprite yet)"
     },
@@ -1806,6 +1937,16 @@
       "type": "one-shot",
       "duration_s": 0.449,
       "variants": 2,
+      "status": "library (no sprite yet)"
+    },
+    {
+      "sound": "status/burn/tick",
+      "event_id": "sfx.status.burn.tick",
+      "role": "status_cue",
+      "element": "flame",
+      "type": "one-shot",
+      "duration_s": 0.23,
+      "variants": 3,
       "status": "library (no sprite yet)"
     },
     {
