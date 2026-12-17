@@ -164,3 +164,64 @@ Options weighed:
 **Still NOT APPROVED: 29 PASS / 1 FIX / 0 REDO.** gacha/reveal-sr moves to PASS. gacha/reveal-ssr moves from PASS to FIX (brightness drop against SR). All other batch-3 verdicts are unchanged.
 
 Note: LR's phone M400 (-16.9) is below UR's (-13.7) because 77.5% of LR is below 250 Hz. On a phone, LR may not sound louder than UR. Full-band loudness and weight still escalate, and 20.2% phone retention is above the 15% floor, so this is a note, not a FIX. Worth a listen on a phone.
+
+
+## Batch-03 recheck 2 (2026-12-17): brightening pass at 9abf2cb. Batch 3 is APPROVED (29 PASS files + gacha/reveal-ssr now PASS; 30 PASS / 0 FIX / 0 REDO). Follow-up outside batch 3: ui/reveal-nova FIX on the HF ladder rule
+
+**Reviewed state:** commit **9abf2cba4fa9b59053f1e916490e210a3d4f86e0** (9abf2cb), on top of 4803b37. Analysed in a worktree at 9abf2cb with the fixed review/tools/sc_analyze.py; output is in review/sc-b03b/. HF-abs uses my method: the loudest 400 ms (K-weighted, 50 ms hop) of the mono sum, zero-phase high-passed at 2 kHz (4th-order Butterworth). This is the same method as the previous recheck.
+
+### Scope
+- Changed files: NOTES.md; gacha/reveal-ssr, gacha/reveal-ur and gacha/reveal-lr (meta.json, .wav, .ogg); ui/reveal-blaze and ui/reveal-nova (meta.json, .wav, .ogg); tools/build_batch3.py, tools/build_core.py, tools/check_batch3.py; Echo's review/analysis.json and review/batch3_2.png.
+- **Audio:** comparing blob hashes of all 150 WAVs and their OGGs against b70ed18, only those five sounds changed (wav and ogg). No other audio changed.
+
+### Both ladders (my method)
+| Rung | M400 | Duration | HF-abs | Step vs rung below | >2 kHz share | Air 5-20 kHz | <250 Hz | Phone M400 | Phone kept | OGG TP (8x) | Mono | Ring |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| gacha SR | -15.04 | 0.874 s | -18.55 | - | 32.1% | 9.6% | 0.0% | -16.30 | 91.3% | -3.32 | -0.95 | 0.59 |
+| gacha SSR | -13.55 | 1.274 s | -18.61 | -0.06 | 22.1% | 19.4% | 1.5% | -15.85 | 85.5% | -4.80 | -1.27 | 0.03 |
+| gacha UR | -11.58 | 1.650 s | -18.76 | -0.15 | 12.8% | 4.3% | 24.0% | -13.82 | 73.0% | -3.13 | -1.10 | 0.48 |
+| gacha LR | -10.06 | 2.524 s | -17.16 | +1.60 | 10.6% | 4.6% | 73.6% | -16.58 | 24.2% | -1.46 | -2.41 | 0.09 |
+| ui spark | -15.04 | 1.024 s | -18.55 | - | 35.3% | 12.2% | 0.0% | -15.80 | 94.1% | -4.02 | -0.45 | 0.65 |
+| ui blaze | -13.56 | 1.524 s | -17.35 | +1.20 | 25.9% | 22.2% | 2.4% | -15.63 | 83.3% | -3.72 | -0.87 | 0.05 |
+| ui nova | -11.54 | 2.213 s | -19.19 | **-1.84** | 13.8% | 6.3% | 17.4% | -13.98 | 79.1% | -3.68 | -2.08 | 0.13 |
+| ui eclipse | -10.23 | 3.496 s | -16.85 | +2.34 | 12.5% | 5.0% | 64.8% | -15.28 | 33.6% | -1.45 | -1.75 | 0.19 |
+
+Before this pass (b70ed18), HF-abs was: SSR -30.13, UR -19.44, LR -17.27, blaze -27.85, nova -20.48.
+
+**Ladder rule (each rung's HF-abs at least the rung below, within 1 dB):**
+- **Gacha ladder: passes.** Steps are -0.06, -0.15 and +1.60 dB.
+- **UI ladder: fails.** Nova is **1.84 dB under blaze**. Echo reports nova 0.94 dB under blaze, and Echo's check_batch3 passes it. Echo's HF-abs does not just read 0.6-1 dB higher than mine: the offset varies by file, from +0.45 dB (spark) to +1.65 dB (eclipse), and it is +1.49 dB on nova but only +0.55 dB on blaze. That uneven offset shrinks the blaze-to-nova gap below 1 dB. Measured the same way on every file, the gap is 1.84 dB, so the rule fails.
+
+### Target checks
+- **gacha/reveal-ssr: PASS.**
+  - HF-abs -18.61 (target >= -19.5); share above 2 kHz 22.1% (target about 15%); air 19.4% (target >= 9.6%).
+  - M400 -13.55 (was -13.54); length 1.274 s.
+  - Frame-4 hit at +13 ms, within 25 ms.
+  - Decoded OGG -4.80 dBTP; mono -1.27 dB.
+  - Ring 0.03. The new layer is unpitched noise: 4-12 kHz flatness 0.74, and the spectrogram shows a rising air band plus scattered grains, with no sustained partials. Nothing rings like metal.
+- **ui/reveal-blaze: PASS** on the same checks. HF-abs -17.35; above 2 kHz 25.9%; air 22.2%; M400 -13.56; length 1.524 s; OGG -3.72 dBTP; mono -0.87 dB; ring 0.05; 4-12 kHz flatness 0.77, so noise, not metal.
+- **ui/reveal-nova: FIX (follow-up, outside batch 3).** HF-abs -19.19 is 1.84 dB under blaze, which breaks the ladder rule. Everything else is fine: air 6.3%, M400 -11.54, length 2.213 s, OGG -3.68 dBTP, mono -2.08 dB, ring 0.13.
+  - Fix: raise nova's air shimmer and glitter by about 2 dB, so HF-abs reaches at least -18.35 (within 1 dB of blaze) and ideally matches or beats blaze's -17.35. Keep M400 -11.54, the length, and the low end that gives nova its weight. Do not dull blaze.
+- **gacha/reveal-ur (polish): PASS, no regression.** Air 2.1% -> 4.3% as Echo says; HF-abs -19.44 -> -18.76; M400 unchanged at -11.58; sync unchanged (-5.8 ms); OGG -3.13 dBTP.
+- **gacha/reveal-lr (polish): PASS, no regression.** The 500 Hz-3 kHz lift raised phone retention from 20.2% to 24.2% and phone M400 from -16.87 to -16.58 (+0.29 LU). M400 is unchanged at -10.06; below 250 Hz is 73.6% (was 77.5%); decoded OGG -1.46 dBTP as Echo says; sync unchanged (+18.5 / -12 ms). The gain on phones is modest, as Echo admits.
+
+### Escalation
+- **Loudness (M400):** gacha -15.04 < -13.55 < -11.58 < -10.06; ui -15.04 < -13.56 < -11.54 < -10.23. Both escalate.
+- **Weight (<250 Hz):** gacha 0 / 1.5 / 24.0 / 73.6%; ui 0 / 2.4 / 17.4 / 64.8%. Both escalate. Duration and onset density also rise.
+- **Phone loudness:** gacha -16.30 / -15.85 / -13.82 / **-16.58**; ui -15.80 / -15.63 / -13.98 / **-15.28**. The top rung drops on a phone in both ladders, because LR and eclipse are mostly below 250 Hz. This was already true before this pass and before approval, and it is not a regression. It is still worth a listen on a phone. If LR should also win on a phone, it needs more 500 Hz-3 kHz body than this lift added.
+- **Blaze brighter than nova:** nova still reads bigger. It is 2.0 LU louder (M400), 0.69 s longer, and has 17.4% below 250 Hz against blaze's 2.4%. On a phone it is 1.65 LU louder (-13.98 vs -15.63). Its MFCC distance from blaze is 16.4, so the gestures differ. The only reversal is HF-abs, at 1.84 dB, which is what the rule flags. Lifting nova fixes that without changing its weight.
+
+### Do the shimmer layers make the rungs too alike?
+No. MFCC distances between neighbouring rungs, b70ed18 -> 9abf2cb:
+- SR-SSR 27.1 -> 16.5; SSR-UR 13.4 -> 18.3; UR-LR 7.9 -> 9.4.
+- spark-blaze 25.7 -> 14.5; blaze-nova 12.8 -> 16.4; nova-eclipse 6.7 -> 11.3.
+
+SR and SSR (and spark and blaze) moved closer because both now sparkle, but 14-16 is still far apart. The gestures differ: SR is two plucked notes with a tick, SSR is a four-note rise into a warm hit. Every neighbouring pair is now at 9.4 or more. Against the rest of the library, each rung's closest match is still its mapped partner in the other ladder: SSR-blaze 4.52, UR-nova 3.95, LR-eclipse 6.14, SR-spark 4.80. That is intended. The next closest library sounds are 6.4 or further away (UR vs ice-shard-burst 6.43).
+
+### Library targets
+All 12 pass at 9abf2cb. The ui gacha ladder inside target 5 still passes (M400 -15.04 / -13.56 / -11.54 / -10.23). Highest decoded OGG is -1.33 dBTP; worst mono is -2.97 dB.
+
+### Verdict
+- **Batch 3: APPROVED.** 30 PASS / 0 FIX / 0 REDO across the 30 batch-3 files. gacha/reveal-ssr moves from FIX to PASS, and the gacha ladder passes the HF-abs rule.
+- **Outside batch 3:** ui/reveal-nova is FIX, because it sits 1.84 dB under blaze on HF-abs. The ui ladder changed after the batch-02 approval. It is re-verified here, and it does not fully pass yet.
+- Still open from before: the SR/SSR naming clash (Nova/Eclipse in the live game vs sr=spark, ssr=blaze) needs Raf's decision. LR and eclipse are quieter than the rung below on a phone.

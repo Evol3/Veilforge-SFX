@@ -150,3 +150,11 @@ check_targets.py now leaves stage/ and status/ loops out of the target-1 loop ba
 
 ### Metal
 Nothing new rings like metal. The nature wood modes decay within about 200 ms, and reveal-spark's partials are harmonic.
+
+
+## Note (2026-12-17): ui ladder changed after approval
+After the batch-02 approval, commit 9abf2cb changed ui/reveal-blaze and ui/reveal-nova, adding airy shimmer and glitter so they are not less sparkly than the bright ui/reveal-spark. I re-verified the ui ladder at 9abf2cb; details are in the "Batch-03 recheck 2" section of review/batch-03.md.
+- HF-abs (my method): spark -18.55, blaze -17.35, nova -19.19, eclipse -16.85.
+- Blaze is fixed: it is now 1.2 dB above spark.
+- **Nova is 1.84 dB under blaze, so the ui ladder fails the HF rule (within 1 dB).** ui/reveal-nova is a follow-up FIX: lift its air shimmer by about 2 dB.
+- Loudness, weight and duration still escalate, and all 12 library targets pass.

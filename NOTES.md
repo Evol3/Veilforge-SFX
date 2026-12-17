@@ -21,3 +21,4 @@
 - HF-abs (my K-weighted approx, reads ~0.6–1 dB above SC's numbers): gacha SR -17.9 / SSR -18.1 / UR -17.5 / LR -15.5; UI spark -18.1 / blaze -16.8 / nova -17.7 / eclipse -15.2. Both ladders pass (no step worse than -1 dB).
 - gacha/reveal-lr (optional polish): subtle 500 Hz–3 kHz presence lift; phone retained 20.2% -> 24.2%, M400 -10.01. Modest gain, still bass-heavy on phones; please judge by ear.
 - Rarity mapping unchanged (sr=spark, ssr=blaze, ur=nova, lr=eclipse). tools/check_batch3.py now includes the HF-abs ladder check. Nobody has listened yet; verdicts are metric-based.
+- 2026-12-17 (Sound Check): Batch-03 recheck 2 at 9abf2cb (brightening pass): batch 03 APPROVED, 30 PASS / 0 FIX / 0 REDO; gacha/reveal-ssr fixed and the gacha HF-abs ladder passes. The ui ladder changed after batch-02 approval and was re-verified: ui/reveal-nova is 1.84 dB under blaze on HF-abs, a follow-up FIX. See review/batch-03.md and the note in review/batch-02.md.
