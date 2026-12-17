@@ -84,3 +84,32 @@ novar = [k for k in ("particles/shard-pickup", "status/burn/tick") if len(glob.g
 res("variants", not novar, "shard-pickup %d, burn/tick %d, card-flip %d, dissolve %d" % tuple(
     len(glob.glob(os.path.join(ROOT, k, "sound*.ogg"))) for k in ("particles/shard-pickup", "status/burn/tick", "gacha/card-flip-shine", "stage/enemy-dissolve-ash")))
 print("\n".join(out))
+
+# HF-abs ladder (Sound Check batch-03 recheck): loudest 400 ms of the signal high-passed at 2 kHz (K-weighted,
+# same windowing as max400), each rung >= the rung below within 1 dB. Air band share (5-20 kHz) is reported too.
+from scipy.signal import butter, sosfiltfilt
+import audiometrics as am
+
+
+def hf_abs(k):
+    x, sr = sf.read(os.path.join(ROOT, k, "sound.wav"), always_2d=True)
+    hp = sosfiltfilt(butter(4, 2000, "high", fs=sr, output="sos"), x, axis=0)
+    return am.max400(hp)
+
+
+def air_share(k):
+    x, sr = sf.read(os.path.join(ROOT, k, "sound.wav"), always_2d=True)
+    m = x.mean(axis=1)
+    X = np.abs(np.fft.rfft(m)) ** 2
+    f = np.fft.rfftfreq(len(m), 1 / sr)
+    return 100 * X[(f >= 5000) & (f < 20000)].sum() / X.sum()
+
+
+for name, ladder in (("gacha", ["gacha/reveal-sr", "gacha/reveal-ssr", "gacha/reveal-ur", "gacha/reveal-lr"]),
+                     ("ui", ["ui/reveal-spark", "ui/reveal-blaze", "ui/reveal-nova", "ui/reveal-eclipse"])):
+    hf = [hf_abs(k) for k in ladder]
+    drops = [round(b - a, 2) for a, b in zip(hf, hf[1:])]
+    res("HF-abs ladder " + name, all(d >= -1.0 for d in drops),
+        "HF-abs %s (steps %s); air 5-20 kHz %s" % ([round(v, 1) for v in hf], drops, [round(air_share(k), 1) for k in ladder]))
+
+print("\n".join(o for o in out if o.startswith(("PASS HF", "FAIL HF"))))

@@ -770,6 +770,10 @@ def reveal_spark():
     return reverb(c, r, decay=0.6, mix=0.15), dict(peak_at=0.12, kind="one-shot")
 
 
+BLAZE_SHIMMER = 0.85
+NOVA_SHIMMER = 0.35
+
+
 def reveal_blaze():
     """Rung 2: 4-note rise, light low thump, warm pad, a little air."""
     r = rng_for(802)
@@ -778,6 +782,17 @@ def reveal_blaze():
     c = place(c, sub_drop(130, 75, 0.3, 0.07, 1.2), 0.32, 0.35)
     c = place(c, formant_choir(1.0, [261.6, 392.0], r, "oo", 0.15) * env_swell(1.0, 0.3, 1.2), 0.3, 0.35)
     c = place(c, air_shimmer(0.9, r, 2000, 7000, 6) * env_exp(0.9, 0.3, 0.01), 0.3, 0.3)
+    # batch-03 recheck: blaze must not be less sparkly than the bright spark. Rising unpitched airy shimmer
+    # (4-11 kHz) into the hit at 0.32, bright air burst on the hit, glitter tail of short airy grains.
+    rs = rng_for(812)
+    T = 0.34
+    rise = band(white(T, rs), 4000, 11000) * np.linspace(0.05, 1.0, n_samples(T)) ** 1.6
+    rise *= 0.6 + 0.4 * np.sin(2 * np.pi * 12 * t_axis(T))
+    c = place(c, rise, 0.0, BLAZE_SHIMMER)
+    c = place(c, air_shimmer(1.1, rs, 4500, 12000, 8) * env_exp(1.1, 0.4, 0.003), 0.32, BLAZE_SHIMMER * 1.1)
+    c = place(c, noise_burst(0.06, rs, 4000, 12000, 0.015, attack=0.0005), 0.32, BLAZE_SHIMMER * 0.8)
+    for i in range(14):
+        c = place(c, noise_burst(0.03, rs, 5000, 13000, 0.007, attack=0.0004) * (1 - i / 17), 0.38 + i * 0.065 + rs.uniform(0, 0.02), BLAZE_SHIMMER * 0.7)
     return reverb(c, r, decay=1.0, mix=0.22), dict(peak_at=0.32, kind="one-shot")
 
 
@@ -790,6 +805,11 @@ def reveal_nova():
     c = _arp(c, [587.3, 740.0, 880.0, 1174.7, 1480.0, 1760.0], 0.32, 0.07, 0.4, decay=0.3, length=0.8)
     c = place(c, formant_choir(1.6, [293.7, 440.0, 587.3], r, "ah", 0.05) * env_exp(1.6, 0.6, 0.01), 0.3, 0.5)
     c = place(c, air_shimmer(1.4, r, 2000, 8000, 7) * env_exp(1.4, 0.45, 0.01), 0.3, 0.45)
+    # batch-03 recheck: small lift of the air band so nova stays at or above blaze on absolute HF.
+    rs = rng_for(813)
+    c = place(c, air_shimmer(1.7, rs, 4500, 12000, 7) * env_exp(1.7, 0.6, 0.005), 0.3, NOVA_SHIMMER)
+    for i in range(16):
+        c = place(c, noise_burst(0.03, rs, 5000, 13000, 0.008, attack=0.0004) * (1 - i / 20), 0.36 + i * 0.08 + rs.uniform(0, 0.02), NOVA_SHIMMER * 0.6)
     return reverb(c, r, decay=1.3, mix=0.28), dict(peak_at=0.3, kind="one-shot")
 
 

@@ -20,25 +20,25 @@
   "gain_db": 0.0,
   "loudness": {
     "max400_lufs": -11.5,
-    "integrated_lufs": -14.4,
+    "integrated_lufs": -14.34,
     "target_max400_lufs": -11.5,
     "reference_max400_lufs": -12.0,
     "note": "max400 = loudest 400 ms window, short sounds zero-padded (never looped). Role offset is baked in."
   },
-  "true_peak_dbtp": -3.56,
-  "phone_loss_db": -0.5,
-  "phone_retained_pct": 80.8,
+  "true_peak_dbtp": -3.63,
+  "phone_loss_db": -0.62,
+  "phone_retained_pct": 79.1,
   "phone_fix": null,
-  "mono_fold_loss_db": -2.12,
+  "mono_fold_loss_db": -2.08,
   "mono_ok": true,
   "channels": 2,
   "sample_rate": 48000,
-  "duration_s": 2.214,
+  "duration_s": 2.213,
   "type": "one-shot",
   "transient_s": [
     0.3
   ],
-  "tail_s": 1.15,
+  "tail_s": 1.265,
   "start_offset_s": 0.0,
   "hitstop_worthy": false,
   "variants": [

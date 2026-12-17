@@ -308,6 +308,9 @@ def reveal_sr(m, ft, s):
     return reverb(c, r, decay=0.6, mix=0.15), {"design": "Batch-03 fix: rebuilt from the fixed ui/reveal-spark (the earlier version came from the old, rejected spark). Mapping sr=spark held until Raf decides."}
 
 
+SSR_SHIMMER = 0.85  # airy shimmer/glitter gain for gacha SSR
+
+
 def reveal_ssr(m, ft, s):
     """SSR = Blaze: four-note rise over frames 0-3 into a warm hit on the peak (frame 4), light thump, air tail."""
     r = rng_for(3203)
@@ -321,7 +324,22 @@ def reveal_ssr(m, ft, s):
     c = place(c, tick(0.03, r, 1500, 6000, 0.006), pk, 0.3)
     c = place(c, formant_choir(0.8, [261.6, 392.0], r, "oo", 0.02) * env_exp(0.8, 0.28, 0.01), pk, 0.35)
     c = place(c, air_shimmer(0.7, r, 2000, 7000, 6) * env_exp(0.7, 0.22, 0.01), pk, 0.3)
+    # batch-03 recheck: SSR must not be less sparkly than SR. Rising airy shimmer (4-11 kHz, unpitched) into the
+    # frame-4 hit, a bright air burst on the hit, and a glitter tail of short airy grains. No ringing partials.
+    rs = rng_for(3213)
+    rise = band(white(pk + 0.02, rs), 4000, 11000) * np.linspace(0.05, 1.0, n_samples(pk + 0.02)) ** 1.6
+    rise *= 0.6 + 0.4 * np.sin(2 * np.pi * 14 * t_axis(pk + 0.02))
+    c = place(c, rise, 0.0, SSR_SHIMMER)
+    c = place(c, air_shimmer(0.9, rs, 4500, 12000, 8) * env_exp(0.9, 0.3, 0.003), pk, SSR_SHIMMER * 1.1)
+    c = place(c, noise_burst(0.06, rs, 4000, 12000, 0.015, attack=0.0005), pk, SSR_SHIMMER * 0.8)
+    for i in range(12):
+        at = pk + 0.06 + i * 0.055 + rs.uniform(0, 0.02)
+        if at < total - 0.05:
+            c = place(c, noise_burst(0.03, rs, 5000, 13000, 0.007, attack=0.0004) * (1 - i / 15), at, SSR_SHIMMER * 0.7)
     return reverb(c, r, decay=0.8, mix=0.2), {"design": "Grown from ui/reveal-blaze. Hint said 'matches sfx.eclipse'; agreed mapping is ssr=blaze."}
+
+
+UR_AIR = 0.3
 
 
 def reveal_ur(m, ft, s):
@@ -338,7 +356,15 @@ def reveal_ur(m, ft, s):
     c = place(c, formant_choir(1.1, [293.7, 440.0, 587.3], r, "ah", 0.01) * env_exp(1.1, 0.4, 0.01), pk, 0.5)
     c = place(c, air_shimmer(1.0, r, 2000, 8000, 7) * env_exp(1.0, 0.35, 0.01), pk, 0.45)
     c = place(c, crackle(0.9, r, 60, 1500, 8000) * env_exp(0.9, 0.3), pk + 0.05, 0.25)
+    # optional polish (batch-03 recheck): gentle lift of the air band with unpitched ember-glitter grains
+    rs = rng_for(3214)
+    c = place(c, air_shimmer(1.2, rs, 5000, 12000, 8) * env_exp(1.2, 0.45, 0.005), pk, UR_AIR)
+    for i in range(12):
+        c = place(c, noise_burst(0.03, rs, 5000, 12000, 0.008, attack=0.0004) * (1 - i / 15), pk + 0.08 + i * 0.075 + rs.uniform(0, 0.02), UR_AIR * 0.6)
     return reverb(c, r, decay=1.0, mix=0.26), {"design": "Grown from ui/reveal-nova, with ember crackle for the crimson rift."}
+
+
+LR_PRESENCE = 0.6
 
 
 def reveal_lr(m, ft, s):
@@ -365,7 +391,12 @@ def reveal_lr(m, ft, s):
     for i in range(22):  # star shower
         at = h2 + 0.15 + i * 0.06 + r.uniform(0, 0.03)
         c = place(c, tick(0.03, r, 4000, 11000, 0.008) * (1 - i / 26), at, 0.22)
-    return reverb(c, r, decay=1.6, mix=0.3), {"design": "Grown from ui/reveal-eclipse. Hint asked for a choir-and-bell hit; the bell is left out (metal rule), choir + sub burst carry it."}
+    # optional polish (batch-03 recheck): LR is 77% below 250 Hz, so on a phone it read quieter than UR.
+    # A subtle 500 Hz-3 kHz presence lift of the hit and tail (same signal, band-passed) keeps the weight but
+    # gives phones a mid body. Level is re-set by the mastering stage, so M400 is unchanged.
+    pres = band(band(c, 500, 3000), 500, 3000)
+    c = c + LR_PRESENCE * pres
+    return reverb(c, r, decay=1.6, mix=0.3), {"design": "Grown from ui/reveal-eclipse. Hint asked for a choir-and-bell hit; the bell is left out (metal rule), choir + sub burst carry it. Subtle mid presence added for phone playback."}
 
 
 def card_flip_shine(m, ft, s):
