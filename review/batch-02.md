@@ -158,3 +158,49 @@ After the batch-02 approval, commit 9abf2cb changed ui/reveal-blaze and ui/revea
 - Blaze is fixed: it is now 1.2 dB above spark.
 - **Nova is 1.84 dB under blaze, so the ui ladder fails the HF rule (within 1 dB).** ui/reveal-nova is a follow-up FIX: lift its air shimmer by about 2 dB.
 - Loudness, weight and duration still escalate, and all 12 library targets pass.
+
+
+## Recheck (2026-12-17): ui/reveal-nova fix at 0bdb755. Batch 02 stays APPROVED; the ui ladder now passes the HF-abs rule
+
+**Reviewed state:** commit **0bdb75576db072b3c181636a75c298dc0865d79a** (0bdb755), in a worktree.
+
+### Scope
+- Changed files: NOTES.md; ui/reveal-nova/meta.json, sound.wav and sound.ogg; tools/build_core.py; tools/check_batch3.py; Echo's review/analysis.json and review/sheet_10.png.
+- **Audio:** comparing blob hashes of all 150 WAVs and OGGs against 9abf2cb, only ui/reveal-nova/sound.wav and .ogg changed.
+- **Not only check_batch3.py:** tools/build_core.py also changed, but only the constant NOVA_SHIMMER (0.35 -> 0.63). That is the nova change itself.
+- **check_batch3.py method:** it now computes HF-abs as sc_analyze's momentary_max of the mono sum (L+R)/sqrt2, zero-phase 4th-order high-passed at 2 kHz, using sc_analyze's own load() and momentary_max() when they can be imported, with a copy otherwise.
+  - My published HF-abs values come from the same momentary loudness of the mean mono sum (L+R)/2, measured as a duplicated stereo pair. The two differ by exactly 3.01 dB in level on every file, so the ladder steps are identical.
+  - Running Echo's script gives ui -18.55 / -17.35 / -17.19 / -16.85 and gacha -18.55 / -18.61 / -18.76 / -17.16, the same as my values. **The alignment matches.**
+
+### ui/reveal-nova: FIX -> PASS
+| Check | Echo | Measured | Result |
+|---|---|---|---|
+| HF-abs | -17.19 | -17.19 | True. >= -18.35, and 0.16 dB above blaze (-17.35) |
+| M400 | -11.57 | -11.57 (was -11.54) | True |
+| Decoded OGG true peak (8x) | -3.73 | -3.73 dBTP | True |
+| Mono fold | -1.99 | -1.99 dB | True |
+| Ring | 0.11 | 0.105 | True |
+| Below 250 Hz | 16.7% | 16.7% (was 17.4%) | True |
+| Air 5-20 kHz | 13.7% | 13.7% (was 6.3%) | True |
+
+Length is unchanged at 2.213 s. The added layer is unpitched noise (4-12 kHz flatness 0.74), and the spectrogram shows no sustained partials, so nothing rings like metal.
+
+### UI ladder at 0bdb755
+| Rung | M400 | Duration | HF-abs | <250 Hz | Air | Phone M400 |
+|---|---|---|---|---|---|---|
+| spark | -15.04 | 1.02 s | -18.55 | 0.0% | 12.2% | -15.80 |
+| blaze | -13.56 | 1.52 s | -17.35 | 2.5% | 22.2% | -15.63 |
+| nova | -11.57 | 2.21 s | -17.19 | 16.7% | 13.7% | -14.22 |
+| eclipse | -10.23 | 3.50 s | -16.85 | 64.0% | 5.0% | -15.28 |
+
+- HF-abs steps: +1.20, +0.16, +0.34 dB. **Passes.**
+- Loudness, weight and duration escalate at every step.
+- Phone loudness still drops at eclipse (-15.28 vs nova -14.22), as noted before. It is not a regression.
+
+**Distinctness:** nova vs blaze MFCC 14.5 (16.4 at 9abf2cb) and nova vs eclipse 13.8 (11.3). Both are well apart. Nova's closest library match is gacha/reveal-ur at 6.4, its intended partner.
+
+### Library targets
+- Against Veilforge-Attacks 5e2f44b, the sprite commit used for the earlier reviews, all 12 pass.
+- Against the current Veilforge-Attacks HEAD (41f9f18, 08:40 London), target 12 coverage fails: signature sounds 18/51. Forge FX has added new signature sprites since 5e2f44b, and they have no sounds yet. This is new sprite work, not an audio regression.
+
+**Verdict: batch 02 remains APPROVED at 0bdb755, and the ui/reveal-nova follow-up FIX is closed.**
