@@ -98,3 +98,69 @@ The 50 ms head/tail RMS difference of 5.1 dB comes from the heartbeat pulse sitt
 - Echo says 12/12 targets pass and the batch is ready. I agree on the targets, but **gacha/reveal-sr is not a pass**: it carries the old, rejected spark design.
 - Echo says the 0.94-0.97 ring scores come from tonal notes or crystal glints, not metal. I agree.
 - Echo calls the ambiences procedural noise beds with generic rain, wind and crowd. I agree they are generic, but they are distinct enough to tell the biomes apart, so I pass them with a note.
+
+
+## Batch-03 recheck (2026-12-17): gacha/reveal-sr fix at b70ed18. Batch 3 is still NOT APPROVED: gacha/reveal-ssr is FIX on brightness
+
+**Reviewed state:** commit **b70ed18117bc17024bb2115f4a0e6b408a379ced** (b70ed18), on top of dcab1fa. The main clone was clean and already at b70ed18. Analysed in a worktree at b70ed18 with the fixed review/tools/sc_analyze.py; output is in review/sc-b03r/.
+
+### Scope of b70ed18
+- Changed files: NOTES.md, gacha/reveal-sr/meta.json, gacha/reveal-sr/sound.wav, gacha/reveal-sr/sound.ogg, tools/build_batch3.py, and Echo's review/analysis.json and review/batch3_2.png.
+- **Audio:** comparing blob hashes of every .wav/.ogg between dcab1fa and b70ed18, only gacha/reveal-sr/sound.wav and .ogg changed. No other sound changed.
+- The build_batch3.py diff only rewrites reveal_sr(): an airy noise tick and a plucked E5 at 0, a tick and a plucked A5 plus an E6 partial at the peak, then an air shimmer and 7 short sparkle bursts in the tail. sfx_events.json, the manifest and study/ are untouched.
+
+### Echo's claims for the rebuilt gacha/reveal-sr
+| Claim | Measured | Result |
+|---|---|---|
+| M400 -15.04, 1.5 LU under SSR -13.54 | -15.04 vs -13.54, a 1.50 LU gap | True |
+| Second note +4 ms from frame 3 | Peak/hit frame 3 = 0.150 s; nearest onset 0.154 s, +4.0 ms | True |
+| Decoded OGG true peak -3.32 dBTP | OGG -3.32 (tool); WAV -2.07 | True |
+| 91% kept on phone | 91.3% kept, -0.47 LU | True |
+| Ring 0.59 | 0.588. Partials are harmonic plucked tones plus noise sparkle, not metal | True |
+| Closest match ui/reveal-spark, MFCC 4.8 | 4.799; next closest is status/frozen at 15.0. Not a duplicate: chroma distance 0.017 means the same notes, as intended for the family | True |
+| 39.8% of energy above 2 kHz | Depends on method: 39.8-40.5% on an STFT power sum, 32.1% on sc_analyze's band shares (presence 22.5 + air 9.6), 32.3% on a Welch PSD of the mono sum, and 52.2% / 22.2% per channel. All of these were about 0.1% before | Approximately true; the method should be stated. Brightness is clearly fixed either way |
+
+Other checks on the new SR: length 0.874 s, centroid 2240 Hz, mono fold -0.95 dB, and a bright attack tick with a sparkle tail (above 3 kHz: 60% in the first 50 ms, 34-87% from 0.45 s). All 12 library targets still pass at b70ed18, and the highest decoded OGG is still -1.33 dBTP.
+
+**gacha/reveal-sr: FIX -> PASS.** It now has the transient, decay and sparkle the batch-03 review asked for.
+
+### Brightness ladder: ruling
+**Ruling: a bright SR is fine, but a higher rarity that is audibly less sparkly than SR breaks the escalation a player hears. gacha/reveal-ssr (and ui/reveal-blaze) must gain sparkle. SR must not be dulled. This is a blocker, so batch 3 is still NOT APPROVED.**
+
+Measures per rung. Energy shares are sc_analyze presence + air. Absolute HF is the loudest 400 ms of the signal high-passed at 2 kHz, which measures how much sparkle is actually there, not its share.
+
+| Rung | M400 | Duration | <250 Hz | >2 kHz share | Air 5-20 kHz | Absolute HF (>2 kHz) M400 | Phone M400 | Width (side/mid) |
+|---|---|---|---|---|---|---|---|---|
+| gacha SR | -15.04 | 0.87 s | 0% | 32.1% | 9.6% | **-18.5** | -16.3 | -6.1 dB |
+| gacha SSR | -13.54 | 1.27 s | 1.9% | 1.5% | 0.5% | **-30.1** | -15.1 | -4.0 dB |
+| gacha UR | -11.58 | 1.65 s | 24.5% | 10.7% | 2.1% | -19.4 | -13.7 | -5.4 dB |
+| gacha LR | -10.06 | 2.52 s | 77.5% | 11.0% | 4.9% | -17.3 | -16.9 | -1.3 dB |
+| ui spark | -15.04 | 1.02 s | 0% | 35.3% | 12.2% | -18.5 | -15.8 | -9.6 dB |
+| ui blaze | -13.54 | 1.52 s | 3.2% | 2.1% | 0.5% | -27.8 | -14.4 | -6.1 dB |
+| ui nova | -11.54 | 2.21 s | 18.2% | 10.1% | 2.6% | -20.5 | -13.9 | -2.0 dB |
+| ui eclipse | -10.23 | 3.50 s | 64.8% | 12.5% | 4.8% | -16.8 | -15.3 | -3.0 dB |
+
+Reasoning:
+1. **Share is the wrong measure for size.** A share falls automatically when a rung adds sub and body, which higher rarities should do. LR is 77.5% below 250 Hz, so its 11% share above 2 kHz still means more total sparkle than SR. On absolute HF, LR (-17.3) is 1.2 dB above SR, and its tail from about 1.8 s is 40-68% above 3 kHz. UR (-19.4) is within 1 dB of SR. So UR and LR are not really less sparkly than SR; they carry the sparkle on top of more weight.
+2. **SSR is less sparkly in absolute terms, not just as a share.** Its absolute HF is -30.1, which is **11.6 dB below SR** and 10.7 dB below UR. Above 3 kHz it stays at 0-3% for its whole length, and the spectrogram shows almost nothing above about 3 kHz. The SSR sprite hint asks for a "rising shimmer ... glitter tail", so the sprite brief itself expects sparkle here. Going from SR to SSR, a player hears a step up in loudness (+1.5 LU) and length (+0.4 s), but loses the sparkle and glitter that signal a better pull. On a phone speaker, where treble carries most of the "shiny" impression, that loss is more obvious.
+3. **Common practice** is that rarer pulls get more shimmer, glitter and air, not less. A duller second rung goes against that.
+4. **Raf's escalation rule** covers perceived size. Loudness, weight, density and length do rise at every step, but a clearly audible drop in sparkle at rung 2 undoes part of that rise.
+5. **Why the same ladder was approved before:** in batch 02 the bottom rung was dull too (ui/reveal-spark had 0% above 2 kHz), so the brightness never dropped between rungs. The batch-02 fix made spark bright, as asked, and that exposed the dull second rung. The approval of blaze did not consider this comparison.
+
+Options weighed:
+- **Tame SR's top end:** rejected. It would undo the approved batch-02 spark fix and bring back the plain, dull sting that was rejected as a REDO.
+- **Add sparkle or shimmer to the higher rungs:** chosen. It keeps SR as approved and makes the top end climb with rarity, which matches common practice and the SSR sprite hint.
+
+### Fix (concrete)
+- **gacha/reveal-ssr: FIX.** Add a non-metallic airy shimmer and glitter layer: filtered noise shimmer at 4-11 kHz, short airy sparkle grains, no ringing partials. Put a rising shimmer in the 0-3 anticipation and a glitter tail after the frame-4 hit, as the sprite hint asks.
+  - Target: absolute HF (>2 kHz) M400 at least -19.5, i.e. no more than 1 dB below SR's -18.5. SSR is at -30.1 now.
+  - Energy above 2 kHz should be at least about 15%, and the air band (5-20 kHz) at least SR's 9.6%.
+  - Keep M400 -13.54, length about 1.27 s, the hit on frame 4, the decoded OGG at or below -1.3 dBTP, and mono fold within 3 dB.
+- **gacha/reveal-ur and gacha/reveal-lr: PASS, optional polish.** Their absolute HF is within 1 dB of SR or above it. Once SSR is lifted, UR should reach at least SSR's absolute HF, and its air band (2.1%) could rise toward SR's. LR already has a sparkly tail and is fine.
+- **Ladder rule going forward:** each rung's absolute HF (>2 kHz) level should be at least that of the rung below, within 1 dB. Its air-band share should not fall below the rung below by more than a small margin. Share above 2 kHz may fall when low end is added, as long as the absolute HF level holds. I will add this to review/criteria.md section 10 in a later review commit if agreed.
+- **Approved ui ladder: yes, this applies.** ui/reveal-blaze has absolute HF -27.8, which is 9.3 dB below ui/reveal-spark's -18.5, with 0.5% air. It has the same problem. ui/reveal-nova (-20.5) is 2 dB under spark, so it needs a small lift or should at least match the new blaze. ui/reveal-eclipse (-16.8) is fine. I am not reopening the batch-02 approval on my own; this is a follow-up FIX for ui/reveal-blaze (and a check on nova) that Raf or the parent can schedule with the SSR fix.
+
+### Batch 3 status after recheck
+**Still NOT APPROVED: 29 PASS / 1 FIX / 0 REDO.** gacha/reveal-sr moves to PASS. gacha/reveal-ssr moves from PASS to FIX (brightness drop against SR). All other batch-3 verdicts are unchanged.
+
+Note: LR's phone M400 (-16.9) is below UR's (-13.7) because 77.5% of LR is below 250 Hz. On a phone, LR may not sound louder than UR. Full-band loudness and weight still escalate, and 20.2% phone retention is above the 15% floor, so this is a note, not a FIX. Worth a listen on a phone.
