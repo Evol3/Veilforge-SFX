@@ -99,3 +99,29 @@ Checked with review/tools/sc_analyze.py on the next commit.
 
 ## Metallic ring check
 No coin-like sustained high ringing found on non-metal sounds. Slash shings are short (sword-slash-arc ~3 kHz partial decays within ~150 ms). High ring-proxy scores on reveal-spark (0.95), reveal-blaze (0.86) and reveal-nova (0.21) come from sustained musical pad tones at 500-1000 Hz, not metal. arrow-hit (0.58) has a ringing tonal body at 560-2100 Hz decaying over ~250 ms; check it reads as wood, not metal. critical-hit glint is short and low level (partials -28 dB).
+
+
+## Erratum (batch-02, 2026-12-17): loudness-axis bug in sc_analyze.py
+
+Echo SFX reported (study/06) that `momentary_max` in review/tools/sc_analyze.py applied the K-weighting filters across channels instead of along time. **The bug was real.** `f.apply_filter(y)` calls `scipy.signal.lfilter`, which filters the last axis. My loader returns (samples, channels), so for every file in this batch (all stereo) the filter ran across the two channels. The fixed tool filters with `axis=0`, per channel.
+
+Checked against reference sines (-20 and -30 dBFS, 50 Hz to 5 kHz):
+
+| signal | buggy | fixed | pyloudnorm | ffmpeg ebur128 |
+|---|---|---|---|---|
+| 1 kHz, mono (samples,1) | -20.02 | -23.05 | -23.05 | -23.0 |
+| 1 kHz, stereo | -17.33 | -20.03 | -20.03 | -20.0 |
+| 50 Hz, stereo | -17.33 | -24.65 | -24.65 | -24.6 |
+| 100 Hz, stereo | -17.33 | -21.86 | -21.86 | -21.8 |
+| 5 kHz, stereo | -17.33 | -16.72 | -16.72 | -16.7 |
+
+One correction to Echo's description: on the (samples,1) arrays the tool actually loads, mono files read about 3 dB **loud**, not quiet. The buggy filter gave no bass roll-off and no treble shelf either, so the error depended on the spectrum: from +0.4 LU (bright sounds) to -6.8 LU (chant-bed).
+
+**Re-measured 6c9161f audio with the fixed tool** (the snapshot is byte-identical to 6c9161f):
+- Max momentary LUFS moved by -6.75 to +0.36 LU (median -3.1). Examples: heavy -6.54 -> -10.85, crit -6.98 -> -11.08, ult release -5.68 -> -9.63, fire-hit -5.32 -> -9.69, chant-bed -3.92 -> -10.67. The per-sound table above still shows the old values.
+- Ladder, corrected: basics sword -13.89 / hit-spark -14.08 / arrow-hit -14.71; heavy -10.85 and crit -11.08 are only about 3 LU above the basics; elemental hits (-9.7) are as loud as the release (-9.63). The ladder still fails.
+- Gacha, corrected: spark -14.45, blaze -15.48, nova -15.31, eclipse -13.61. Blaze and nova are still quieter than spark, so the dip stands.
+- Loops, corrected: aura loops sit about 2-4 LU under the one-shot median (-11.33). Still too close.
+- Phone drop changed only for the three short sounds measured on a momentary basis: hit-spark -9.04 -> **-6.41** LU, arrow-hit -12.02 -> -9.89, arrow-release -0.47 -> -0.26. Retained % is unchanged. Section (a)1 overstated hit-spark's phone drop (-9.0 LU). It still fails on 12.5% retained (target >= 15%).
+- Section (b)3 was **wrong**. study/05's max400 values (heavy -10.9, chant-bed -10.7, gacha -14.4/-15.5/-15.3/-13.6) match the corrected tool. The difference came from my bug, not from Echo's method. I withdraw that point.
+- **Verdicts unchanged: 0 PASS / 46 FIX / 5 REDO, NOT APPROVED.** Every finding rested on rankings, phone retention, timing, similarity or spectra, or on loudness gaps that survive the correction.

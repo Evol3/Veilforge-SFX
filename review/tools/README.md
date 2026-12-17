@@ -29,3 +29,6 @@ Spectrograms: one PNG per sound in --specdir, named category__name.png, with wav
 
 ## Reading the numbers
 See review/criteria.md for thresholds. Compare roles on max momentary loudness, not integrated LUFS. Treat ring_tonal_persistence as a flag to inspect the spectrogram, not a verdict.
+
+## Known fix (batch-02)
+`momentary_max` used to apply K-weighting across channels (lfilter's default last axis). It now filters along time with `axis=0`. Before the fix, (samples, channels) files read wrong by up to about 7 LU depending on the spectrum. See the erratum in review/batch-01.md. The tool also reads variant files (`sound_NN.wav`) and keys them as `<folder>/sound_NN`.

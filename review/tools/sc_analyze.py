@@ -42,9 +42,13 @@ def lufs(x, sr):
 def momentary_max(x, sr, win=0.4, hop=0.05):
     """Max K-weighted loudness over 400 ms windows (momentary), handles short files."""
     meter = pyln.Meter(sr)
-    y = x.copy()
+    y = np.array(x, dtype=np.float64, copy=True)
+    if y.ndim == 1:
+        y = y[:, None]
+    # K-weighting must run along time, per channel (scipy lfilter defaults to the last axis,
+    # which for (samples, channels) data is the channel axis). Fixed in batch-02.
     for f in meter._filters.values():
-        y = f.apply_filter(y)
+        y = f.passband_gain * signal.lfilter(f.b, f.a, y, axis=0)
     w, h = int(win * sr), int(hop * sr)
     if len(y) < w:
         y = np.pad(y, ((0, w - len(y)), (0, 0)))
@@ -202,14 +206,24 @@ def main():
     root = a.sfx
     outdir = os.path.join(root, a.out); os.makedirs(outdir, exist_ok=True)
     specdir = os.path.join(root, a.specdir); os.makedirs(specdir, exist_ok=True)
-    files = sorted(f for f in glob.glob(os.path.join(root, "*", "**", "sound.wav"), recursive=True)
-                   if "/review/" not in f and "/tools/" not in f)
+    files = sorted(f for f in glob.glob(os.path.join(root, "*", "**", "*.wav"), recursive=True)
+                   if "/review/" not in f and "/tools/" not in f and "/study/" not in f)
+
+    def key_of(fp):
+        d = os.path.relpath(os.path.dirname(fp), root)
+        b = os.path.splitext(os.path.basename(fp))[0]
+        return d if b == "sound" else d + "/" + b
+
+    def meta_for(fp):
+        """Folder meta.json; variants (sound_NN.wav) inherit the folder meta."""
+        mp = os.path.join(os.path.dirname(fp), "meta.json")
+        return json.load(open(mp)) if os.path.exists(mp) else {}
     rows, feats, waves = [], {}, []
     for fp in files:
-        key = os.path.relpath(os.path.dirname(fp), root)
+        key = key_of(fp)
         x, sr = load(fp)
         m = x.mean(axis=1)
-        meta = json.load(open(os.path.join(os.path.dirname(fp), "meta.json")))
+        meta = meta_for(fp)
         info = sf.info(fp)
         dur = len(x) / sr
         rms = float(np.sqrt(np.mean(m ** 2)))
@@ -247,7 +261,7 @@ def main():
         r["share_1k5_9k"] = sh
         if meta.get("type") == "loop":
             r["loop_seam"] = loop_seam(x, sr)
-        ogg = fp.replace(".wav", ".ogg")
+        ogg = fp[:-4] + ".ogg"
         if os.path.exists(ogg):
             xo, sro = load(ogg)
             r["ogg_dur_s"] = round(len(xo) / sro, 3)
@@ -280,6 +294,8 @@ def main():
                                 for tt in ts]
                 r["sync_match"] = match
         r["license"] = meta.get("license"); r["source"] = meta.get("source")
+        r["role"] = meta.get("role"); r["element"] = meta.get("element"); r["file"] = os.path.relpath(fp, root)
+        r["is_variant"] = os.path.basename(fp) != "sound.wav"
         rows.append(r)
         feats[key] = feature_vec(m, sr)
         waves.append((key, m, pm, sr, r))
